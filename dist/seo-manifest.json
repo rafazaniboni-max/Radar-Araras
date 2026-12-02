@@ -1,23 +1,23 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "61422357dea6e653b221",
-  "fim": "2026-12-01",
+  "revisao": "dfb91c5d97381f719837",
+  "fim": "2026-12-02",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "39b7abe5166238c5c8c25ecabc495809b8afd564be4373d4fd01b2eee9a1c3a3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "53177a1f8b6c0d510cc7ee769b0a4d28283819f1ab2e7db7a4cdaf15171a3a25",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/",
       "titulo": "Vereadores de Araras: propostas, presença e votos | Radar Araras",
       "arquivo": "vereadores/index.html",
-      "assinatura": "ec27e8b0092aaf352871b2d8c70c2cdbfea4670850bab3259930d5eb36dd5264",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f42355e33027d3facab0c2db35bcbf40f43073dbd27aceaebf01753ad6919b38",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -48,8 +48,8 @@
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/",
       "titulo": "Propostas de Ana Júlia Casagrande em Araras | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/index.html",
-      "assinatura": "644f2dbbd0eb20fcf1d62057ee8bffb481f26de0b16a1290d0263dcd33d2b097",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6dd647b105c040955d07803fea72ce3f2af8aa7216c9f56139ca5cde4f86a77c",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -248,176 +248,176 @@
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/",
       "titulo": "Homenagens de Ana Júlia Casagrande | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/index.html",
-      "assinatura": "0281efcb191c09d93f390074c972508b588fca0100603bbd79ca86269c2b0c6f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1b52dfd429260faa6c8998484ba0cf543ebc3436407158a4d034d97ee9c0dae8",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 2 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "e9c92937748893c075439f3cb43631207fcaf47bf5b95f7ade62fa7a7f1ded6e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "be83e20cfc79448ea76328fdd14feb20608be06e0a223bbc4b20dd95e5476fb6",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 3 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "e20648b40577cf2e31f476c8e58f2b49a7b001ed2734bf234dea8b785377b7b8",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "19c5d029c102bda858cb6de896da8735a0122d7451a35c8ec2fc9ff2683b052a",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 4 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "e261e170338d4b7e788ca7936791ec895f2ae01c41171c0d56ca31fc04622380",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1bfd7748731c32f8ad4f4fd112c9171b678e2ca2ff048a925ece931ac2e8f8f9",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 5 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/5/index.html",
-      "assinatura": "7390fb6c74a7bdcfde59be72f4a56f215be4dd31267df856244efd8bc72d5327",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e3255527dbe8b501eb19c2e53eb7f94e3d76f28c6d26f4993d738b5e4a78b2f9",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 6 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/6/index.html",
-      "assinatura": "b10d951286c2120aace28c3d73bc52901196d4a77fe8b622393bba999192020a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0390ebf9223185d94e0899b48ddf817d7a8f4254e81e038ad6386c747db0ed80",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 7 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/7/index.html",
-      "assinatura": "0d70a37df3989df44129a39e5b0fd8eb975569dafad993e708121f7d2ab74c31",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d4fc8a80aa54c36d314298333e06e8f544acdc93a154d668b3899ad0a9a43fb9",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 8 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/8/index.html",
-      "assinatura": "754a24b7c71edd611aad7b2ef63febcb3a439f697d9099f12882bc82ce3be8bf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "21490de752366c66901dad383276a646628fda70ee7fb5dd60fe0fc61bd52c99",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 9 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/9/index.html",
-      "assinatura": "8a3547fd88a94e40ac9691e727149f87009818eb3116c6ec6cd3483550dd987b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "9b4d43c82ab50a5ae4aa866d90128752564b5582d554ad6756c7901c8d9459e6",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 10 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/10/index.html",
-      "assinatura": "380e5e76015275128968989f84b0eb743d5efbbf1197112239e04d8c21f9cc12",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "539cbd50bd108767b6e8317656136bd9d791751bba25b238e23500aacb9eb1c3",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 11 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/11/index.html",
-      "assinatura": "70639d03891f15f884fa2f845d96eb5a0b819d75fd779abf3a35d1c9966b7034",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dcf32fa9075ff39bffef34fbb45ffb74fc24e892102bb0036af6783b3a29de52",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 12 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/12/index.html",
-      "assinatura": "ed648ce10bea564435d6c0e3ba2153eae7f8d79d3055bb5fce1b0b5eee309172",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "be64aa34cd89a157bf0038527516095172ee7cc4c31deba7518b3c4891b948a3",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/13/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 13 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/13/index.html",
-      "assinatura": "6cc9231a590544a58958ee0f058261f974ff18ffb287d8bc81192ae61ae33b1f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "697778db4bad95984569b5693d8d746b0ba617a334f60d1a1cca7ec1457f6589",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/14/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 14 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/14/index.html",
-      "assinatura": "c8ee200ed736575b07a9c37d02a357acb35548ebc37505a9857b689c32d9a7b0",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "55c1ecf29bd2e84c10ebd703741ce9b91fe8407046fb0b343dbfa1ac6e619e54",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/15/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 15 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/15/index.html",
-      "assinatura": "3cf6253ba7f298f14d1a52b12f2b40a2d0aa1b393c35f54e3966c5e5b5342130",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a39a0dce2be5129b5cef1df5cbdd75fcb073969c092ee354b7107fbaf1d9eaca",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/16/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 16 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/16/index.html",
-      "assinatura": "4190dd42882e22f2999c728f98a299ba71edbab341e7da671135716287657c45",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "df950c66a5ebf9b92c19e5a9451f89356be76bcd1296883a0cca4047ed2878d9",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/17/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 17 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/17/index.html",
-      "assinatura": "5c5b192ccd195d4e26311b9ad7f8b0f6d14fe85e6a9eea6c9bd25d518f499385",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dcc16c5c479eedff49bde1a28e5f39214350394d0434abee942785b3984672c4",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/18/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 18 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/18/index.html",
-      "assinatura": "9421d44efe9ecf066942cc585352040b3b6bb7f7c4261aab51c00c45829bffab",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2692124e2f759baca0ca7a82d857d983346e6e3bd0b8bf13f5e267b48425e3a3",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/19/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 19 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/19/index.html",
-      "assinatura": "a0ff40adb6a49eec977b93a9114ec82dd0e2b0db85838a659b05ebf6986ee015",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "26eb07a2ad88d5498fdbdc234288dc36f1d8a21d11541d0839f1fb64e87e0c91",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/20/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 20 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/20/index.html",
-      "assinatura": "b194cfabfc3224389300363c31b5ee5111b51cce03dc5bfd43b84ef1acd758ad",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "53d6a04ea9dba6b6e26e3df285c337d9b86a7a61581216359f871a7898adf977",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/21/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 21 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/21/index.html",
-      "assinatura": "1d40e378b2c3a2fd0f6594a111478fd602fec9d032ac48ec2743ae862ac22362",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "53e24da60044a674ecbb5555ef246110942ce473185ab72005a85d56595c62d3",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/22/",
       "titulo": "Homenagens de Ana Júlia Casagrande — página 22 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/homenagens/pagina/22/index.html",
-      "assinatura": "b551ba77150228b58510a0660ab84e4a0549483fe2df2b4c6acb1a8a380f90b0",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fcad749aae1f284ae5e60c6279a0cee25a7ce3c329a4e92c4299ec865e60ad15",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -544,8 +544,8 @@
       "url": "/vereadores/bonezinho-corrochel-191/propostas/",
       "titulo": "Propostas de Bonezinho Corrochel em Araras | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/index.html",
-      "assinatura": "6576cdf01e44a4d63975dab30d01b15263eaf530710ac3ee7f5c996ae975ce01",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "543a9f964e9d74d430af9e73b0a841b6de461ff5db5e1621e5bd009df7261162",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -728,96 +728,96 @@
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/",
       "titulo": "Homenagens de Bonezinho Corrochel | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/index.html",
-      "assinatura": "fb689ec441125ddff8178a30b703cb1ab5f044d469114c45b167435aa942f6cc",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e6bb6213b9b315758c95674920bffa4763124eaf141376aa1fbefcfd7933db95",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 2 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "f34d7db63c5b3b5825dd6d09f6effc8e1f34200469f1078915a9f695ad60395b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "af38b0433876d0c1b125ecbd9f4c22414b97b72061fb31c73999a937af4b03d6",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 3 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "7eaaf9981eead0fce535956edd6584ff9c905b00a8b5b62d37fb5626689c9738",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7496d12c4ad944a9d1a956e807242f80363effad3050ad571e84ae7c9a40706c",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 4 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "2e054fb116e7ff76e4a57f37d4fa3c62a5ad7aecab80b3a4d04b1c2429ad243f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "db2ab1e5a9b1627cf0af0eabdecaab3502b799d3a7792729c21f7faf0bff309c",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 5 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/5/index.html",
-      "assinatura": "79c4e3a38c493f02d14c17b78176007068c628708fbefbd8ce71b882af3b1b42",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "650d02ddd16b268fe1880593ced16cbe93adf997739f91843313b0149b092b88",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 6 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/6/index.html",
-      "assinatura": "32654119603d4ee2ff444cd596ae6502942e9f5375f877873fd4382e9adea0ec",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "824308694e2f9c35d5e96a29416c60d51117d04e513217fcb4b45760cb528439",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 7 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/7/index.html",
-      "assinatura": "f6fd2d2fcc326554db8b242ee706606a025c09ca8a33f66efd78e0699bcc75c4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "57921dc263002c9c4936d75557676203e61f72ea11f93f115f18b295e6079fda",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 8 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/8/index.html",
-      "assinatura": "82b81c7680b84f8a5942f7755cab6d57ce2a893cbc048ca7991a9004cff37f53",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "def2ba76c3c03d0aaf52ba0188b6e90225fdd77f89fbac9d1bd18b1da7f9bf75",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 9 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/9/index.html",
-      "assinatura": "ef785193100884553bddbaa474ed5ec1b278d8a03473991cec800198d7de431a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e46243eb8ba2c07fd8e04943dd78e0f99464c5056b024ee3021cfdc69fb341b3",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 10 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/10/index.html",
-      "assinatura": "2508687323ad153b760e90792329d082c4252ea22d74a64254fd1ca4000fb61e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "73654fdcb764c643b6840b9b7dc8c4b64d1385b8c0a865f6f23e88a1850d9230",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 11 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/11/index.html",
-      "assinatura": "e033a4e3a9e8f66b260c7f9f56b29689a69572f8ce2b7f50e0fe1ee3296c6f41",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f1ea6f3b021defa7f9863d803d595677f61c199a6c7d5ffdef92ebf53aa41165",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 12 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/12/index.html",
-      "assinatura": "7dd099dbbbc5583ae9a74d6720da07ed9286665275bc55e9b655c7d8c8424ece",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ba95f51cb57cbf99216e89583661a702c72b97d58bb1bf5eae679c38a38cf02d",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -1376,8 +1376,8 @@
       "url": "/vereadores/fabio-domingues-4623/propostas/homenagens/",
       "titulo": "Homenagens de Fábio Domingues | Radar Araras",
       "arquivo": "vereadores/fabio-domingues-4623/propostas/homenagens/index.html",
-      "assinatura": "eb690069054d132bca365792a8db59080ac72f7b3cd23599083c2e04c1afd326",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "14b7dd1c28f7287f83e6ef284d72999c1a8e121a6e148b653b36e7e1d64bec71",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -1992,8 +1992,8 @@
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/",
       "titulo": "Homenagens de Mirian Vanessa | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/index.html",
-      "assinatura": "2f6e716ce51a0830011fe0856c171a9b152a17227ff9ea804dabb4ccbfa6c889",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "47b945bb792e8123e1b9d58600fc6db43bc179aeade3cec3aeb0e4b2d6bb474a",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -2568,8 +2568,8 @@
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/",
       "titulo": "Homenagens de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/index.html",
-      "assinatura": "9a95954bf417487fd62942045d709f1de38a188ce5ca7ec553100fc0b8a46f14",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e6ffb3ed28ca9fbdeff70fa2943d75581ac2565d4c08a18ed0bede23fac38d60",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -3840,24 +3840,24 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "d9ebbc288406c27bc05e8e319ad7dea36128523d6d87f10360f5a471b3363018",
-      "modificadoEm": "2026-11-29",
+      "assinatura": "d1e0ef98e7d55d32ba9d89784b59213e81c9c5d52155080da7b8d01a118d39f8",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/contas-da-camara/despesas/",
       "titulo": "Despesas mensais da Câmara de Araras | Radar Araras",
       "arquivo": "contas-da-camara/despesas/index.html",
-      "assinatura": "fcd6b7ac49ddbbbac6621fc87ec1f58c6a7abd6d1d7573dcaeaa9876d2148f48",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7b7de1b13ec860ab146d1029c9cf5b39e965f958e84ffe368105fe7eee86686e",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
       "url": "/contas-da-camara/despesas/2026-11/",
       "titulo": "Despesas da Câmara de Araras em 2026-11 | Radar Araras",
       "arquivo": "contas-da-camara/despesas/2026-11/index.html",
-      "assinatura": "8c7aee08dbdbab24f0ffe85cec31fd810bd6cec9a0f1ec36b2976d497c72fc41",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "024b7554b89cb93a0ace278bbdddab93ab384fecbc7063819ff6aa1e0e4b664b",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -4072,8 +4072,8 @@
       "url": "/fontes/",
       "titulo": "Fontes oficiais, metodologia e limites dos dados | Radar Araras",
       "arquivo": "fontes/index.html",
-      "assinatura": "01235494e813ad6dabe25312813e33d385d7a008a2ed7d207fccd73b95ea093f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0bc289edeb7024bd2c45271b27ee938bee9e15fe5a98a30a4627eb0dcc9aec53",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
@@ -6752,8 +6752,8 @@
       "url": "/propostas/homenagens/",
       "titulo": "Homenagens na Câmara de Araras | Radar Araras",
       "arquivo": "propostas/homenagens/index.html",
-      "assinatura": "66bbc97d8be120874a4da55c1db01cc45a9827ffc38bccf32b649886c3e4bd8f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "18da1ee4656d477aea25ffbd7b5dd850138b30caca648063dd31b473696d2b31",
+      "modificadoEm": "2026-12-02",
       "noindex": false
     },
     {
