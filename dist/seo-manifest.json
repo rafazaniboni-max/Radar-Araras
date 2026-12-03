@@ -1,23 +1,23 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "dfb91c5d97381f719837",
-  "fim": "2026-12-02",
+  "revisao": "e317b73bbac0c5312e2b",
+  "fim": "2026-12-03",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "53177a1f8b6c0d510cc7ee769b0a4d28283819f1ab2e7db7a4cdaf15171a3a25",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "2580b490ea19d1406b1960188f6edf4dbcd73af53ddf167b0926895d4c79a69d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/",
       "titulo": "Vereadores de Araras: propostas, presença e votos | Radar Araras",
       "arquivo": "vereadores/index.html",
-      "assinatura": "f42355e33027d3facab0c2db35bcbf40f43073dbd27aceaebf01753ad6919b38",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "41468a09684d4a5e55846e4edb41a9e6fe875734c35998bac7b97a33fa29c3c0",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -544,8 +544,8 @@
       "url": "/vereadores/bonezinho-corrochel-191/propostas/",
       "titulo": "Propostas de Bonezinho Corrochel em Araras | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/index.html",
-      "assinatura": "543a9f964e9d74d430af9e73b0a841b6de461ff5db5e1621e5bd009df7261162",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "d298f01b997ee2dfadc9ff080da08724092dad0554d90f262002fc085e506dc3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -728,96 +728,96 @@
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/",
       "titulo": "Homenagens de Bonezinho Corrochel | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/index.html",
-      "assinatura": "e6bb6213b9b315758c95674920bffa4763124eaf141376aa1fbefcfd7933db95",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "1511515dc81c2ff4abb60a355a2f4e71abe689a49b07e07dcfbe21a148ef490e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 2 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "af38b0433876d0c1b125ecbd9f4c22414b97b72061fb31c73999a937af4b03d6",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "458cfd914c9d0897fc0037dec79e3421e314f80326b7e5548dc01df9c3738810",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 3 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "7496d12c4ad944a9d1a956e807242f80363effad3050ad571e84ae7c9a40706c",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "12951d81f4006d1efc4a485e392f5d2effccb94a92d1925317614f72aeb850d4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 4 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "db2ab1e5a9b1627cf0af0eabdecaab3502b799d3a7792729c21f7faf0bff309c",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "98c80d8e4afde30a0d5b8477f58c6ff7a0a69992ed413edee27f26b091b668e2",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 5 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/5/index.html",
-      "assinatura": "650d02ddd16b268fe1880593ced16cbe93adf997739f91843313b0149b092b88",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "8b7accd7dce1d4edb717e8cc64b13b0bc7e081d0cfb861572ca1c2247abb8b82",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 6 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/6/index.html",
-      "assinatura": "824308694e2f9c35d5e96a29416c60d51117d04e513217fcb4b45760cb528439",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "e01864f22d5d89cad96663663be9ba8341cd4da7b854d16093e3780c293295ec",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 7 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/7/index.html",
-      "assinatura": "57921dc263002c9c4936d75557676203e61f72ea11f93f115f18b295e6079fda",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "7e470f135768cf1b53fef7d37bc87cfba8286eafa3a8fd9beda08bf09a3c4ab3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 8 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/8/index.html",
-      "assinatura": "def2ba76c3c03d0aaf52ba0188b6e90225fdd77f89fbac9d1bd18b1da7f9bf75",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "7fa89d9953e353246359b0bd6b7315b8006c1c834affd8efee6ad34ebcaf8bdf",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 9 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/9/index.html",
-      "assinatura": "e46243eb8ba2c07fd8e04943dd78e0f99464c5056b024ee3021cfdc69fb341b3",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "f39daa76cf55ae2132d82351a02ec12cb5a5f92422a1bf3d574c568de256e78a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 10 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/10/index.html",
-      "assinatura": "73654fdcb764c643b6840b9b7dc8c4b64d1385b8c0a865f6f23e88a1850d9230",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "120447865a8617fc8b1b9663f201d48fffca0509b26c210704f3789d08157d50",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 11 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/11/index.html",
-      "assinatura": "f1ea6f3b021defa7f9863d803d595677f61c199a6c7d5ffdef92ebf53aa41165",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "4e87c1dc085ffd7e44af9149041dbf4d04325d5fa7f72f4f6429695040e0624d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens de Bonezinho Corrochel — página 12 | Radar Araras",
       "arquivo": "vereadores/bonezinho-corrochel-191/propostas/homenagens/pagina/12/index.html",
-      "assinatura": "ba95f51cb57cbf99216e89583661a702c72b97d58bb1bf5eae679c38a38cf02d",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "9cd19f5bc26bdfbbc468b61dd73c4698cb013e50e1b2d773ab6fba8eb5669cd8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1168,8 +1168,8 @@
       "url": "/vereadores/dr-donizeti-4591/propostas/",
       "titulo": "Propostas de Dr. Donizeti em Araras | Radar Araras",
       "arquivo": "vereadores/dr-donizeti-4591/propostas/index.html",
-      "assinatura": "ceedd6227116efaac55117f3200d4c6ef98305b5cf42d05f8680a314aa02f699",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ff76246be8ac15053652d8dddb26336aa9e27b1cc597f6928d0f5a355c1078f6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1232,8 +1232,8 @@
       "url": "/vereadores/dr-donizeti-4591/propostas/perguntas/",
       "titulo": "Perguntas e cobranças de Dr. Donizeti | Radar Araras",
       "arquivo": "vereadores/dr-donizeti-4591/propostas/perguntas/index.html",
-      "assinatura": "24878f4b0837fa6342f628529a8c1ea3bf4f67ae32c9959fd54594701a377152",
-      "modificadoEm": "2026-11-19",
+      "assinatura": "8d95056ca24575839123f10b743efd651a1c6c490c545c9bb61ce01f57b13aa4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1624,8 +1624,8 @@
       "url": "/vereadores/lucio-casa-bela-4625/propostas/",
       "titulo": "Propostas de Lúcio Casa Bela em Araras | Radar Araras",
       "arquivo": "vereadores/lucio-casa-bela-4625/propostas/index.html",
-      "assinatura": "a91288fd39e59d9be94bf2f8174b9f5d52f0d35b5c132161bf77960141a392eb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dc46798eabe6d70c9c798f9aa1208d4ad3fb3de6fa365c48ec6e4150140f77ee",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1696,8 +1696,8 @@
       "url": "/vereadores/lucio-casa-bela-4625/propostas/homenagens/",
       "titulo": "Homenagens de Lúcio Casa Bela | Radar Araras",
       "arquivo": "vereadores/lucio-casa-bela-4625/propostas/homenagens/index.html",
-      "assinatura": "9d88d2758ea10c03ce388e705df61a722bdd969eb0f54627721c0778ecf0fda3",
-      "modificadoEm": "2026-11-19",
+      "assinatura": "c56d270a322fb22e167060c7b2c02e4acce9e5ee606ea7ad43f92f6df5e0dfe9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1864,8 +1864,8 @@
       "url": "/vereadores/mirian-vanessa-3912/propostas/",
       "titulo": "Propostas de Mirian Vanessa em Araras | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/index.html",
-      "assinatura": "27f9b4df8a1a42f05b11e3b8d147310639c7d80cc15c082af926b204a393c994",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dc244d845f0f5b8b238c6fa9c4d7934408c6fec3b20c76fdc5c66d441d1c95ad",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -1992,224 +1992,224 @@
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/",
       "titulo": "Homenagens de Mirian Vanessa | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/index.html",
-      "assinatura": "47b945bb792e8123e1b9d58600fc6db43bc179aeade3cec3aeb0e4b2d6bb474a",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "d03be87b2589853880b70570611ed7c0a37c6d65acbf375b5b182716a4e71cb6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Mirian Vanessa — página 2 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "2069ff6281b5889aff624493958e30edc53afa578b1ef528c00b9cfa46dded2f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4a69870119c076125d49d0f1ab21be0c1cd5ecd802f6bbd37d645dd8155410ea",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Mirian Vanessa — página 3 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "cd7999fe020f0a1749ec0aa80285d527332186d58a370c93c023190b0c36e504",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "07e11c03202863548873eea3d750c7302e53c0980e8f96175c4ce8e4189d2bb6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Mirian Vanessa — página 4 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "de07ea0bbaa0e39714a17b00818aead54d2eb4503c09dc9955e5cef0f88f74e6",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "73261dd779b5ba7d9934dc0272c14eecdf05ebe3bbc1765d62c6d35d54d8b5cc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens de Mirian Vanessa — página 5 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/5/index.html",
-      "assinatura": "cae93d3cc19afdbb7dc2dd282e965309165ca4c9ceb7a4a2b6639b4cfeb54971",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "497e4c0cce30e5cf7597d60b454ba33af065662e91ef023380867a3eb46c7389",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens de Mirian Vanessa — página 6 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/6/index.html",
-      "assinatura": "2c5e8dcff3ca6fa70f0ad934767016a0e8d29cd49175dd020b6b15486e3e3a66",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3de73464b673a0691d581c108f2ba43ea577da2859fc2d9952b447989e88f614",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens de Mirian Vanessa — página 7 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/7/index.html",
-      "assinatura": "523e03161a8aaae8765b4cf08e9da95f0bc1a6517cbb8f1fc061c5c5477c66ff",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a2a0dd0720003c48a542880655f8e3fa28922e647ba4eb8ebff686b3f57811eb",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens de Mirian Vanessa — página 8 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/8/index.html",
-      "assinatura": "1728aa1733fb851ed9868738dc37975fc6f77c5109e4077f0250ec52eda2521b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "164c4c28069d1108ebf4147019902e73c557c68c4b3498e43b63960e376f1c1e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens de Mirian Vanessa — página 9 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/9/index.html",
-      "assinatura": "c70909bedf293bf96fa15d7c782fc984c357efea968574a77c3b3bacb919cb02",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0b2815ab59cae255dcb5d15d368e06eeaf2884e573a1f73c3d9b91b822f5ba08",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens de Mirian Vanessa — página 10 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/10/index.html",
-      "assinatura": "64c23164bedc2949f6eca2fb09fdd030dcab04e2865a1b1182b07bd669df066b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2969073c044d0a6f31fac200d643f90fd9491afcef373f99d092d38b1864754b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens de Mirian Vanessa — página 11 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/11/index.html",
-      "assinatura": "a14825177f02b59b2a14b11af0cd2bb5dcb6ee3075da3cae5ec4ebebc85c22e9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "38a25e8db4cb280c969eaeef642db7eb9c674aac5946b62ee3eb7526a97e3d6d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens de Mirian Vanessa — página 12 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/12/index.html",
-      "assinatura": "ec78f75a87585d5f8c3aa6524e3d5aa6a424f09925c6b2225a8223c02dc8f0b7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5537fe9def96fac66dc5e422c1465b73ed20d4599ae8b4168ee174418ae035f6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/13/",
       "titulo": "Homenagens de Mirian Vanessa — página 13 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/13/index.html",
-      "assinatura": "a27f4713fce1c31a7f7c9218ca1da105b887857a101fc75715d0326a61f4d13b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3e434132881178c9fd8fcaf65f7005192b3faee125eaac26f79bdf78b199706f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/14/",
       "titulo": "Homenagens de Mirian Vanessa — página 14 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/14/index.html",
-      "assinatura": "295d294d201bfd3bd26d7a3abeb9bf6fd3d8a0c93f380d04b76384c447c3e35e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "b8b2a7c7f685fc7d3ae6f7515da031c31bfad56ea0e486da4f1ba1833f304478",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/15/",
       "titulo": "Homenagens de Mirian Vanessa — página 15 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/15/index.html",
-      "assinatura": "cfd5f9d24dd68054fdef1938c989fda155603b02b5df06d06b651effa17bd35d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3ba3efac2694adca071ccea293f0a574b0456174e18f2c69c4893606fd0b3d49",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/16/",
       "titulo": "Homenagens de Mirian Vanessa — página 16 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/16/index.html",
-      "assinatura": "c493c6e6ac4b4d20dafbfd54f18c83da91024ea8b6d1dff48f11061514b0ddc3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2bb917efc26a8297c575e8b4d8562fec90a747a93b711fa401f4613346a8c0ca",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/17/",
       "titulo": "Homenagens de Mirian Vanessa — página 17 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/17/index.html",
-      "assinatura": "0b19120781b35d5b083b6b47bb11a47e32c09658e8556bb17b512302ca306ac0",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "11dfd74cd3dc742e1ee4c03cc6c9735ede46d81102d79f1de3ef2aa69d61b1f1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/18/",
       "titulo": "Homenagens de Mirian Vanessa — página 18 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/18/index.html",
-      "assinatura": "7e82f607d88e489eaaef5296a894fa7db1eacbe9c7ef5a4d79b90fdb9a9ae14c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f68db61bd0ea32a21fb95220da7d437fa2e73f4d74bb6cab96d4b51971c12247",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/19/",
       "titulo": "Homenagens de Mirian Vanessa — página 19 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/19/index.html",
-      "assinatura": "7da6dff56cf3219a38ad43ae6414d29340722bfd36e00531ac67c80fcce33550",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e033a43e6db26862e686d6ca3727181721e5249fd69c8efe1870e5bf8d607c36",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/20/",
       "titulo": "Homenagens de Mirian Vanessa — página 20 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/20/index.html",
-      "assinatura": "44f18c7f029c026cdd6337750dc63d0f2a4fb597247c5972a77dff856a1df490",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "13f7d0f382e16af9470c0492cbec927bc85650379da7fd46ee465659c02b105f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/21/",
       "titulo": "Homenagens de Mirian Vanessa — página 21 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/21/index.html",
-      "assinatura": "7d2713e2b79dc41a6059f221ce5ef970a5b91b02ed3208ea9311c5028a31a3a9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "b23ffa503ef372f4c0c1df0dfb6bd9598e3e29c0efacc126a7949f72209c0566",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/22/",
       "titulo": "Homenagens de Mirian Vanessa — página 22 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/22/index.html",
-      "assinatura": "93aaeae3afac7ebf3d5aea284dd58dde7af9c0d91e423245617670187ada0115",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7e826309316887dbacaab479292c1c241b4912d191b1bc646d93d134e574582a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/23/",
       "titulo": "Homenagens de Mirian Vanessa — página 23 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/23/index.html",
-      "assinatura": "39e4422c1a4c655d84a61f3f528c5036b4e8ce90d96c2aab2ae160d7575168d8",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d01a023605078f67ba7f3fe2cd64a8fef9bec19d9297b302056f3a81b855161d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/24/",
       "titulo": "Homenagens de Mirian Vanessa — página 24 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/24/index.html",
-      "assinatura": "c56a20ebce9908a803671bb2d4ff4d518c69fc00dce0a2da6346c1e62fa7c599",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f07acf0b283d168ba80a3ef25bd135dd7d0adbaaafcad957db46222724f96d83",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/25/",
       "titulo": "Homenagens de Mirian Vanessa — página 25 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/25/index.html",
-      "assinatura": "0527f976fae35b499ea537638c9c12e8ce919f7ab90259fdc9c162cf806fc188",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "b62f977c73b70b8b4254f093931bac0e1e5309907175e5fafe86c413da8d79eb",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/26/",
       "titulo": "Homenagens de Mirian Vanessa — página 26 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/26/index.html",
-      "assinatura": "66b2e03a9f61d370390712000cdff1200a7c5ccd61b36c4cfbb4f47cfff899b3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "9431eda2716f02ec1eb9f626af8ebacd98201725903a1bfc4c2a662695f07673",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/27/",
       "titulo": "Homenagens de Mirian Vanessa — página 27 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/27/index.html",
-      "assinatura": "7f768db0e28a78ee6fb0075426f9f89c632bb5e1206143761bc9e79122a305d2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4ddcdc00ac5d52a55c11c1e324e90aadac71094ce8e48099c7d02d7a7b77b618",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/28/",
       "titulo": "Homenagens de Mirian Vanessa — página 28 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/homenagens/pagina/28/index.html",
-      "assinatura": "5b4744d8ee75535c1030498848697191453a72486765e99023b5f33f40960638",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "488b8fa6417d678101c17c3d312a5198ddef5a94837a7121c074c3d2e683e310",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -2240,56 +2240,56 @@
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/",
       "titulo": "Outros de Mirian Vanessa | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/index.html",
-      "assinatura": "a1d70e7a4b0a6630cfdbf4a4e193d78c2aeb9362e2e7c2ae1dd21150982a8deb",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "6e47ddf5035411af5ddbf3b969cf5ddd2d672c19034fe98bb5be667f69682c6d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/2/",
       "titulo": "Outros de Mirian Vanessa — página 2 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/2/index.html",
-      "assinatura": "28ee85ed47a36e7bac872394adfc4f097e025ce49ad2cc847efeb306a948bfda",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "f33d0f51d806cae287611c84361c0b2b9c01e1873f8bba9f15094b2694f83e5c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/3/",
       "titulo": "Outros de Mirian Vanessa — página 3 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/3/index.html",
-      "assinatura": "fa63b2ff022eff8a880225b4153c5e33bab375eadaf6261b424fca7ea6302ce7",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "a9733b50d29bb0a2819e5d992a8cb80c8c80e27398a78e5548740d74f8590f32",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/4/",
       "titulo": "Outros de Mirian Vanessa — página 4 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/4/index.html",
-      "assinatura": "a8dacc9b0a1230ae354fcbcddd02dc93f70570819a205fee39842bc416154f60",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "dc21cfc2348935fac3a8342ae7c6fd4309e3acaee077f64372bd2aca2e1fb779",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/5/",
       "titulo": "Outros de Mirian Vanessa — página 5 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/5/index.html",
-      "assinatura": "9b9fa8b2f187436f9e16f6fcfa0dc7c03cc0805b800a2ec298af0c2b77e1e130",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "80c6197865fd8a02dbf19f82c8914938ed57e9cb9574d8d181bbb311d4f02fe8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/6/",
       "titulo": "Outros de Mirian Vanessa — página 6 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/6/index.html",
-      "assinatura": "99938963c8cd67d7d80d0b68f69871e5ad3d6571d2dcbac7a940996bfb375c70",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "98fce413f0acd82927b4bb1f047318f1d745bef3c9b16e60aad27460f3f668f8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/mirian-vanessa-3912/propostas/outros/pagina/7/",
       "titulo": "Outros de Mirian Vanessa — página 7 | Radar Araras",
       "arquivo": "vereadores/mirian-vanessa-3912/propostas/outros/pagina/7/index.html",
-      "assinatura": "33e22c4aac4f5c63636872d57111a2d71f04b307551f68ddf7595ef22e51866a",
-      "modificadoEm": "2026-11-30",
+      "assinatura": "06071a8e935762b7a5eb372265c47df05b2eb3787078a1bee56d2363a131e7a4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -2392,400 +2392,400 @@
       "url": "/vereadores/rodrigo-soares-3833/propostas/",
       "titulo": "Propostas de Rodrigo Soares em Araras | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/index.html",
-      "assinatura": "13b63b3e3ba4501e0a98a8bdd7dd6cc497a987f38e0bd6bdeae105326b4c42d4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "01ed0dc0055f81e70bcc06bb25925110a6b7c2df79f29a94b1ef692703b07490",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/index.html",
-      "assinatura": "a3f39129514da52e519a518b314179666fb0be43ad21341e666a289e14707fbf",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "74b55ab1d8f4e4c13577e11b8e2fe64316b3929b415bda0a857101e9b83c0626",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/2/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 2 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/2/index.html",
-      "assinatura": "8310b1b0f916587f55c825ce5f3c23def480d8aa8d1e0045f212919c2c9dbfc3",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "b5566af47fd59737d423328a31d4d36061c7ab7b4f5ccb26f28d181d16377576",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/3/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 3 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/3/index.html",
-      "assinatura": "76a65b6286a3030faf0879a4bd44a30ca652ed7f4f78f7f42e50e502f8e5f80d",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d8645bc9c3e0c18c8f0fd93f2a60368969ca43dea298114cf54573227607d190",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/4/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 4 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/4/index.html",
-      "assinatura": "e59caa19d31e255b49f7eae33ca7c8c069554002c98fddf3877b3dfaa8ccefa1",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "224347ba512dd829e0a493959dd2698b8c239cead748f14225206d0c10b1a48e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/5/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 5 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/5/index.html",
-      "assinatura": "6b7343742b8edab956bc8ee6e3f5cc02095f38103639b3275ef673e33d0526c0",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "cc8566c57eb39bb8417a17a11633dc22b11ae5f69cf5aa53c50d201a101bf644",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/6/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 6 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/6/index.html",
-      "assinatura": "c67017b3fb29ca348618cd7220140523f715950d9ac9975baed973bcbb4cd9a0",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "9c6ff942446ffe9992a9fcee70b926e6450693a4a9084913e330bf8b1e66dca5",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/7/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 7 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/7/index.html",
-      "assinatura": "3d438d1a3b1557a827a8a9ed714c99094ef7041316974b5b7b38a393b53cdaab",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "3dc813a4c4637865d8cd1817b45035601361890d03d63b1b25e5eaa0ad9c016e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/8/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 8 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/8/index.html",
-      "assinatura": "b2f74f9b4e637310406fac1e72b732fb37868796844f7ceff33e1195e434585e",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "ccd886f49eca0acb5a62b71033bf43d006b00517a0230180f07f30b384900113",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/9/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 9 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/9/index.html",
-      "assinatura": "9d5f15dd6423d458a557dd4147e02fbd991d74280d40b7d348319b58ac7a1af7",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "f3bcf4d93b33ff8468c87ee649cc724f6ef0b737fa6b50f11bd628bf2dd58366",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/10/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 10 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/10/index.html",
-      "assinatura": "64b43e5d95a7a3f0c1e8b5605127bfe0b9a6e30f7d352d62d3e255ab5675fb06",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "a2a56187cfba16c3865bb7aeaea8dabe899d095b140f307aa312ba4257bb1a1b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/11/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 11 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/11/index.html",
-      "assinatura": "dde17c1bae5dec4a9dc5ccae065d370593feb376c1aecd69be8a03d10bde7fed",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "9b643237ccb17fa33416484b59e484fc876e7608ddba1c8056c3ea47eaf7e823",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/12/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 12 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/12/index.html",
-      "assinatura": "55b7624532e79ede7f63a5dd56f5775ea290b1bdb238eef02bbb8518931ae0e5",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "545db761c4dedfc3a12189403184a5314da5540b9c73ab72ae1ba0b1f2beac88",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/13/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 13 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/13/index.html",
-      "assinatura": "fcd4928f1e8c7be66155898338004fbb89aeecd4b57725aff60eaa356b078ca6",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "817f34816782529d64624c6e7b19895c7b0aba15e7a0cf1a93ab65b5523ddd3d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/14/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 14 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/14/index.html",
-      "assinatura": "b8d7a4e2377abe79572b568d496fe7b69d62603abc4dc024474b4830ebff8f10",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "0bd1a8a4bf115a91237690e759f730103acc99c4a7651e97c3b5b3763e77d9be",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/15/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 15 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/15/index.html",
-      "assinatura": "d074588a267ec9864d89377c914d715dabfe38993fc9f8e72404e5b82b28a59e",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "6de11251c9ae38774c839526da495472a4dc3cf24ee8a34c6c0e28c5e07aabff",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/16/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 16 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/16/index.html",
-      "assinatura": "49b875ae9f2b1175e45e912a3183089945e380103d47258babeb73ebf4095275",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "1b4505062e4d8540f566a0fc2085de04d2be92b52fe38e8d7d78ec9421178c25",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/17/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 17 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/17/index.html",
-      "assinatura": "2907eb76317fb40c141bc0f17f707db7dff1ab14c9077a183caf24605122baa8",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "b204302a3f7a2e1eb2cf49c0b8332656f03502c16030c955dfca4804a4aa24f4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/18/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 18 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/18/index.html",
-      "assinatura": "6f1e4d48c9da58c481fee472a33cc047a8f9591584fd3698018a383b9c21f5d4",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "cb8824de3e4e669370261d6cb4eed7b7d380d07b3b45d9a31c8421507df68566",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/19/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 19 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/19/index.html",
-      "assinatura": "485ca09d43f1b1efc1f2bc1b60d4be9913038c3948b45290335f3f30a608289e",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "1ce602a599d6facf4c8be95ba658b44f9f89c1c1e065b9b780ba00915b5b637d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/20/",
       "titulo": "Pedidos de melhoria nos bairros de Rodrigo Soares — página 20 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/melhorias/pagina/20/index.html",
-      "assinatura": "945dc6a95970f4946a818b96f392987d2914335a8ec5323a7b9eaa358b2ccaf0",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "5ef5ace128641c9c6e70755b6c26862a32a93c1bd06abb717029bbcea36e4a84",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/perguntas/",
       "titulo": "Perguntas e cobranças de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/perguntas/index.html",
-      "assinatura": "df5c0f4da98eb82657b28e18476744976fd786c90dc931447ecfb92caf706cd9",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "15ccbd9852850c66cf35d4f5fc7c8bc4ae960f6ac3d18551f05132fd0f4174e0",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/",
       "titulo": "Homenagens de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/index.html",
-      "assinatura": "e6ffb3ed28ca9fbdeff70fa2943d75581ac2565d4c08a18ed0bede23fac38d60",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "3e26da060dadf64c6436938a2d4565094455670748cc9a6957c4b79422ea1019",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Rodrigo Soares — página 2 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "f17e49835e624ab56ac13763877c3d8e616d853b1b0a22415f2abe330a229c38",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "edf43b41b1792fe46162709ecaaa30785e81ebeefa43364045ac9f0b44c89a30",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Rodrigo Soares — página 3 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "c5d478b086334f17d82d5288a3f8c874ec4c1bca28b8d94b77264ff5f488e085",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4338437d85ad2b0d138eef9eb937f7dd7c3ce89e3e824c39a7a635e4cef57534",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Rodrigo Soares — página 4 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "a59164a320ea63642d46c20b696d9c0539b483a8a04cad1fdb458677f328608c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "433fa682be937b7ea7a2502dde1ec83860bbc0694eda1b5358bd66d126c29727",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens de Rodrigo Soares — página 5 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/5/index.html",
-      "assinatura": "d47b1b62a41242b12b24d155a2db4396aa9fffff57cf6478aaed5ef45627db72",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "748cc28ef93c7c2089166f0fa754b4cf9a5d31928fedb8dc00b6db66368f8a48",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens de Rodrigo Soares — página 6 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/6/index.html",
-      "assinatura": "edd6927a5c565dbe5cfb04003ab3f2968d1aa46fa828de976cba9f67ce2a343a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "383fe86e5efac952fa71557d9e47fede79022171467ac3fb5be43db221c1f43f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens de Rodrigo Soares — página 7 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/7/index.html",
-      "assinatura": "610b025c5496678409caf0cf19e7cc83210acded1a96138b2382cc38f253002c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1c005e0d2057d00aeeb69099e8dcaee9ec2011f2e59cb68ec4c479c89373b41d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens de Rodrigo Soares — página 8 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/8/index.html",
-      "assinatura": "606ae7a24ea2f9e982c925dea11748bbf960ef04e223a7fe60e6069127f5030c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "db9c5b5e51500a0a36d6d028a31b6ae8a13117c7ea39c86e70ebbadf23a44736",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens de Rodrigo Soares — página 9 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/9/index.html",
-      "assinatura": "8c192868c047ebccdb471068e21d63da1829282faa168b103189ac938a860c56",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "160524c336fb0c3407cfa1e4d752ac48b5025579b22fa9d79bc92c78f354a0e4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens de Rodrigo Soares — página 10 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/10/index.html",
-      "assinatura": "4966fe92b86fa35ecca2d8126542d347cfa6f625f228d352d36a099c4c3c4737",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2b10b13fdefdcfb1fdb77902f6c444227dbb79cef808f1644d8e4ed24e8cae17",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens de Rodrigo Soares — página 11 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/11/index.html",
-      "assinatura": "66db06df1d172b60771545a200bcf0af7a43a4ead970174177f10985def2b006",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "68733f8009080b16628e219d70c446a73f98db868197778bee7e8b0d32aa0ca7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens de Rodrigo Soares — página 12 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/12/index.html",
-      "assinatura": "07f9d8dc51f2c1b91e2d17cfb7fa7cd70bb5316b951bc4cb155dda5d012f6c23",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1419ef970dcafaa6c506f40364907b28034fe1cc7dbd49be9c3332b2ef2f82ba",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/13/",
       "titulo": "Homenagens de Rodrigo Soares — página 13 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/13/index.html",
-      "assinatura": "04d02d8e55361570ea83d1717ea2e22c8093e37603c9453f9b930d77eed1f40d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4613a34567f56326acfd1324a9ba36c1d939710dafc832fb87a4ba9847408b69",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/14/",
       "titulo": "Homenagens de Rodrigo Soares — página 14 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/14/index.html",
-      "assinatura": "0862232f90ceaa1e7b4459282035bb54bb15406fcce3e9e9b6746d0067faec41",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "489495c3a86760c4fe66aea7b8d4cf43236eff682ba79a807b34469cc7f329e9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/15/",
       "titulo": "Homenagens de Rodrigo Soares — página 15 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/15/index.html",
-      "assinatura": "4882eeda7f1637e5bd44ac39c3e73d9d6b4f1b1d0fd778f090f77409d181369e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "815a07d8c2c5a0282040aaf4ddcc20238647fe8cf658a6c4460fdcb76c0fcc46",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/16/",
       "titulo": "Homenagens de Rodrigo Soares — página 16 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/16/index.html",
-      "assinatura": "196b66644d1f8aa4af4e8f7ea5c75d79450cca635611e9be3015619093d356f6",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f5cd1976f559de458fdefd2d7092c55ccd2d27ad8fb590a004ea3dc6042a0a1d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/17/",
       "titulo": "Homenagens de Rodrigo Soares — página 17 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/homenagens/pagina/17/index.html",
-      "assinatura": "c9c3bae438412105aa662a96c61d1187899c5c792c786ef19274aa428d1573c6",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "958f9a0f17367bd2fe4d2e83a31440ff35a866fa7fb477fdf4f0a89be3ffdea7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/leis/",
       "titulo": "Propostas de lei de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/leis/index.html",
-      "assinatura": "23182a274a3047f315f1064db8105d9856f5977a9140938b815ae70ffb90f2f9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5d1932ca215f3ce654ae9cd05a5a5796ea927f37d2a3eb16898e82cd69b67f97",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/leis/pagina/2/",
       "titulo": "Propostas de lei de Rodrigo Soares — página 2 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/leis/pagina/2/index.html",
-      "assinatura": "a874d7da15de08fe1b0a4ffaaa43dfc6c481bf060092bc39557e4ae73efae003",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "12f58079a06bde2ac3777aadae70e2c7246fd305a432c312d3ceb5cc0ef065c3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/leis/pagina/3/",
       "titulo": "Propostas de lei de Rodrigo Soares — página 3 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/leis/pagina/3/index.html",
-      "assinatura": "711e03e7283a89d722e27c50f479c15c09abb27cf07f409e59b750400af8be54",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "137e9905be970282bb568ca6871338d2b0fdab0ee22b2ea27ae7fd3648cded80",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/leis/pagina/4/",
       "titulo": "Propostas de lei de Rodrigo Soares — página 4 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/leis/pagina/4/index.html",
-      "assinatura": "9c3912347f3a7339d6e26d5f79a815947fe6809335ed08fb033a699c826a96f9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fb66f2dd13c28b03061732cc359e1877fe6147f43820108e89d29e77290d7949",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/",
       "titulo": "Outros de Rodrigo Soares | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/index.html",
-      "assinatura": "8ea59bb9e5a8a529fd7da24a0fb878cdeaebeea4f80024642124342f51ee0821",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "7c00cdae02b3cd9ce58e4cf83a3c82ae7816b4a426e5b2e8fa12499158cb73e9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/2/",
       "titulo": "Outros de Rodrigo Soares — página 2 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/2/index.html",
-      "assinatura": "9fd32b80ab4b94fa3c2526515a2d783092521d324be99453f9ae95681da6df0d",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d6e3dfd8c8094dad510786da5f7d4cb31b04b3261c7871b64b2b20cadfa75b25",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/3/",
       "titulo": "Outros de Rodrigo Soares — página 3 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/3/index.html",
-      "assinatura": "4f2d1abcd40a8f8a97d1c18907b6c8b3ad90c52eaefbb97bd6bcf16570dc2d3a",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "b7a84fc859587d1ba589fb6d5fcfc1dde4e010845c7afdb87799bf2a77f49c4a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/4/",
       "titulo": "Outros de Rodrigo Soares — página 4 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/4/index.html",
-      "assinatura": "fc1a0063d71cf5db2a1538635538101f54b7b868f233c841d1d36ba7f490361d",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "881111463e08bd2ae624002dc3d888a4c274055ffa5586d1785796cb6d870b97",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/5/",
       "titulo": "Outros de Rodrigo Soares — página 5 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/5/index.html",
-      "assinatura": "4b69aed6c463c0a357dbe3bd83dcad9b1d42f93f439ebac34edfc8e05c3e5fb6",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "c31d1561b9320496b604cf7c98b9f92a88599d606d0a7145e3c6f42159df9aee",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/6/",
       "titulo": "Outros de Rodrigo Soares — página 6 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/6/index.html",
-      "assinatura": "9690a00e943c55318102f5268b77811b93144de4934fbb96a356ef75c7722766",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d565ee62a7567ee26727702c40b2c552c44c943833a43f24cc9e349e52cfaea4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rodrigo-soares-3833/propostas/outros/pagina/7/",
       "titulo": "Outros de Rodrigo Soares — página 7 | Radar Araras",
       "arquivo": "vereadores/rodrigo-soares-3833/propostas/outros/pagina/7/index.html",
-      "assinatura": "1643fb94112722386a3cb4d00e8c93cc42ec61347c42d8999a43c8b8d43fe8d7",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "5246097e711a1c3a1f27dd602854c2976b667abf6b12544b75b9c8cbc5000faf",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -2816,56 +2816,56 @@
       "url": "/vereadores/rosa-scanavini-4627/propostas/",
       "titulo": "Propostas de Rosa Scanavini em Araras | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/index.html",
-      "assinatura": "ce0846d581dccd4490c2dbbc415b68c5ea4a83665e0b02ce7107f8072c6d5d35",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c76902196eaece4c17c64f58abb699c0eb1a14f5940fa4dadeaec1788116566a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/index.html",
-      "assinatura": "0e647a1d0aca0cc4ba8bb512e5d3b808407cb46f2595cce4e62683339883e135",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "04eb0b255d2df3c9c71a05807dbe946e88797e7213abbbb80f849ff6ac5d702b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/2/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini — página 2 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/2/index.html",
-      "assinatura": "838f6b6e4d0b9b1e5314aa41cbdca1d1a1ffffdc15be010ff1c817628037cae6",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "533eb363682746ca94d2e0451a0013d0d34c59022567b4e3e75c66b6188d59db",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/3/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini — página 3 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/3/index.html",
-      "assinatura": "5adec97aabdbcbaf6f7e2b5d607b3904a212e3983752456ae37ff92be93cbc1a",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "17c8358d44ef1ec476c0e713f92efdc878ee79a123f66caf3b1f30ebd2707db3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/4/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini — página 4 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/4/index.html",
-      "assinatura": "47ffa2f20c10e403eeb4340719cbcc7315f4fda1bcd231744e621067632f3555",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "b48ca383857bc61c91208f152f962ebfe9003b5d4ae223d43b116833f420c9ba",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/5/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini — página 5 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/5/index.html",
-      "assinatura": "d0f8c823470f7e64a8e76e95cde8de72770dafca286a0885065aaa4ce362b2a9",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "5238ecbd10fb98d68b3f08935a7a0577c2e2418794c5307195a4cf22999f1286",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/6/",
       "titulo": "Pedidos de melhoria nos bairros de Rosa Scanavini — página 6 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/melhorias/pagina/6/index.html",
-      "assinatura": "325aed20a1eff5ed39947136d523809a48a8e1ebd88cd6a5b68ef43fe57e3e14",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "cecb0a278cef17d73c45a9cbe61f3e11d2c6f62f93bf795778c1f269c11cc6f6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -2888,32 +2888,32 @@
       "url": "/vereadores/rosa-scanavini-4627/propostas/homenagens/",
       "titulo": "Homenagens de Rosa Scanavini | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/homenagens/index.html",
-      "assinatura": "be6d9f9740bc8234dbeb9e85eeae6a4bdf69b5277b194fc596c5e5105988c73b",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "310a336261b2d3d02a476a0102969c5ca37f62516a0d60fb1033cdf18c9fa4ac",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens de Rosa Scanavini — página 2 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/2/index.html",
-      "assinatura": "aa394bc81948d16ef47adb7ae30a39d39f2fe264e4f45bfa6b2f5ab367312e95",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "f7d709775bafa2d25799ef7bdc6ffdf25849a499e85f5e90da7d878882fb2a96",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens de Rosa Scanavini — página 3 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/3/index.html",
-      "assinatura": "71753dae86fee33e5be0b6a4893cf8fee3f69478f87f5bbdf84caab92be79df2",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "8855945dc16e57104158170641e334b869216096fb23b190e723387e23b31441",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens de Rosa Scanavini — página 4 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/homenagens/pagina/4/index.html",
-      "assinatura": "9d2343c985055d48d22eaef4a4089dafab66cf80402a4cd7e9f391c5262e3322",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d9a5183d8f308d6c79a2a98334c61204df8f7a5eba2255dac4866dce6c24e364",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -2936,24 +2936,24 @@
       "url": "/vereadores/rosa-scanavini-4627/propostas/outros/",
       "titulo": "Outros de Rosa Scanavini | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/outros/index.html",
-      "assinatura": "5b2fe021a8f468ec71302729cda9dba6afe4f7603b2f4e13ee8ce6d7936c7ba9",
-      "modificadoEm": "2026-11-19",
+      "assinatura": "7f1ce03aa38b6c5fa4c9ed409f7ecee0e3bb58650570e69fac9fb10b046c9440",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/outros/pagina/2/",
       "titulo": "Outros de Rosa Scanavini — página 2 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/outros/pagina/2/index.html",
-      "assinatura": "b6a81ef3e274a8f1d39de20f45fa4c2e4527e0261b55682427f2f25fb229747b",
-      "modificadoEm": "2026-11-19",
+      "assinatura": "81b98161eeb0ab63ed13a8e2a0bf4f150be54ea6c332d7b0bfbaadd99c8bde77",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/vereadores/rosa-scanavini-4627/propostas/outros/pagina/3/",
       "titulo": "Outros de Rosa Scanavini — página 3 | Radar Araras",
       "arquivo": "vereadores/rosa-scanavini-4627/propostas/outros/pagina/3/index.html",
-      "assinatura": "1819825c8c8baddd9a144c20b4b43fcc7cd433eb86717cb2d8699aa42a1fbc36",
-      "modificadoEm": "2026-11-19",
+      "assinatura": "b92620b1309781f1e01558ec5e963b79f1c6b882dfd363888664763f7d1f3d14",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -3840,24 +3840,24 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "d1e0ef98e7d55d32ba9d89784b59213e81c9c5d52155080da7b8d01a118d39f8",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "e5815d67fac229ca56281700500d475447e68d21eca88b76be849f3d8c0e7f1b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/contas-da-camara/despesas/",
       "titulo": "Despesas mensais da Câmara de Araras | Radar Araras",
       "arquivo": "contas-da-camara/despesas/index.html",
-      "assinatura": "7b7de1b13ec860ab146d1029c9cf5b39e965f958e84ffe368105fe7eee86686e",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "ee4dbb9125558068e3aa128efd826e40bf0c98637c1b44e117435855bcd4271b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/contas-da-camara/despesas/2026-11/",
       "titulo": "Despesas da Câmara de Araras em 2026-11 | Radar Araras",
       "arquivo": "contas-da-camara/despesas/2026-11/index.html",
-      "assinatura": "024b7554b89cb93a0ace278bbdddab93ab384fecbc7063819ff6aa1e0e4b664b",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "f9f7dabf4f46f73057f339c2f44b41a6ae57d5488e87848a491e318d24ee3db1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -4088,16 +4088,16 @@
       "url": "/bairros-e-ruas/",
       "titulo": "O que pediram para seu bairro ou rua em Araras? | Radar Araras",
       "arquivo": "bairros-e-ruas/index.html",
-      "assinatura": "55d2d669faad97605ca7715be520925550fda9221383e35151df323e84faf40c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3ee2bb58e3e12f8d8af777269351efd82b62e54364815fb7f8369c2226805631",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/bairros-e-ruas/locais/",
       "titulo": "Bairros e ruas citados nas propostas de Araras | Radar Araras",
       "arquivo": "bairros-e-ruas/locais/index.html",
-      "assinatura": "5f81ed3fc08c96f792fad77c4d2c11a9a733f1dc3d2046184d0d27dcc9a077bd",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "34ab8f7c3e84658bd30a5a90661afe8f01557a3105c82251cd07d405e7746e96",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -4301,6 +4301,14 @@
       "noindex": false
     },
     {
+      "url": "/bairros/jardim-santa-olivia-ii-de23e9/",
+      "titulo": "Pedidos e propostas para Jardim Santa Olivia II, em Araras | Radar Araras",
+      "arquivo": "bairros/jardim-santa-olivia-ii-de23e9/index.html",
+      "assinatura": "aab7e8e688157d53cc7f69b458ee4b10dec13d4f98532474218458378715747d",
+      "modificadoEm": "2026-12-03",
+      "noindex": false
+    },
+    {
       "url": "/bairros/jardim-morumbi-31583a/",
       "titulo": "Pedidos e propostas para Jardim Morumbi, em Araras | Radar Araras",
       "arquivo": "bairros/jardim-morumbi-31583a/index.html",
@@ -4313,14 +4321,6 @@
       "titulo": "Pedidos e propostas para Jardim Bela Vista, em Araras | Radar Araras",
       "arquivo": "bairros/jardim-bela-vista-532a9d/index.html",
       "assinatura": "567b2c4e94b56f1d01184029f6c38c4571243562fb545360e2a797f38c3c209c",
-      "modificadoEm": "2026-11-19",
-      "noindex": false
-    },
-    {
-      "url": "/bairros/jardim-santa-olivia-ii-de23e9/",
-      "titulo": "Pedidos e propostas para Jardim Santa Olívia II, em Araras | Radar Araras",
-      "arquivo": "bairros/jardim-santa-olivia-ii-de23e9/index.html",
-      "assinatura": "6601d22594c65aed1ad3dc59d082e080d51e0aaa92b8f59824870a8eaba9bfc6",
       "modificadoEm": "2026-11-19",
       "noindex": false
     },
@@ -4885,6 +4885,14 @@
       "noindex": false
     },
     {
+      "url": "/bairros/jardim-marimbondo-8cf982/",
+      "titulo": "Pedidos e propostas para Jardim Marimbondo, em Araras | Radar Araras",
+      "arquivo": "bairros/jardim-marimbondo-8cf982/index.html",
+      "assinatura": "1a0c3d019f63969e3f1d2566f1972cf75995e91b4aa8e9d861077eac26ce2548",
+      "modificadoEm": "2026-12-03",
+      "noindex": false
+    },
+    {
       "url": "/bairros/jardim-sao-pedro-84d157/",
       "titulo": "Pedidos e propostas para Jardim São Pedro, em Araras | Radar Araras",
       "arquivo": "bairros/jardim-sao-pedro-84d157/index.html",
@@ -4953,14 +4961,6 @@
       "titulo": "Pedidos e propostas para Rua Darly Gândara, em Araras | Radar Araras",
       "arquivo": "ruas/rua-darly-gandara-92f34c/index.html",
       "assinatura": "43e23e998cbd5249082fc82ea9e7072d8a013e6cd4c2df9605f3a2602915f8ed",
-      "modificadoEm": "2026-11-19",
-      "noindex": false
-    },
-    {
-      "url": "/bairros/jardim-marimbondo-8cf982/",
-      "titulo": "Pedidos e propostas para Jardim Marimbondo, em Araras | Radar Araras",
-      "arquivo": "bairros/jardim-marimbondo-8cf982/index.html",
-      "assinatura": "b514d0f3741df5b89e8f26e9b2baa712aede1d450b5c5b1292984a1649c01e31",
       "modificadoEm": "2026-11-19",
       "noindex": false
     },
@@ -5621,6 +5621,14 @@
       "noindex": false
     },
     {
+      "url": "/bairros/parque-terras-de-santa-olivia-c56cf3/",
+      "titulo": "Pedidos e propostas para Parque Terras de Santa Olívia, em Araras | Radar Araras",
+      "arquivo": "bairros/parque-terras-de-santa-olivia-c56cf3/index.html",
+      "assinatura": "1bce71fc5bb37d294e6d2d24b5e2c02b8d2bca2da2f0a7c5ca375b419cd3a498",
+      "modificadoEm": "2026-12-03",
+      "noindex": false
+    },
+    {
       "url": "/ruas/avenida-ignacio-zurita-neto-378728/",
       "titulo": "Pedidos e propostas para Avenida Ignácio Zurita Neto, em Araras | Radar Araras",
       "arquivo": "ruas/avenida-ignacio-zurita-neto-378728/index.html",
@@ -5792,1456 +5800,1464 @@
       "url": "/propostas/pedidos-de-melhoria/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/index.html",
-      "assinatura": "e4c76d580f3a521c529fc01c501a332fbd6772f63702c51bfeca49cf3602d8a1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f1d72f2916df1f1723e794fef9e804ccaeea92d63dbac84a0ecd6b950227dc31",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/2/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 2 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/2/index.html",
-      "assinatura": "80524ac82417d292927c11651594d7129a0268ad111c298b89a1ad9239c72a61",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "cf3349fa7ac002eb5423edfe113f6ac7622ee77432af13a12b89a7cbacb0cca3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/3/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 3 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/3/index.html",
-      "assinatura": "a66b787703cbe891cdef71250f00ae8598584788d1aaf4725d09c9906150c0bf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2ddf3f24b39d380f31ab93aaa2b72a0d84e72dffae52b9c27ded9c4234cea7b9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/4/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 4 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/4/index.html",
-      "assinatura": "368903d53596a8a1323c09ab1e65a6a97d60ccfa4c1db996ce864914f842aca5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1c691168245a8bd8c835dc9dcc31f9441385ef5bbf20a607a96f3ac313eaa9b6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/5/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 5 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/5/index.html",
-      "assinatura": "9b423dbaa043cfa57ffc3a72709f647901ff3c7bb64c497d060d557738e21d6d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2ddb90a28fba11238f74df3f5358743bb6600cb2900d962e891af75fbdd43997",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/6/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 6 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/6/index.html",
-      "assinatura": "a76aabddd2997af50ecfaf4a8b345e7188b97df8fbbd3a5315a07e6663369f14",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "36f1224eccfe7cded0560f49b489b121b2a9eff1c2e382852bc5f976ce161bfb",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/7/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 7 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/7/index.html",
-      "assinatura": "7dce17a350c5e1b2479ac456e78bb9023c27ce1949f186fde4bb34199abb026d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "625349af5061d9bafbcbb2e438548f971c1058fc06809c333b66b8db77e6c90e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/8/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 8 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/8/index.html",
-      "assinatura": "f97aa026857fe132c0490de983db3b812c7c51d73d0524b61e0bcdb87c9e017b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7331200546e6b55374a60008368bef1671b6346c304167d635cdebeafcd3211e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/9/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 9 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/9/index.html",
-      "assinatura": "653d12bd5658da025eac7177a89610977968a86fa5b6ea2a4c0a6fa896b0fea1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "96610e6fd38dbba679c210041ad6a0740510727a329fc8b8755cd86cbe731cd9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/10/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 10 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/10/index.html",
-      "assinatura": "35cc20429ed670bd69974a08d72c37ce2037d283af47ed251605b2a4f6be4c09",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ee5e6190cd3c7502a11aadd2545681e9cdf1e1831c7cb7ed0fc20a2c55760cdc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/11/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 11 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/11/index.html",
-      "assinatura": "dfd26282d692fc8e03ab35d465e4a80fc8d5dd09d015b7d8d5ed6bcd475b3406",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "be21887187721c01d9a8d9dc6a22a9ac18f396baa5405d6621e41e1e56688818",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/12/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 12 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/12/index.html",
-      "assinatura": "2d99bef57c2cd95708755f76903df402e551451565c85f556a346661d98c3a0d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "29955c881ba3e73b802a48c75be13066e198459e57cd410383fbdb512d0ccd56",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/13/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 13 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/13/index.html",
-      "assinatura": "b6fec32f2e8a192b3bcf41576c2453e64e4bfe7635bcfef168e65148c9c30289",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dee2e83d867ea28063b959b5870763783630648f4a5526198c7a908cf4ff783b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/14/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 14 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/14/index.html",
-      "assinatura": "dc013d8d3039a46092a31369c5b1136382d8db031e8a29a8f4eccd1ab52a09a7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "bc9c3f4851d7f0f91df9b9e7c79575d5002cde170989f0228d43745742337d2d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/15/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 15 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/15/index.html",
-      "assinatura": "ce920d33a671fccf795e9fefd8a7a0bb9c1aac57a47ab44da072cabf58a9fbe4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "529d1f5a3f0dab3e7388f0074b12b3f45ac000271b377d34630d137f7a1c036b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/16/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 16 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/16/index.html",
-      "assinatura": "94e09cd4102d3bf12c83e3116598f708bdb4ecebf16907d8e0ae42f5fe41994c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "40ea9b824514624627614e7480a29a7abe28a4b13b1b96646f3103c6a4040baf",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/17/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 17 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/17/index.html",
-      "assinatura": "cb62a2c696c597f0b00c5edee013d13a956c9fd4550a1acc68b15542d9f7c7b1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "38f899b12d3f58ea6c072c0f9e832346ffcc181780eaf28dc34376653c495c14",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/18/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 18 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/18/index.html",
-      "assinatura": "afae898a546461f8918189fddf013ed80f371756740fbd31a7465f57b23dbad7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8961d3613ee6c67bcea99f46b2302ff3b3a4fed57eaf731190a6b35057a81240",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/19/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 19 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/19/index.html",
-      "assinatura": "bd2d6e53a2fe449463784b9d0bd940ce424c7d4424727ef9431c8ec4171e676e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c4f10aa6838feee84be97267ccf24b5f26f212c3fd8d1f53dc632aea471d0ae3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/20/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 20 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/20/index.html",
-      "assinatura": "9bcde3de20b7525ac57fc146c1b530f4503d2222dffe5ee30f78ce23edc15bd9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8e9700875ab8563c7f48d892624f77843ad19b9127bb0c0907ca662a56516453",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/21/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 21 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/21/index.html",
-      "assinatura": "54bbb826fa389ce781ee0846f367ae0671e43d56f45f38042a6d32578d84feaf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5b354d4da405b6e33120e0247389a8f0ed51d90cde71bfc646f9348a6094017d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/22/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 22 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/22/index.html",
-      "assinatura": "35775343765c081c513131992201fb7c994bd488383e4dff1d403e65dd2a938c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7a44e6bd6fd3aa3a9f172a80d2a388807ecfecb01e0d3cb9bf6f8fed1d73dd56",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/23/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 23 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/23/index.html",
-      "assinatura": "8f9412470b2e9013d091003e1a8e884f944f61906ef06ff16ec201aa98c419bf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3104c1913b2a1d1d281b7f87365a11fb9ae095247afebcf1a90a65e5ab6b87fe",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/24/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 24 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/24/index.html",
-      "assinatura": "a85a6c0b1bfe62fd6348d0449d2fdf9055339a477a3c41b03d889f881a4e7dfd",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "21d0cf22a35a542943154f4d1618dbb13db8a3a0deed0d48272ad419ec43926e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/25/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 25 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/25/index.html",
-      "assinatura": "b5aff3290410e59d3f0782d891efda5e3721389251b139b0e543b42e19ab51b5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f7de91e3a602e41ff81cc0413d9569febbcb6bb780307f7979cff74d01d1fc70",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/26/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 26 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/26/index.html",
-      "assinatura": "df340cb91ab88ff2585a600d1a9c1317d334157780f7c2bcfa453f6931228f43",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "87d2e330b842d34c400988ab5aed2cb59d3f3a2b1a178d4eb750ebdbbfea227b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/27/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 27 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/27/index.html",
-      "assinatura": "58df1e6ed196b67968ebde41c48fac3d8934f27405574838b103bcac001336c2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "74c36d39c8038eb71a9c3572d5e5c8e49534120da4f792955bcdc999dcf2fece",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/28/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 28 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/28/index.html",
-      "assinatura": "dda2259a2791359498a306a2994da519efdcce2a71f94c63ddaa5a672e876ef7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a9c6e6c83cb3400c1935d42d79cb9475555753c0460e673e87b7881bae291125",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/29/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 29 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/29/index.html",
-      "assinatura": "10fc3c37c819258a5407b137d818d8f60fcc3f37d4eca08b414a5ee427667bc3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f27b8ce500f5daafb3feb96c332070313949035c6b897d697921fe19a275c099",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/30/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 30 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/30/index.html",
-      "assinatura": "c93cb5c49ebc7e8f706bf804a65bd5f6d82c7f8b9d110eabadfe09c70976030d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4c5492e894549b649ab33c2b5eaeaccffe1c8edc8c9ea18d085bb6ff892b30b4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/31/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 31 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/31/index.html",
-      "assinatura": "f2bdcbc06f3fcfb51b5625af62ff4c6ff32476708bd867908993ff660e7bc474",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "da36d9fc75957645573c65db688b0963044d9c3676c3b66b744cc19206bb9674",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/32/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 32 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/32/index.html",
-      "assinatura": "f298bccfa4029cdf27c117fdd9939f55f7c7654a70c3c472bb00a55e2bb56d46",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e18b9efbe614ab692f987fb8aa67e98dbd3c6ede518dcee9d88d81132a9e9508",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/33/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 33 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/33/index.html",
-      "assinatura": "9b21e1f6748560eaaa9a1d80f6b770b898f775aae02db37d110f45bce88402c1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d2923335d79da6e2815c42f0278bd76db410f31bd950fc4b2f43e4ab1f9d020d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/34/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 34 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/34/index.html",
-      "assinatura": "2357b9c79f00a95027d7c03b7d7202828271c5c50b2265c52cf08d995c218849",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7b7cfc89d1241a52891922fb161ad006395ba65062ba1407bfd165ba7f94a3d8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/35/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 35 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/35/index.html",
-      "assinatura": "e2395f924aeca282eda84703b84aa9df568ca8c0022cf567c05cc8ee89318220",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5cc1654b994e128df749f4b5139e9886901bdd27b331cc5153f8668db5c85a0a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/36/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 36 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/36/index.html",
-      "assinatura": "4f39be3a784e1678cceb7ad0ee6f4b5fd52ad3da5fe4de4882df88b6f02c9e60",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f47a4759f0d53680d8282a3e0c110600648472c7806dc6abaf5b2a0f29c9a693",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/37/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 37 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/37/index.html",
-      "assinatura": "e2ec21333456413a0a92b9c823d029518adb65f8a9f3b5520b4e1bfe1bb07c25",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f2a9dbf5b4d38a43ee4dc940edd5d2fa96ea43e6f4d611ca02a021b1523bd62c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/38/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 38 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/38/index.html",
-      "assinatura": "e6c197329d833baf005d9147468c3bda33229a0941ebf74ac08874ef0633479d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e31e3a57d1496a0b93076fc485b4ec634b0f4ff79df11c713df5360ed545953e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/39/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 39 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/39/index.html",
-      "assinatura": "4cf5c3e4903b46e4a55e4012dd8af729ec4ede1897e8770370ce0d9adaf52a50",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2c45980659a535d79703f408153888178fe6c96157b3caaff450b58b70663445",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/40/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 40 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/40/index.html",
-      "assinatura": "05b92015367e907bbdebf1085370525dda09be2b54290172b4b8e0e720b6e199",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f4a320acc15c7ccab99f97d4fe029c3f7a8ba70aeecdd89aab999a8fc55e7a2c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/41/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 41 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/41/index.html",
-      "assinatura": "5f772b7ca82082bba2c6fffb001aeb3b4d4672259e846452426c49ecbde63813",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "72a57e757951e6c36373de750426af345815ceba8b784fcfccbe3189e8e0391a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/42/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 42 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/42/index.html",
-      "assinatura": "6a4ea82ccf5bc7c0d6008417c311960f8eafe0ee549eea075121d05b2b232796",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ac35972747c4f799deed17b7a1f19bae45c3a21724058935614f881c50915735",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/43/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 43 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/43/index.html",
-      "assinatura": "3e8ed2ccb498848b83d950cda6f79d2395a580f42af5d3ef07e4aca7b89c5a06",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "07e0d03cd50bccd2565e15f92fdae17c55499411ffd7e2890a4f0bfe09480908",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/44/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 44 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/44/index.html",
-      "assinatura": "bfab87d0a1e40b4e6e878a3175a3629859c0d19651b0d4f59960a8ff5a330726",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a5a777e8439d512c9d8c377f09d862c0a183929cafb84b03153766611ab426dc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/45/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 45 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/45/index.html",
-      "assinatura": "e591ed05f6f5493480191ce6ab00b36d6acbc8c1f5ca4c092f5a3f5c1f752ba1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "689db701204c9e26ced92460ec21552d48ba4b2959f8d9b990af7090fcc78454",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/46/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 46 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/46/index.html",
-      "assinatura": "288440fc7ac9a54adf199c6d46520ae09b5142ae62478a92699c2ddb1f747aff",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3989bc1b5f09e684f9a3971cc128ee268f053460b1fb485d369382550b352354",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/47/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 47 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/47/index.html",
-      "assinatura": "bab9f506444421e3a848202f11b07bc7ee31547f22d1db951c0ecc14ab58d9d5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "93e6ffefca755e506bf364b6fb4562db6a816ea970293993ee7a111b679e404e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/48/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 48 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/48/index.html",
-      "assinatura": "3fb0dc47725c90d2c359b10567633c59a51de4767469c43f158006f653a9a2ca",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a249f9983f5fd60244d6c8e775e35e3bcaa1f16c5eddcda0f8dcc03db863471e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/49/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 49 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/49/index.html",
-      "assinatura": "c9b8be5a69c518997b53b25205ce758a1a5a7e270a3d4795f7f8be8510064ad4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e9f031bd43026a2fa4431a21b5005f1f3b220726ad91cbfa3747ed761fae1ec4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/50/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 50 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/50/index.html",
-      "assinatura": "744688c727241e7370d94b298dec6bd3e7c365e9754b36d021bd3012a55e3777",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "880db9159d47295fa41aeb70106b1c069fc867b0122a3b2fb642b114e71b5d94",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/51/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 51 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/51/index.html",
-      "assinatura": "995037874f957dedf99ed4f30997e29c4f35986255a1882bcc15364ae127cf40",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8a4b948c72038cc67ce9182f5fcd2e638d690c5768aebd4ebe4180556bd901d4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/52/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 52 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/52/index.html",
-      "assinatura": "94074f6a63de59e088b54d1817fee0a07f7c743c39ffe991b69ad21925766ef7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e0d83c0018d0638023174f708bbfd2c868bb8c16b29aab854a4161b5cb42f22f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/53/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 53 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/53/index.html",
-      "assinatura": "b7a203dd376c044a554c99ef58991468362b2d7c332b69a0301fc4499a6c4c95",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "949aaf326f81c5a3cd492a29d92a8efb80d2033f9bc1c9df610723ae8d950caf",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/54/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 54 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/54/index.html",
-      "assinatura": "7b3814be78af7d51421a2ad49aa744eaacb0547b4955855440b650a59a462f11",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "42abe79db6f555f5e2d5204b000e35e7f301dc3b78aa6598c37e27d5bc7b157e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/55/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 55 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/55/index.html",
-      "assinatura": "563d929c753380f9d60ea8cfa17466febb8d78598b3d810c0338f235cb48994a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dcbe17822b9451f88c8f1d2f18fc8b2420aefb733f79acd2fc47283fc7bc9d8a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/56/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 56 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/56/index.html",
-      "assinatura": "8faa231057511cd3c9b932651fdd8021a431c5b1eed5044be3bdaa8debd0e272",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5a7f05593d66b1e82faf7a9b17975f17beeeedfbe2f843c226fc96c2d1faca07",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/57/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 57 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/57/index.html",
-      "assinatura": "47a8a44181c491a1c0bb5e68fab47295776b3994deaf10520ccc2398d400eb07",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d9977e710025386026e9852877420f64f36e7669621aa67fa542f68cb1bc2c8b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/58/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 58 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/58/index.html",
-      "assinatura": "81cb00f012a24d9e439014f042e4a38b6607eb05cd55ce3db914717a52085cf3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6d15c78d3024ef06f9aad6c7a39ece2924d7816cd7a21f1b301927278a9eae17",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/59/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 59 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/59/index.html",
-      "assinatura": "cff68250df0df9f37d2c5985f8fd6b1e1156727c193b27e6137f83c24bb8d0b1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "15feeee11c7ac9688886e75f71778d2c5f300b6f2f9e7c546b347283a65b9c49",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/60/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 60 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/60/index.html",
-      "assinatura": "5006a0b3acd80e58d3b4499cfc97722f604a962ba8da98815454ad7f9d4b55c2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ddc8f8a1477c12f07ce75593ceead25cc3721f8be089a6103e92960e91aabdf9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/61/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 61 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/61/index.html",
-      "assinatura": "b0c05132985ff5a7c89bd9e4ebbf3747a7d611fb2fccd8da78dc7fb5a5e1142c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ec109dbef23f6beaa8c11893e51e78e3038a839247f64f1abca1abdd93a8067d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/62/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 62 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/62/index.html",
-      "assinatura": "158e706b154c4241c5e189a8bbeb67f39da9603fc492ae0ef9f325c457265346",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "61b75e5c647facca6a39cf5e75b97af6b6353aaab319d9508b52e28916570fe2",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/63/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 63 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/63/index.html",
-      "assinatura": "62059235c3df3911fd36f408b37cd214141e069994073caadf70e42a5a254d4b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "b332f2a9edc65a72db8a736e88bec8c53f26a25915f3ab92378ae580e11be13d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/64/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 64 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/64/index.html",
-      "assinatura": "6a04206c2c6460fde815b0d05e2689a4bc7eba8932a1b5699bb8976816b70e5a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f8dcfb6c83c08afc806cda39008bfdd27d6a9d4688ed8e8f3b6253c9967e9330",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/65/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 65 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/65/index.html",
-      "assinatura": "3638d31fd81caeab08bcbcf222203e97f8bacf86e89a28797924967fd545ce37",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2d866307013c6a7e84f27af1bd4d2405911b143465fe74c93dc4a51b3991f183",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/66/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 66 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/66/index.html",
-      "assinatura": "3d58be30798c9bc64a55b1a6d3a6c43d630f0a62fb9e3d6e31a475f9358ae0d7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "92f5d820b8163f19b64cdcbb855fe15886a6f6b467cb0430db3bd573e341423b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/67/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 67 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/67/index.html",
-      "assinatura": "09d2d8c94d21861da3d5102a9659751d89c9bc06726142e9dacda878bbc7cef8",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2f232ef16582892ea560cad56948a9c40257f0457f6d488a4a3ee8effcc35f5f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/68/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 68 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/68/index.html",
-      "assinatura": "922775017fb28d22fb55b377b8ad77e1aaef765d3f96fcc11af2c58da59d22a5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "876830b8087d2ed81cd88718a4f4353e0f3d1d42a55cb8c9b2ff91d8ffe9a078",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/69/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 69 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/69/index.html",
-      "assinatura": "c13703f917f3d25c66093c27ff1a397e2e2a1f03ad08afedd0df404f109ddf39",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1f27356585c51b99e172504a04bffac01ea895d3f726693195f56c6d71bc8449",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/70/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 70 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/70/index.html",
-      "assinatura": "7f04758d3218d786b3a988e9283e5cb513e1a9cc26d009b8f524e56cfee84944",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "9a6688361e811249d2dc22e190ed2109df1f588646051db6732262380e4dc223",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/71/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 71 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/71/index.html",
-      "assinatura": "28fcf582d97e1eccad1eba3d1ea5498264f882f9233ca8d66946a8e87bc91c3a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "878617c532fdfca4f51740e51bc5ce7389a9bd8e047fbf616b8a3abaedec4811",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/72/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 72 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/72/index.html",
-      "assinatura": "4499eadd35018bad282ba70dd01b7720e629a674f46a7b4347b45d90185664de",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fb46a852ab1e6eeff7d42586b307e498d86f8bd7e13d1437703d4bfa943a4c93",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/73/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 73 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/73/index.html",
-      "assinatura": "c53545f7488a1aa7e7aa2aeefd76494495e369767134ebf507dadfae391d1fda",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fc7d3ffa2e6512d7347645c508a35ad7aca1d1d558d06b54c30f064cdb810471",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/74/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 74 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/74/index.html",
-      "assinatura": "545b6c84d9bb1f3306071d377448cc8f0a42619b5fd78ac18eb2efb368754ade",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "9374b8a37de99d12e3c1303d7eb3c081c753a5dcd2b671b1bf26a8fba44c5a83",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/75/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 75 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/75/index.html",
-      "assinatura": "737f64909048b3af0a75da945b52dfce637b69d13d62c1d22105bbc14781b521",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "45fcab70dbe9fd176fecf89c032e9aedb713ab6536000f1eeb0fd3b6907fe7fd",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/76/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 76 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/76/index.html",
-      "assinatura": "c81f35f4433e611cbd862fbafc5028c0be562843e51582f58486bfd640f50375",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "88bf267f21dd2446dbeba0b61e8346f7299c44dda690cb0042d60f43760e13ba",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/77/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 77 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/77/index.html",
-      "assinatura": "c380ff15a447d4650dbbf4bcf0786f68d2dc07a83c8963928d4f6dbc2b44b7d1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e99d6d70b4c8f915dca51f8edf85a360891062a6bfd6d85acc639ec9d3debdeb",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/78/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 78 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/78/index.html",
-      "assinatura": "20fa22e37c1c1ce26ffd2e1e9c7312d437175b9ed67fadca4b43c7da486925c8",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7430db547633bf48c35e254de38422bb979ff1491ea8c318570e98ca74e23a4a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/79/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 79 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/79/index.html",
-      "assinatura": "27349f7383d42754b89d337cd8604fe56387306c960f35aa9d1e7e814ffe100f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "748e0aa7f03d77d5360070738df00f0e27e958a4618bfef7b3992ad9ace07b07",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/80/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 80 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/80/index.html",
-      "assinatura": "8c4dcc1b8f02d2d3b50aa7f5ac09b2caffbc6b754b11569bbe90b45939760a69",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "78e3c3ccc1bc88df8573c1a362756f45c8e4b390f9c454a14eedb08efffaa002",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/81/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 81 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/81/index.html",
-      "assinatura": "3470997024f305ad172bd8cbd42490b83f1f924397844aead1be33f1d9ec92a2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1dc824510947c5e143f04d58d1e008aabe5ce9b3d4b35e6f703466d385a562f5",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/82/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 82 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/82/index.html",
-      "assinatura": "b234f23a485e3e4ea2519e13cae7800820e160d58de14e8e6544d0b4904991ce",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "88c70546180149ae731a94bcc50e648f67c4771bf8148fff4208b4bceafc3a81",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/83/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 83 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/83/index.html",
-      "assinatura": "df47a69a360c8bd2e899d868c68f48c14183f40976034cdf25f699b246d0356f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0896fff2f77b52d1c068211cf8db36cf953a6b4774ea28f8b1cf282eedeb2b87",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/84/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 84 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/84/index.html",
-      "assinatura": "14887c36f78cf368a51f6556aa413de3cd892b615e1472b37694eb1880e52ccf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2cece7dfc822a36bc127575a442fe8828300eb7cf88dd9234463f5c00cd0bf91",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/85/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 85 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/85/index.html",
-      "assinatura": "b4b4c42a1a17377b904dc5e8ca7f2d8d739a1fdc872ec92687312ae5881edb76",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e81666ca58c0984c38d0e1c1c6c1bd0f41146f32ff551311ed0ee2cf00797f08",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/86/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 86 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/86/index.html",
-      "assinatura": "cf527e58480f7e57695dbdd2efd8224088810a0532de374abbe9992ca61de7df",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "954ff18229d19944dd87ce84a1b88dc5bc729314cc7a6e6d62e25690cf6dcb19",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/87/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 87 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/87/index.html",
-      "assinatura": "09181504d7fbe63166bce42e38d8b3beae85668fff80447a673e1e59ffddc96a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5750b15f525ff41a536ca995818f27851de159d8719d3f4dbd85f263d785f51a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/88/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 88 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/88/index.html",
-      "assinatura": "1e9681d389541c8c762775783a227b2bff2787cf497aa0dea651d9b4aab1458b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e7e3ef340c96772c71d6835101ba7d978899566e6dec71b85ccb835fd1a4846c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/89/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 89 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/89/index.html",
-      "assinatura": "09b057833896893756338bfceced42728ca593111681a12eb9236d7e884b26f4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "66d19adcd3f526022998d761cd2370ea23d4202f4381f57c234630095ecfa860",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/90/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 90 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/90/index.html",
-      "assinatura": "87fc0bb2f19865e9b31ee727e01343e290546493db2d8677a9b5deaa196cc2f7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6bb107cf519cdf1052a13fa270f2711a88e3127fe32727a419d1babd4634b01c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/91/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 91 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/91/index.html",
-      "assinatura": "b200715387e210d00b3afb774a25d671911f9fa8b73b1fd217a8e0cbbb8c27eb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6b053622c7e788ff0980ed7a9c8aeb7c54003a57398bd0dc794b86dd8d1ef46d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/92/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 92 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/92/index.html",
-      "assinatura": "1ee624a654075b9e8dd7e42a8b5ecd1dffbacbd5aa040daa3eb2b43a6e19101a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fea7673565f2b5554e057f64c657492283c6033f3f58218310ff2e18dc77f722",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/93/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 93 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/93/index.html",
-      "assinatura": "0c3a313c41d07226647014da620c882c9ce76f9177aec1425ecc3f9722d88fe2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7c4c93566c8f1babc313ec53822d870a8f141ba81cc8a9ebd7c4ad678207267b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/94/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 94 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/94/index.html",
-      "assinatura": "bf54f55a6f42ff2473ebe2764161671c0cc74dec0ad4f4d5f07eb3ba8525083e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "bfaae46d66872b50252e4888a44e33dabee61148c3a7de830872fceea4a0c07f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/95/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 95 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/95/index.html",
-      "assinatura": "e38476090516f7c3794d520b18c6619217746e85f1daebc266dcef1a4f839555",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1af3115299669fd653d475a919489873f29ce26e957392b95db92197ee4ee5f9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/96/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 96 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/96/index.html",
-      "assinatura": "8b4f7d1f2672eb4607dc9d260df8ec5aa8e9e899ae2e539870f23558090772c7",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c119351627a0feeaa34540aa35ca0d51c2260209bc97dce30aec695953f15141",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/97/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 97 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/97/index.html",
-      "assinatura": "178e04cf7b0fe9c131d4a4da746c0875b08c8601123cee5939292015a2133571",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f46284f048b85405f498d7cf185270e5688f6a7c699675531b1169964bd21965",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/98/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 98 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/98/index.html",
-      "assinatura": "649b0f8fedacf592eccd1863557797a8b62727c9cfbf3a94ecb7e24310e8751b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8ac04a9c318f92e9797eaf0c20b2732477313c999173c9aaef7c6e7a3c3313eb",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/99/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 99 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/99/index.html",
-      "assinatura": "d794d3883fed9947f02e5bfa6ac211ad41f823638531513da382425103fb27cc",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "80f77b1961b035053eed1e06d25f9d2539c66fb7ecd91a62f2eaaec25d7f87cc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/100/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 100 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/100/index.html",
-      "assinatura": "beaf675f681651d4a25ad60e6408b0ea4631d51443feef2ded93e46799fa889c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2cd1b329fd24abddb51fe89a83b84c5182c85633359b1b0d5be06dc586b4bdf1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/101/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 101 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/101/index.html",
-      "assinatura": "af4934f858dc44bf028767fe5080b31245c4f5f3bdcda8f5d0d85d60187381ed",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6d181e6649710f0ab79ffe00643ab0e022eb6e0b7297a0693d32e4b9b7781b3f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/102/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 102 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/102/index.html",
-      "assinatura": "6d2999d7e8eb8a1826e2e45b6be8c6925c4166d9c4c224783dd3e9283fe51255",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "077cc176fb52b6bd661f23aa909dbf5ddd79c822ab04e56d08c3fdd664f0bf4b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/103/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 103 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/103/index.html",
-      "assinatura": "885595216ca880515a178bd36448c407d3152a1a48dc224c6e3e44b03cbfa01c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4a9e90b2caa7c9bfcf2a58e5ae59532360a342c90b293fd78fadca7ed24fd3c7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/104/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 104 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/104/index.html",
-      "assinatura": "aadb8df05f07e7819af354d94c7c1cab1cc463ca917535ca1f1c949ede002f8e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "90ea0ed98fdf079525833439747f8a7e08d430ce04c81d8518d68db7bc3ae1c6",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/105/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 105 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/105/index.html",
-      "assinatura": "cbea58b5f39baa75d98f7bbe0f0b4ca123753c3b2d0b703a6dd9bf4c667c5fa2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "15bc4599b4a024a8b4bae6ca9e649ad0d5e044076707a1021409b4967096949b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/106/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 106 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/106/index.html",
-      "assinatura": "50e64bf2481cbd9db65513fb881aa9f6b9ee9d322ded17f12478e14240236387",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c15d9d1381100af549a87c15593d4637b65cf7015bdf1c8d7ecfb68129d4976b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/107/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 107 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/107/index.html",
-      "assinatura": "c91ed12c75cbdb39c633aca84c2997d12c5fc5b1508736c42d0adfc0d15c4d0d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "afd235b0015d0a7dd9ae11d3bfb1eb4d70861ec83378ba3c6f68113ac7d66131",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/pedidos-de-melhoria/pagina/108/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 108 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/108/index.html",
-      "assinatura": "7930774fa14f492e9da79335b5379ef2cd9ad89d12b70d5de632b6a64f832ab5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "07142f2e21524033f941acb8904629c5f0f69e9ab5834410d4dc546894820334",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/",
       "titulo": "Perguntas e cobranças na Câmara de Araras | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/index.html",
-      "assinatura": "150552b7f5fe72a15293a2a4bdb235cf9ace451cb4cc5f0b2e160687e9385b1d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "3f4d50d81e35526898138828b7bb090c23f36ace8893e77cac06d88a682ba12e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/2/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 2 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/2/index.html",
-      "assinatura": "85855746d5bc16b34f180e39b25da98bff7dc52e964447ab3b2d7cb850036e8e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dcb51f054952c877c6a493111c2e789b4e92f5a631bc3c28a7c754b78a8e8fb9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/3/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 3 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/3/index.html",
-      "assinatura": "6cddc954a1233a16ec5cecaddb00399851f57ccf222ec7e878683ea31d705197",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "05d60bf396ef394292514fb3451fc9fa1a4062306c9676e322ace94b943a9915",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/4/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 4 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/4/index.html",
-      "assinatura": "b5b803266e7bdc9d31fac6dfcc249b81fe9577cbb1dfb9ae9434af215e18b106",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "efe5ff521dc8f4e6ccf799c7bb3cb56c7368045712cd4eda21250bb60f4e82bc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/5/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 5 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/5/index.html",
-      "assinatura": "5e6138d14144edceb4bcf9168cfddd693cd12ef51ba5725b7f11d18010ed3249",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ecadd8c0616184147dffc489f73ff7f786fa6a2588a1130f44109acd75c6616e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/6/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 6 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/6/index.html",
-      "assinatura": "e36a037991d921254b80ff39a60ead4c3c4b16e4b245bfe7e3459f871f8223e5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c9b5d28a7bb8b5ab568838c05e1e37ea01e3445830fc0030b894c1f89deb3d76",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/7/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 7 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/7/index.html",
-      "assinatura": "333e5c3f70116cb44c44f4db056131dbb033e8d5fbaa307644ac6937eca0395b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2f4c61b93adff28e0183e76db418bd5940ac91d133e97fcd95f984902fc107b1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/8/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 8 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/8/index.html",
-      "assinatura": "90a58b33c6d8ee7491b88921735df6b9dbd5773b648d55ffc3b98a0aa65c879b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f7faf5b8f3a9f48f9c7658bb8b58745667238d64eb02cf2a120c4ebbf21d326e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/9/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 9 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/9/index.html",
-      "assinatura": "136cd3ed874343cc1560e6197667afa31ee06732496ea36259842df5c63599ca",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "b1a3d705952d04999a6b8a349fb16e675237e45cbf7c58e54bd863b586528be5",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/10/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 10 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/10/index.html",
-      "assinatura": "bbd368346c9145cb00c5d5c28f3831a289874eb85a913f83f5d4665cfd17112e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5785224435cf18dace027c8b587c500334c8de8652157f0212720113c9642f4f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/11/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 11 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/11/index.html",
-      "assinatura": "286aa821b763c384e3a52f822a7047f9469970874779ef3c757dc4e1794dfcd9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6d337d9b0e01f7b6af841166f68cf337cd36f122b0b4fc8ce14b21116597d8b3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/perguntas-e-cobrancas/pagina/12/",
       "titulo": "Perguntas e cobranças na Câmara de Araras — página 12 | Radar Araras",
       "arquivo": "propostas/perguntas-e-cobrancas/pagina/12/index.html",
-      "assinatura": "ea50801127e415b43d964cd7c6b7be46b926f2e949e11bf5ee0ca567add85afe",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e4831382dfc21bce19c943c5f89ddf7eda2489c3b7eff130243f99153aaf7a2f",
+      "modificadoEm": "2026-12-03",
+      "noindex": false
+    },
+    {
+      "url": "/propostas/perguntas-e-cobrancas/pagina/13/",
+      "titulo": "Perguntas e cobranças na Câmara de Araras — página 13 | Radar Araras",
+      "arquivo": "propostas/perguntas-e-cobrancas/pagina/13/index.html",
+      "assinatura": "406913cf0a7d3e47fed73f50a6b4aa21d85636054b5202e174ce18881fec6ff9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/",
       "titulo": "Homenagens na Câmara de Araras | Radar Araras",
       "arquivo": "propostas/homenagens/index.html",
-      "assinatura": "18da1ee4656d477aea25ffbd7b5dd850138b30caca648063dd31b473696d2b31",
-      "modificadoEm": "2026-12-02",
+      "assinatura": "4b3c5d2260be239d566e01fa8c7602b552531f06f397b1ece8e13e30457af180",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/2/",
       "titulo": "Homenagens na Câmara de Araras — página 2 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/2/index.html",
-      "assinatura": "c8e89f933acaa643c85958abfb2387e09ee691e84e14b0ce888c852f043966a1",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "78565765f9e9628cc48d7acdc622bb730df7b443cfce5f0d6723bd69ca3d20fe",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/3/",
       "titulo": "Homenagens na Câmara de Araras — página 3 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/3/index.html",
-      "assinatura": "39a7b0f1e416aa76e0a542911af9c4685aed6f9800c5ca97fa4f3c7584c4f17e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4507f1d22da2dc20581e65a8c0a4e0c73f6e72ad84b5c804635af83a31ba2b10",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/4/",
       "titulo": "Homenagens na Câmara de Araras — página 4 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/4/index.html",
-      "assinatura": "2b8313b616c3636f8b6cfb2d237d6c437edfb34fc3b07305aac5a3d64dae8cac",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "187dd0ea07abe3dcc179715b4d8e2f0622f2e6ab3f9320039c9d7a3d38daa4cc",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/5/",
       "titulo": "Homenagens na Câmara de Araras — página 5 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/5/index.html",
-      "assinatura": "76f6add8b9c6b38edf2f371972518b95610d258ab7114fba5d9833d3d5a2a2ab",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "f040e51e5d794aa3a67868a7b9208ea2e6b3481c151cefdcdb46be802dc93856",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/6/",
       "titulo": "Homenagens na Câmara de Araras — página 6 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/6/index.html",
-      "assinatura": "7df7ca07da478a7ad9749eaa617aea2dea83c35f8b9240e678e013e44bffbbea",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4078cdf4043dd41786e5cd825f5da1521c54e7353d1fb4d3680bcbdb4a69aac0",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/7/",
       "titulo": "Homenagens na Câmara de Araras — página 7 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/7/index.html",
-      "assinatura": "1426464f30496c350fb9f765aa7bafcfd2511f5a4ba35473d5c03e11abd42503",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a3f5ee6e022b322f770a1ba5198303d45d524b1f218fd059ffd6bff81fddeee9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/8/",
       "titulo": "Homenagens na Câmara de Araras — página 8 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/8/index.html",
-      "assinatura": "77c2769607ec684eade8d430dc10f84c0361c5aceb28cfd60cfd82cf80338911",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "94c0900023dd3ebfed572e16fd427e8d35489b47393b6486679bcedde7a38b1d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/9/",
       "titulo": "Homenagens na Câmara de Araras — página 9 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/9/index.html",
-      "assinatura": "6e4b9804b041366dca7c6606f576d2d4eea6c32c25648c96f800e79e18141d69",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e508e1d56888468e422f16cccf5576a2aed07fa99807c12905bee1609e9cf799",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/10/",
       "titulo": "Homenagens na Câmara de Araras — página 10 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/10/index.html",
-      "assinatura": "72e9475e6ca350b0025257f26cda85bf4b4f56a995a4af68b762cad0d98f31d4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "816889b346c50d2df5ccbe1e4454c00e291b923efa02b5bd4db1c52d92887886",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/11/",
       "titulo": "Homenagens na Câmara de Araras — página 11 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/11/index.html",
-      "assinatura": "d6421dc8bb715d67bcbb7ddb6865074dd2a5436007e16c1bd13a106e047f8c32",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6f58dc4b8ef46aaa505aacd995748f25c2f4f794862705a20d97fcec7ebab46e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/12/",
       "titulo": "Homenagens na Câmara de Araras — página 12 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/12/index.html",
-      "assinatura": "0a72b7dfe3bd3f5e301f0b24ee54df04b0a9c07197266f24bdff9bd0396d5a4b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "bfc60043512f7949abda5b57388bb85e4e53ac17f9027bc2bbedb22bd8f11ce8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/13/",
       "titulo": "Homenagens na Câmara de Araras — página 13 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/13/index.html",
-      "assinatura": "24840abb5610d4b54ba18b1fd1488c47f22cf93544129d6497b5811009bf20b3",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "65640f0fe891242657e700e064b7f32e7e266d344cac875a6bb0c362136bce9c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/14/",
       "titulo": "Homenagens na Câmara de Araras — página 14 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/14/index.html",
-      "assinatura": "b7ca264db029452ebc888f678c69e4f484475f5b013f1ace83c1f1c21850a35a",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6ee532438fba7cda3cca4246282c7f4226128de021cf88ce2cd42ebac920970a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/15/",
       "titulo": "Homenagens na Câmara de Araras — página 15 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/15/index.html",
-      "assinatura": "b1d682e01cf831aca9a846e865de19ec60f0b2395f75a7419d4830faf7742cfb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4271e70071f12325dfe5e23a4556384a471b10706b839fa6990b696374b37f64",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/16/",
       "titulo": "Homenagens na Câmara de Araras — página 16 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/16/index.html",
-      "assinatura": "07c92706a4dae40781514d3ef7c19dea6a925acbcdbbe69b9474099bab6575e6",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "599845229d83fa17e12632ed3e6315b8d7e4e7a45b17712497d1b45e904233da",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/17/",
       "titulo": "Homenagens na Câmara de Araras — página 17 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/17/index.html",
-      "assinatura": "5399e78c1f5345f7bfda1b57f83a3cf379e8615b89e1413a71c68b10cf886476",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2c7726bec90d60ea69733d5a525758c3706dc54cba716b6d50dc25e884f14396",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/18/",
       "titulo": "Homenagens na Câmara de Araras — página 18 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/18/index.html",
-      "assinatura": "53f98527c46ed6c236f93da2aface59998242ac75c84b16c01fa967ddd62b620",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "dbdced82f3446209f7a096511e8ff132f92b44f95a0914d9b9cef7427cf94bb5",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/19/",
       "titulo": "Homenagens na Câmara de Araras — página 19 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/19/index.html",
-      "assinatura": "a48182c57376fdc9768962ec361ff496a3890110ac8b8022add6bff57e05fe8d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0c20661ee5921a3d3ff276af38b0c97a82d2b4d99b5a713b5e1c8908c0120c23",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/20/",
       "titulo": "Homenagens na Câmara de Araras — página 20 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/20/index.html",
-      "assinatura": "98e58e261d423f5f9207c2d65318f515e68d88cbc80423b440efc5aa3e15d3eb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "70b171ef2839eb34811ffedd84c884ca543f1f40c2e3a74bee35d56a355b81f1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/21/",
       "titulo": "Homenagens na Câmara de Araras — página 21 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/21/index.html",
-      "assinatura": "1d9e6317bab0c0d681d4d2bd0342b52cede437d56a748763411ff2e821164f7e",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "912edd536c9227706faf9f34cd08e304567080d5412657f7b6052f54d9e6d5a3",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/22/",
       "titulo": "Homenagens na Câmara de Araras — página 22 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/22/index.html",
-      "assinatura": "6f4790debf3c77cb31cb74dce4d579f573891ec5605c2f7da4dfc58ebdd988fd",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6c55f1e003eae713b7ddaef36616bd58d395feb05197b39faa2f27b337081eef",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/23/",
       "titulo": "Homenagens na Câmara de Araras — página 23 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/23/index.html",
-      "assinatura": "1a6c43fef6ff39db738bb144f017a10b2a49e24052e135dd4b31534fc73e8d1b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a57caa70fec36b8409d683d649bb2d6d2c7481f29acb6bb6680f58df71f5be38",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/24/",
       "titulo": "Homenagens na Câmara de Araras — página 24 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/24/index.html",
-      "assinatura": "4e9cb5c43175a985dde78907ca434b7209cf9273a1b27dcfadc292110240b3f9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "10b04f9b43ec68714515025ed3b8333819946cf9787af05018f50581289b1bf8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/25/",
       "titulo": "Homenagens na Câmara de Araras — página 25 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/25/index.html",
-      "assinatura": "54bfd0f1cfc3ead7a3a6dce0ea1674a2722e5922541773ae40a822f47fbe3277",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1231e79724fa5ffb0481248c753d92db7dacf0f455a19f55081a03699fe84446",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/26/",
       "titulo": "Homenagens na Câmara de Araras — página 26 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/26/index.html",
-      "assinatura": "c747a4b04152de5689677552b25c87c7a42874b7d9b2ec5497a36ad6d5a09100",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d05349f85ae7e4dc09d543c1426d1387c0b21b07692ca0577f0e46772d518329",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/27/",
       "titulo": "Homenagens na Câmara de Araras — página 27 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/27/index.html",
-      "assinatura": "93abb6d9fa4b389f3f4e2bc6ac0a8c529ff78c39dd71ac633b70179c9cda600d",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "817ab012730e4d2432831f41ee68a82cce3eba7da9909f832550d518deaf2af4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/28/",
       "titulo": "Homenagens na Câmara de Araras — página 28 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/28/index.html",
-      "assinatura": "85c8aaf015568fda61128795cc23cb2440eb77f6e4d4453503639745edb16687",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "6c1e43e9d4472ff64aecf9b7f47f94de50f97aaafa2ebd521ead8a4bff2267af",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/29/",
       "titulo": "Homenagens na Câmara de Araras — página 29 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/29/index.html",
-      "assinatura": "18f80f0806280b3daa4eb9013430846b31c747407b3dfad035fc9b5edd18bbce",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "518349606b9f3d2935b160081762267e924883ad0941e65aec7628ac46647d56",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/30/",
       "titulo": "Homenagens na Câmara de Araras — página 30 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/30/index.html",
-      "assinatura": "a085f983dd4ae37afe9b46e9da92642488034bc6bbaab7c3e96bba8007e9d806",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8a5d7bfe54e2369a70b43291b8688d05455ce44615598d30616721ea6acb722c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/31/",
       "titulo": "Homenagens na Câmara de Araras — página 31 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/31/index.html",
-      "assinatura": "cdc9ec4e88bc75594b26aed48680c606d66fbded49abb58f6686a4e44c1990bb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "af6d3adb54ca5c335029946323ba08db4d72c4840704459fe778b3a1eff15f57",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/32/",
       "titulo": "Homenagens na Câmara de Araras — página 32 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/32/index.html",
-      "assinatura": "54040f90ff085c1a8c6aa46e935bbfadd4a7348c683977d388e1d0477f36cdb2",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "58d8f16b5e6e3f802f7a1364450edf4de7db4a6c6232b62d2aef8454b2ad3364",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/33/",
       "titulo": "Homenagens na Câmara de Araras — página 33 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/33/index.html",
-      "assinatura": "9051a959733e977ff035a8cdd7aff84cfdbf7908c0e7caecbd4953de00512c99",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "9808b1779afddf0ad0ddfcdf5e5836b0853cc67df6c063a98dbc76bae0e36746",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/34/",
       "titulo": "Homenagens na Câmara de Araras — página 34 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/34/index.html",
-      "assinatura": "907191ab698012929f1b5d59e627d51a52d487f28f720a1e7a9b0112f57cf4dc",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d99b237e968b83a94d31fd8d4468c7add4eaa5f5547484855694d6c4f5bc9355",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/35/",
       "titulo": "Homenagens na Câmara de Araras — página 35 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/35/index.html",
-      "assinatura": "4591bf215db10684c0077219f31eda12e83c94a166828a092a1e090cc1c8d6e5",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5bfe6804da31691f7c32a02aa9e316ed66c31644414605ecf0e2dc3800d1534c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/36/",
       "titulo": "Homenagens na Câmara de Araras — página 36 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/36/index.html",
-      "assinatura": "bed52a2697439a6787321b9ca8edf36232bff8b1a89caa452615570b62a39802",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e42b0cbf4a4c66433e73438c90188e7f82a26b46845ed3c5c59137f62d1f3171",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/37/",
       "titulo": "Homenagens na Câmara de Araras — página 37 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/37/index.html",
-      "assinatura": "195fe5e3322cbf9832252e84adf51329a89d66f6198096f0b1095b20f62a0353",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "05ec6a5a47fff48b7e63d6d7cc6bb4da3a69a47d489cc41be4d3caffa1736a38",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/38/",
       "titulo": "Homenagens na Câmara de Araras — página 38 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/38/index.html",
-      "assinatura": "326e08fbacd651017fc5217987692cb9234160e3ae837f591844bb1adf0fd230",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "c199111189057515bf1f78712122a0c99ea714e9217fe54efd096fdbfe8f627c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/39/",
       "titulo": "Homenagens na Câmara de Araras — página 39 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/39/index.html",
-      "assinatura": "ef19bb0fe26602f8defbf016cc96b1940632597e32e45785c58bd89ac8391861",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "40f4487f02f5e8675f6eb70bb363a98bba5992cb6875eac27113d5aaf93ef854",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/40/",
       "titulo": "Homenagens na Câmara de Araras — página 40 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/40/index.html",
-      "assinatura": "d3add64641fe199634b6453b0625ffd0965681c91bd571f174692befae1d2deb",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "e9eb94c1dd2afcf741da6d69f2b14aa56240b3bc3d7613f4627dd26c1ce571d5",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/41/",
       "titulo": "Homenagens na Câmara de Araras — página 41 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/41/index.html",
-      "assinatura": "147498b22dc138bd21a2f15778a8f82fd6ec7cd33f300623db461787132defdf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "ff3b4f5c59ae7d7886dc7483f7e3d1aab1d3b4ddfad215935edae743bb666391",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/42/",
       "titulo": "Homenagens na Câmara de Araras — página 42 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/42/index.html",
-      "assinatura": "33ad1f73acad1125d5ae278b8a24cafce6a32c225a50ac869481c981b2587427",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4899f8bbacfa4079eb7e13064d509986ddb7a50c5d9f69cb50ad5df5a559e8be",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/43/",
       "titulo": "Homenagens na Câmara de Araras — página 43 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/43/index.html",
-      "assinatura": "1b982a1a40134a775c3358265c1572f39f4fe43ff31ef5f2144d1b06c8cd4acf",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4dcc978af90e28060538ce6d2f706f6c94a25b360ecffcc017679f15edc075a9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/44/",
       "titulo": "Homenagens na Câmara de Araras — página 44 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/44/index.html",
-      "assinatura": "4c6d324a08f7e430e7344e56b1a9ba1807e25c7250267fe6addfd3453c920453",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "d23c9664fd96e2a950fea8fc5dfc59040189244e48bafc3cac14739f0d43bf70",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/45/",
       "titulo": "Homenagens na Câmara de Araras — página 45 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/45/index.html",
-      "assinatura": "66b50decf551b753ad82d7b45a250ed095ae6f48bbd2ff47a75702af55a56517",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "cb91986398a7d3b441b7e6204ea81dad8fd09ad85c20a1a6ba8bf01ea5c1338e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/46/",
       "titulo": "Homenagens na Câmara de Araras — página 46 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/46/index.html",
-      "assinatura": "34c3c0d6e29addade915454c9a141b95d02b3eb262fc0bd3cc26885f65e7fbe6",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "0e1c6223aca7636e9e9b8a77b0492c6e81916c3a219bd2e74b4eb6b4bb861628",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/47/",
       "titulo": "Homenagens na Câmara de Araras — página 47 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/47/index.html",
-      "assinatura": "948d6676e5b1d5874174185391a578a85b14c00e230b2ca35b4fce457ccb0378",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "8ea8e49bc08ad26eed0fe2946c5f0f2d104ed3eea72e999d720e0c299fed4467",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/48/",
       "titulo": "Homenagens na Câmara de Araras — página 48 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/48/index.html",
-      "assinatura": "0ad3de75d875240279c0b6b53805c417f4807f1362b8a87741b554190110687c",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "651287ff163cb8ac800cf35acb87e83a7fa71317b33017c3307c67cb65430510",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/49/",
       "titulo": "Homenagens na Câmara de Araras — página 49 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/49/index.html",
-      "assinatura": "42e8b68ca0b2928bf657c270e9c2a1e87d366ffe30fdadec52a47c82c3c38c06",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "5409c9bc2a83e321c141afe1db30a9b517ca656451c928fe60c0562da5490c07",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/50/",
       "titulo": "Homenagens na Câmara de Araras — página 50 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/50/index.html",
-      "assinatura": "8d9818178fef23e4b2c8e6c20a0b78aae9023d731028943e2e32c3335b7c20a9",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fbe09ab5f1e0ec3430a82233c41df63efd0e0cd032d8ba1564ad6e027d2f8b04",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/51/",
       "titulo": "Homenagens na Câmara de Araras — página 51 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/51/index.html",
-      "assinatura": "1cf102f18338d1b6266f44c74889ff20d43c7a8052826c798d346d51976fb569",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "834ecd57c3c0ac0312ca514bba3b8788c780e72c14631c0f5e1cd96cf99e38e2",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/52/",
       "titulo": "Homenagens na Câmara de Araras — página 52 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/52/index.html",
-      "assinatura": "2ff733a2a77389297cf211d110ba34508edde8054043b89ea972decc62b9988b",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "fb54d3253ecaaade64effae05103e742140300638e48787fa4a561b9b1c3471e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/53/",
       "titulo": "Homenagens na Câmara de Araras — página 53 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/53/index.html",
-      "assinatura": "0b8d19dba7e1277bf96ee92502ab764bf81241d786a6294be9d665aff03f599f",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7a27a955327b0e33b6493c714343c0d5a9da05273e574bbdd8105833c3292c27",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/54/",
       "titulo": "Homenagens na Câmara de Araras — página 54 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/54/index.html",
-      "assinatura": "8466bd9c2a6a0e54d2a1e6564deac58d8dc19a0e27d3596028664db70fc39fb0",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "a398087c6316431bf374fc51d7d7e7ffedb8051881f7a2c9ed62afa9ffb5e273",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/55/",
       "titulo": "Homenagens na Câmara de Araras — página 55 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/55/index.html",
-      "assinatura": "31b77ee9214380110f962e73ca152531cd8c937fcb26988630a3d6b485b57485",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2cea97b7503dc721ea16ef61049b05baca086170eb1efd6ff57dfd22a95c98a9",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/56/",
       "titulo": "Homenagens na Câmara de Araras — página 56 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/56/index.html",
-      "assinatura": "551d9e34dd61d48526a0b174d95cf8623175ce292c0afe57a3f1850c4f268189",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "4f778cc68e74d0a9925ce0d1f8fcbed4703aed741e9bd02f76ee19fd398eda58",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/57/",
       "titulo": "Homenagens na Câmara de Araras — página 57 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/57/index.html",
-      "assinatura": "da0c9e10e87d4bc970668c56c11bbbd86646c48f1c258cf416aeeacdc0231ea4",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "7d68c3361489cb86387022ca22b363d56c024b74b9d57e7188e03477b14ae085",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/58/",
       "titulo": "Homenagens na Câmara de Araras — página 58 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/58/index.html",
-      "assinatura": "4a1c2ecb0b5fdb6d155d945926802ccdb41bc56177c50c55c054ad320122c770",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "029a771d4410ba812e179b6f8a17dc59c54c4924286a69234bd6dbe2cd5d967f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/59/",
       "titulo": "Homenagens na Câmara de Araras — página 59 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/59/index.html",
-      "assinatura": "217da43130ca38fcf2a22b16b54dec6f247712bb84b72876a32455a0322868cc",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "41afec0eee680b7ff5fa1fc08981dc86ff3b54daca71ead8d4aa16e04c477988",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/60/",
       "titulo": "Homenagens na Câmara de Araras — página 60 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/60/index.html",
-      "assinatura": "b22e5773659ec1bd72235ccf5f90dab7f2361d1a53625315a2243f2fc0f744b0",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1d11092b76d22619928b50ab7597411624e0f8fbd789bed6754fe363525b98b0",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/61/",
       "titulo": "Homenagens na Câmara de Araras — página 61 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/61/index.html",
-      "assinatura": "156c1529ca15988f3f66c9f6e13b215f26749659e6cfe1d50e3bf63561c15a50",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "2abd986e9db634bf27c3efaa7bda974b8d4fe7c4d2afd8fc714d24971fdda583",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/homenagens/pagina/62/",
       "titulo": "Homenagens na Câmara de Araras — página 62 | Radar Araras",
       "arquivo": "propostas/homenagens/pagina/62/index.html",
-      "assinatura": "964ea22108a37b74e699bc63246ebdd90c40ddbad790f819711abf9024cc2a99",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "1b91daba101ad18d518b248c28c9ad92f545ae7f98f3c973ce8b90864f9f961b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -7360,288 +7376,288 @@
       "url": "/propostas/outros/",
       "titulo": "Outros na Câmara de Araras | Radar Araras",
       "arquivo": "propostas/outros/index.html",
-      "assinatura": "d49115c6ecf8b9b4cd727ab80c0110bc696bd0c4d3575e8d9aad4da06a97c012",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "07cd0d33d858e141e764532f6ff8feaabc460031ce620e7bdbb2e8f2aac84a23",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/2/",
       "titulo": "Outros na Câmara de Araras — página 2 | Radar Araras",
       "arquivo": "propostas/outros/pagina/2/index.html",
-      "assinatura": "1c530b8ace1b33a0223a0268769f85ab3ca9c37731e1f9097f67fc3df5245d3b",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "c32c629d499f54dba135e44f111b31785130cce445f1004451ca9a40e55096f7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/3/",
       "titulo": "Outros na Câmara de Araras — página 3 | Radar Araras",
       "arquivo": "propostas/outros/pagina/3/index.html",
-      "assinatura": "b5cd22b67f37f363bdfb0b9aadb202cc8da3832310db96fe2e85565c7988dfaa",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "307947d5198fce0c3af909f81d3019cb6ed3d5f423ad8a5c08ef3d59c6266dca",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/4/",
       "titulo": "Outros na Câmara de Araras — página 4 | Radar Araras",
       "arquivo": "propostas/outros/pagina/4/index.html",
-      "assinatura": "bf0ebdea075e355788a9d80b46eaa90ae8408633f7a119cb57603ebaa0e3e6e4",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "60e7927fcd87a055b537e93ecaaea4331b8468c7a2b025802e6935f6e86409aa",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/5/",
       "titulo": "Outros na Câmara de Araras — página 5 | Radar Araras",
       "arquivo": "propostas/outros/pagina/5/index.html",
-      "assinatura": "920fd9e4159a602c0608eb4fee314d86dacabeb6e8bf3ab3705ad3057b03fc72",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "7036ccc4aebc9d26c00bf8b6f6005185e36dc50847f8a54320d457cae07059c4",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/6/",
       "titulo": "Outros na Câmara de Araras — página 6 | Radar Araras",
       "arquivo": "propostas/outros/pagina/6/index.html",
-      "assinatura": "df15223ba121cc03ca40b96b8dae5d7b63d45ccf87c7aeed60e1922381c71e57",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "dfc6e1cd70c6bd5d9d0a348875c5ae0821579f8961166894db8bdfbda3247541",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/7/",
       "titulo": "Outros na Câmara de Araras — página 7 | Radar Araras",
       "arquivo": "propostas/outros/pagina/7/index.html",
-      "assinatura": "e638c2faac19d8058f8508a37dcd4c67507f415b340a5cd5ed03a7a296cb4d19",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "cc4ea67459237beeda9ddac2c13230df26698c2aa017edcefd7b5f94d7368643",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/8/",
       "titulo": "Outros na Câmara de Araras — página 8 | Radar Araras",
       "arquivo": "propostas/outros/pagina/8/index.html",
-      "assinatura": "fe9b211420d7bff4b01f163927156965b0217b96d329ee404b3822a5341953d2",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "e91f1039cabe3bdd13e92a40fa7f18db86e80c590c533ccabd269e61278c604d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/9/",
       "titulo": "Outros na Câmara de Araras — página 9 | Radar Araras",
       "arquivo": "propostas/outros/pagina/9/index.html",
-      "assinatura": "93518b7a99b24c062b77f27445f33da2b38a361805c6b416de8a4ecd99f7ea8e",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d6aadaa3b59dcc325472e97114be84ab57647bb9216de697ad2e4c6a1cacb976",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/10/",
       "titulo": "Outros na Câmara de Araras — página 10 | Radar Araras",
       "arquivo": "propostas/outros/pagina/10/index.html",
-      "assinatura": "600371bb09a95d9ee86c16405b6cacd19f5f7ae8a615014add0b17c3ca07f519",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "9e93f06c5580fda84f0452ed5960bf82e1db91e79404a34a66ff6adc7cc24205",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/11/",
       "titulo": "Outros na Câmara de Araras — página 11 | Radar Araras",
       "arquivo": "propostas/outros/pagina/11/index.html",
-      "assinatura": "d1ea7c633bffa01a5349090f9e5bd8b414f639263a3574490f8ca661b872e9c9",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "92458ea98c4b52d11574333eca685579bb9a25c91991152ccf6a787677c202ef",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/12/",
       "titulo": "Outros na Câmara de Araras — página 12 | Radar Araras",
       "arquivo": "propostas/outros/pagina/12/index.html",
-      "assinatura": "5b2672f75d418144b5093098e677d3b1ef415ac03b94a6b70bf8af5d9441a4c5",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "fa23f779aad43faa4fa19bf864cc18f0e7acc5b3a5701ff4c734a9eaab527825",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/13/",
       "titulo": "Outros na Câmara de Araras — página 13 | Radar Araras",
       "arquivo": "propostas/outros/pagina/13/index.html",
-      "assinatura": "ecd3eff88ce72e53ce804d444504247e4a4dc2e41269a2ab37300bd1fbbdafea",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "925991a97c21dcbd55a0b6152f5eafc3f2303d89e6fe13c24269eb5630635f42",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/14/",
       "titulo": "Outros na Câmara de Araras — página 14 | Radar Araras",
       "arquivo": "propostas/outros/pagina/14/index.html",
-      "assinatura": "cab1f52feb4eed41ee4ca3f43bdbd9a81a2efdcb0afa480133bf408ead9af73b",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "1b8ce7370fa264c7f8bef06aaf0f14853e8245dbfb29afa07d5f5c898002cf70",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/15/",
       "titulo": "Outros na Câmara de Araras — página 15 | Radar Araras",
       "arquivo": "propostas/outros/pagina/15/index.html",
-      "assinatura": "99c327194b01a2ed916c4d35782821ab92c7b6f521f23d90df6911f6f89c2971",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "92eae0ca50d5591ffae6f6ce75881eb7662a296ea3fe00ca14fa6cfbc1b79a0e",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/16/",
       "titulo": "Outros na Câmara de Araras — página 16 | Radar Araras",
       "arquivo": "propostas/outros/pagina/16/index.html",
-      "assinatura": "3489607f8de6a12727e47e0a3527a94bfdd487b48520f6b93eb3b59c64032695",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "e6a7a82ee2323e630e1937357ee2edd4f0207f8886e30a850139cee063d6177b",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/17/",
       "titulo": "Outros na Câmara de Araras — página 17 | Radar Araras",
       "arquivo": "propostas/outros/pagina/17/index.html",
-      "assinatura": "0122ad55e4f7569fbb11ae04ac8543ef484f5536c9899f30f7278be6e6b389e2",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "16f63a6b802a434a537ae2e95e8d9ed2f56d08f4cbd9545ceb341ac0aff27f97",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/18/",
       "titulo": "Outros na Câmara de Araras — página 18 | Radar Araras",
       "arquivo": "propostas/outros/pagina/18/index.html",
-      "assinatura": "b89a72bef6455dd0b34f086f093b7e420c37f96c70a1876f33f0de99a7a92252",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "2b09bbba00898fbb083cb8bedace45fb34c47747fb7e14af0ccef7debbd198a7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/19/",
       "titulo": "Outros na Câmara de Araras — página 19 | Radar Araras",
       "arquivo": "propostas/outros/pagina/19/index.html",
-      "assinatura": "08de5a73f76669411765906c1b3a5d2052fcf79acee1ac5752a6977735705caf",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "8b6128982b926b9961d09bc72341ebdec1e0cd00c455a34aa590e8aa7767c882",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/20/",
       "titulo": "Outros na Câmara de Araras — página 20 | Radar Araras",
       "arquivo": "propostas/outros/pagina/20/index.html",
-      "assinatura": "350cff0e86ae65575d0ac2e39f199e400b9af8d32d6465d1e67cbba273311b16",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "6863b4badb31f406905abe4822b46f2895f4227d3e867b988d11d57d911a6d4f",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/21/",
       "titulo": "Outros na Câmara de Araras — página 21 | Radar Araras",
       "arquivo": "propostas/outros/pagina/21/index.html",
-      "assinatura": "763902ebe82ec9bfcc47c61a6624dccfe06ad20ab943ffe8b5ec85f76ecf9b36",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "ca01c4d568d3787608df7278928a5329af4237a5310a34ef02272bfd68da4716",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/22/",
       "titulo": "Outros na Câmara de Araras — página 22 | Radar Araras",
       "arquivo": "propostas/outros/pagina/22/index.html",
-      "assinatura": "a95d5ff888c3a575e0fc07d7371c947be4063e8e92098ddce897495dc65b388f",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "7ce6e4a772006a028d35b1005856d926e4ba72744b968758e21b7d1e2cb21a07",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/23/",
       "titulo": "Outros na Câmara de Araras — página 23 | Radar Araras",
       "arquivo": "propostas/outros/pagina/23/index.html",
-      "assinatura": "5e7b0d7ac37820e63d0a33b2696b81acf474a8840b83ba48e3ace3774e80f7a3",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "7f3fdd6b83549faa72dab1711a72fc741ebde94742be2f4416c3406bd3650f95",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/24/",
       "titulo": "Outros na Câmara de Araras — página 24 | Radar Araras",
       "arquivo": "propostas/outros/pagina/24/index.html",
-      "assinatura": "d740e5c473cbb5b6e025b25403c113e3f73ab9605899af85b6ac60fd54a6e66e",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "0d7b4b87e534df0c4f54f98d0ad5e99bc12845b1d39ddc2018a545ee193e745d",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/25/",
       "titulo": "Outros na Câmara de Araras — página 25 | Radar Araras",
       "arquivo": "propostas/outros/pagina/25/index.html",
-      "assinatura": "faa03d5d1dbe85a09b1dc6839bf06c3ff19b43a52add9319ece006fc2a847e4d",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "73a72c75dc35b6d154fd172a44cf100fd55f2cc02f946e4f305b89b99cb75169",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/26/",
       "titulo": "Outros na Câmara de Araras — página 26 | Radar Araras",
       "arquivo": "propostas/outros/pagina/26/index.html",
-      "assinatura": "527bda5761028b94759a3b214e7c42f24199c83a836f679bb59d5bd8f8eb0797",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "f584c5ea7283595ed34ea0af5394be5627555ac488496cb1549e07643af96934",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/27/",
       "titulo": "Outros na Câmara de Araras — página 27 | Radar Araras",
       "arquivo": "propostas/outros/pagina/27/index.html",
-      "assinatura": "b94cd99316d733e0f332183a6410047d46a70f90437b2dc00ef856e2533987cb",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "e95a3a5982bb04fe0814ddf5b56e06ae04a1b0890175911bbcf46d0f1ed2877a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/28/",
       "titulo": "Outros na Câmara de Araras — página 28 | Radar Araras",
       "arquivo": "propostas/outros/pagina/28/index.html",
-      "assinatura": "6a6eb75397b95893375dde0af253b5667a20a10f5a97703738d890cfa2e85658",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "d507aa84293be183d16a2821aea7ceeca552dc362038a37b0b7c87179677d415",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/29/",
       "titulo": "Outros na Câmara de Araras — página 29 | Radar Araras",
       "arquivo": "propostas/outros/pagina/29/index.html",
-      "assinatura": "c03e80e59adf4a131956fd54d156bc4834bba977107c2abd0ab9a44d3121eed2",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "f5d7d0661ad6e871e94e102b6915952f88aeef3cb4e22b85d0f394b6b07e7058",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/30/",
       "titulo": "Outros na Câmara de Araras — página 30 | Radar Araras",
       "arquivo": "propostas/outros/pagina/30/index.html",
-      "assinatura": "8cdfb9324e46fd3ca856d52f5d0d012ab36b46943a9fa1ada4be30131cd76ccd",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "a600c82028741fc30bde1ff48b38a11fb49d1eefa9c62d447ff7528607a1d2ef",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/31/",
       "titulo": "Outros na Câmara de Araras — página 31 | Radar Araras",
       "arquivo": "propostas/outros/pagina/31/index.html",
-      "assinatura": "7f030bb6f2d5beb55fbc8d9b65c2ec45393cd6813be3f0377cf381b5a8457881",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "91153323d2860f925eee27c08287b43f8c28f6b13fed8f8bdcee001d86ef1c79",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/32/",
       "titulo": "Outros na Câmara de Araras — página 32 | Radar Araras",
       "arquivo": "propostas/outros/pagina/32/index.html",
-      "assinatura": "3092ecb303d38e4942592e0a522b390c236265935c652939c2967da1e2ec9602",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "f308bc0590c33e446ffea513263999f28fc59731c4103ef53eaf1ac64ac236b8",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/33/",
       "titulo": "Outros na Câmara de Araras — página 33 | Radar Araras",
       "arquivo": "propostas/outros/pagina/33/index.html",
-      "assinatura": "2fe90845443fc7c55406efb0dd5a67af1e5522ef293ed51e85abca7003cd5243",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "b7e83d24d651cacaecab800f39d9eef746b8350ab57f25e10f304f4ebf71829a",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/34/",
       "titulo": "Outros na Câmara de Araras — página 34 | Radar Araras",
       "arquivo": "propostas/outros/pagina/34/index.html",
-      "assinatura": "9e6171447b43d3b02e40c3a814323c2c498777f40297d10714b7e64fa7c859f4",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "8ed058a1c76cb544e19cd8eb07a032add6654d1fbb1e92d84afbab1b2902f500",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/35/",
       "titulo": "Outros na Câmara de Araras — página 35 | Radar Araras",
       "arquivo": "propostas/outros/pagina/35/index.html",
-      "assinatura": "e8392989464e87e5cbb8e77266ddfe793e24c208fdbbede16ce5557a8f713f0a",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "1373f5523783204a11f64937541c5b374a959b9946a8b4a71a8840100a95a71c",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
       "url": "/propostas/outros/pagina/36/",
       "titulo": "Outros na Câmara de Araras — página 36 | Radar Araras",
       "arquivo": "propostas/outros/pagina/36/index.html",
-      "assinatura": "56c7c74febb0b231e981397cc722c42de05a11d309e8dd0be8c0eb0294984517",
-      "modificadoEm": "2026-11-28",
+      "assinatura": "46af1b608bdea8a12f9f8fcabebd632d0e8d813def772928612438e9d88158e1",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
@@ -7680,8 +7696,8 @@
       "url": "/boletim/",
       "titulo": "Registros recentes da Câmara de Araras | Radar Araras",
       "arquivo": "boletim/index.html",
-      "assinatura": "2e5ce9942feeeff74024412e8d69c8d325409670994097628da10c2471810fda",
-      "modificadoEm": "2026-12-01",
+      "assinatura": "bcc8929114900a6f35fe4470bd109e1fa29fd1e8633fb9276321604febffd1a7",
+      "modificadoEm": "2026-12-03",
       "noindex": false
     },
     {
