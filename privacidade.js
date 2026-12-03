@@ -89,6 +89,7 @@
   function aplicar() {
     if (!preferencia?.opcionais) return;
     if (!['radarararas.com.br', 'www.radarararas.com.br'].includes(location.hostname)) return;
+    if (configuracao.publicidade !== '1') return;
     prepararGoogle();
     const anuncio = document.querySelector('script[data-publicidade]');
     if (anuncio) {
