@@ -8,6 +8,7 @@ on:
       - 'config/seo.json'
       - 'templates/**'
       - 'scripts/gerar-seo.mjs'
+      - 'scripts/conteudo-cidadao.mjs'
       - 'scripts/conferir-seo.mjs'
       - 'scripts/testar-privacidade.mjs'
       - 'scripts/preparar-publicacao-seo.py'

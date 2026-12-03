@@ -4,9 +4,9 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
 const origem = readFileSync(new URL('../dist/privacidade.js', import.meta.url), 'utf8');
-function pagina(opcionais = true) {
+function pagina(opcionais = true, publicidade = '1') {
   const carregados = [], comandos = [], googleBotao = { hidden: true, style: {}, eventos: {}, addEventListener(nome, funcao) { this.eventos[nome] = funcao; } };
-  const doc = { documentElement: { dataset: { analytics: 'G-TESTE' } }, referrer: '', head: { append: elemento => carregados.push(elemento) }, body: { append() {} } };
+  const doc = { documentElement: { dataset: { analytics: 'G-TESTE', publicidade } }, referrer: '', head: { append: elemento => carregados.push(elemento) }, body: { append() {} } };
   let marcador = { getAttribute: () => 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-teste', remove() { marcador = null; } };
   doc.querySelector = seletor => seletor === 'script[data-publicidade]' ? marcador : null;
   doc.querySelectorAll = seletor => seletor === '[data-preferencias-google]' ? [googleBotao] : [];
@@ -27,6 +27,11 @@ function pagina(opcionais = true) {
 
 test('recusa local não carrega AdSense nem Analytics', () => {
   const p = pagina(false);
+  assert.equal(p.carregados.length, 0);
+  assert.equal(p.contexto.googlefc, undefined);
+});
+test('página sem publicidade bloqueia o Google mesmo com permissão e marcador antigo', () => {
+  const p = pagina(true, '0');
   assert.equal(p.carregados.length, 0);
   assert.equal(p.contexto.googlefc, undefined);
 });

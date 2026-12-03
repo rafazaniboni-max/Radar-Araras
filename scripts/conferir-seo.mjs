@@ -50,8 +50,15 @@ for (const p of manifesto.paginas) {
     assert(fs.existsSync(path.join(dist,url.slice(1))),'Recurso local ausente: '+url);
   }
   const anuncios=html.match(/<script\b[^>]*src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^>]*>/g)||[];
-  assert.equal(anuncios.length,1,'AdSense ausente ou duplicado');
-  assert(anuncios[0].includes('type="text/plain"')&&anuncios[0].includes('data-publicidade'),'Publicidade deve respeitar preferências');
+  assert.equal(anuncios.length,p.publicidade ? 1 : 0,'Publicidade fora da seleção ou duplicada: '+p.url);
+  assert(html.includes(`data-publicidade="${p.publicidade?'1':'0'}"`),'Seleção de publicidade sem sinalização no HTML');
+  if (p.publicidade) {
+    assert(!p.noindex,'Página sem indexação com publicidade');
+    assert(anuncios[0].includes('type="text/plain"')&&anuncios[0].includes('data-publicidade'),'Publicidade deve respeitar preferências');
+  }
+  if (p.noindex || p.url==='/bairros-e-ruas/' || p.url.includes('/pagina/') || p.url==='/contato/' || p.url==='/privacidade/') {
+    assert.equal(anuncios.length,0,'Anúncio em página vazia, de apoio ou listagem: '+p.url);
+  }
   assert.equal(sitemap.includes(`<loc>${manifesto.origem+p.url}</loc>`),!p.noindex,'Mapa divergente: '+p.url);
   fontes += (html.match(/https:\/\/araras\.siscam\.com\.br\/Documentos\/Documento\//g)||[]).length;
 }
@@ -62,4 +69,9 @@ const perfis=manifesto.paginas.filter(p=>/^\/vereadores\/[^/]+\/$/.test(p.url));
 const legislativo=ler('legislativo.js');
 const base=JSON.parse(legislativo.slice(legislativo.indexOf('=')+1).trim().replace(/;$/,''));
 assert.equal(perfis.length,base.vereadores.length,'Há perfil da base oficial sem página');
+assert(urls.has('/sobre/'),'Página sobre o projeto ausente');
+for (const slug of ['indicacao-requerimento-projeto-de-lei','como-conferir-presenca-e-votos','como-entender-gastos-da-camara','como-acompanhar-pedidos-da-sua-rua']) {
+  const html=ler('entenda/'+slug+'/index.html');
+  assert(html.includes('guia-exemplo'),'Guia sem exemplo verificável de Araras');
+}
 console.log(`SEO conferido: ${manifesto.paginas.filter(p=>!p.noindex).length} páginas indexáveis, ${perfis.length} perfis, ${fontes} links de documentos, títulos únicos e sitemap consistente.`);
