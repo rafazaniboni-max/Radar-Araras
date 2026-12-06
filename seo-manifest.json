@@ -1,8 +1,8 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "25b018d7c7feba550ced",
-  "fim": "2026-12-05",
+  "revisao": "30812da9858cc681e11d",
+  "fim": "2026-12-06",
   "paginas": [
     {
       "url": "/",
@@ -4355,8 +4355,8 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "6cc08d2be1af68012173676b4ab80e65fad5e74b550b6ffa51e8c97a70b61228",
-      "modificadoEm": "2026-12-05",
+      "assinatura": "bab9b151584ba6ef0da607b41c9034820b84e83066dd94ce5f6c166f07e023db",
+      "modificadoEm": "2026-12-06",
       "noindex": false,
       "publicidade": true
     },
@@ -8693,8 +8693,8 @@
       "url": "/entenda/como-conferir-presenca-e-votos/",
       "titulo": "Como conferir a presença e os votos dos vereadores de Araras | Radar Araras",
       "arquivo": "entenda/como-conferir-presenca-e-votos/index.html",
-      "assinatura": "7c00bc6d1e44429e47b2e689a465734ab587e419353cb9c48b630527230902c4",
-      "modificadoEm": "2026-12-05",
+      "assinatura": "f2eedfd15fac31f76eece0b489e579f40c6226fbdce3b9b76048ebc28a3acad8",
+      "modificadoEm": "2026-12-06",
       "noindex": false,
       "publicidade": true
     },
@@ -8702,8 +8702,8 @@
       "url": "/entenda/como-entender-gastos-da-camara/",
       "titulo": "Como entender salários, contratos e viagens da Câmara de Araras | Radar Araras",
       "arquivo": "entenda/como-entender-gastos-da-camara/index.html",
-      "assinatura": "3d372c5e4baa293a5138e11db2f98e3f77b9ad2f9a66bd52fed78692ea6cb303",
-      "modificadoEm": "2026-12-05",
+      "assinatura": "ca4659e4cd0f6962b1b70ad618d1009b7f7578d0f6762ec6cf4d99a19a2d0746",
+      "modificadoEm": "2026-12-06",
       "noindex": false,
       "publicidade": true
     },
@@ -8720,8 +8720,8 @@
       "url": "/sobre/",
       "titulo": "Sobre o Radar Araras e seus critérios de transparência",
       "arquivo": "sobre/index.html",
-      "assinatura": "a1d7e231b77f8abfc212d181b05544b1984363374dc5ed0d1b35ec9089d130d6",
-      "modificadoEm": "2026-12-05",
+      "assinatura": "cf50812346b69af69edc43cf1189a3d715adfd0cbcbfadcc23c99296a8320707",
+      "modificadoEm": "2026-12-06",
       "noindex": false,
       "publicidade": true
     },
