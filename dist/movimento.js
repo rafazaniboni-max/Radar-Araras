@@ -1,5 +1,30 @@
 'use strict';
 
+// Alterna a consulta sem carregar a base legislativa. Os diretórios são links HTML.
+(() => {
+  const consulta = document.querySelector('.consulta-inicial');
+  if (!consulta || !globalThis.ARARAS_ROTAS) return;
+  const modos = consulta.querySelector('.consulta-modos');
+  const locais = consulta.querySelector('[data-consulta-local]');
+  const pessoas = consulta.querySelector('[data-consulta-pessoa]');
+  function selecionarModo() {
+    const porPessoa = modos.querySelector('input:checked').value === 'pessoa';
+    pessoas.hidden = !porPessoa;
+    locais.hidden = porPessoa;
+  }
+  modos.hidden = false;
+  selecionarModo();
+  modos.addEventListener('change', selecionarModo);
+  window.addEventListener('pageshow', selecionarModo);
+  pessoas.addEventListener('submit', event => {
+    const chave = pessoas.querySelector('select').value;
+    const destino = globalThis.ARARAS_ROTAS['vereador/' + chave];
+    if (!destino) return;
+    event.preventDefault();
+    location.assign(destino);
+  });
+})();
+
 // A leitura e a navegação funcionam com a abertura inteiramente estática.
 (() => {
   const palco = document.querySelector('.radar-palco');

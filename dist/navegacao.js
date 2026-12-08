@@ -73,10 +73,31 @@
     const cabecalho = document.querySelector('.site-header');
     if (cabecalho) new ResizeObserver(() => raiz.style.setProperty('--cabecalho-altura', `${cabecalho.getBoundingClientRect().height}px`)).observe(cabecalho);
   }
-  const form = document.querySelector('[data-busca-estatica]');
-  if (form) form.addEventListener('submit', event => {
-    event.preventDefault();
-    const valor = new FormData(form).get('busca');
-    location.assign(`/bairros-e-ruas/?busca=${encodeURIComponent(String(valor || ''))}`);
-  });
+  const campoLocal = document.querySelector('#busca-diretorio');
+  if (campoLocal) {
+    const tipos = document.querySelector('[data-tipos-local]');
+    const resultado = document.querySelector('[data-resultado-diretorio]');
+    const normalizar = valor => valor.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('pt-BR');
+    const locais = Array.from(document.querySelectorAll('#lista-locais li'), linha => ({
+      linha, tipo: linha.dataset.tipo, nome: normalizar(linha.querySelector('a').textContent)
+    }));
+    function filtrarLocais() {
+      const termos = normalizar(campoLocal.value).trim().split(/\s+/);
+      const tipo = tipos.querySelector(':checked').value;
+      let total = 0;
+      for (const local of locais) {
+        const exibir = (tipo === 'todos' || local.tipo === tipo) && termos.every(t => local.nome.includes(t));
+        local.linha.hidden = !exibir;
+        if (exibir) total++;
+      }
+      resultado.textContent = total === 0 ? 'Nenhum local nesta lista. Use “Buscar nas propostas” para consultar os textos da Câmara.'
+        : total === 1 ? '1 local na lista.' : `${total} locais na lista.`;
+    }
+    tipos.hidden = false;
+    resultado.hidden = false;
+    filtrarLocais();
+    campoLocal.addEventListener('input', filtrarLocais);
+    tipos.addEventListener('change', filtrarLocais);
+    window.addEventListener('pageshow', filtrarLocais);
+  }
 })();

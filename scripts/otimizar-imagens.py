@@ -14,9 +14,12 @@ if dist != RAIZ / 'dist' and not dist.is_relative_to(RAIZ / '.build'):
     raise ValueError('O destino precisa ficar dentro do projeto.')
 
 manifesto = {}
-for nome, larguras, sem_perda in (('logo-radar-araras', (360, 720, 1068), True),
-                                  ('rafael-zaniboni', (640,), False)):
-    original = dist / f'{nome}.png'
+for arquivo_fonte, larguras, sem_perda, qualidade in (
+        ('logo-radar-araras.png', (360, 720, 1068), True, 90),
+        ('rafael-zaniboni.png', (640,), False, 90),
+        ('praca-de-araras.webp', (420, 638), False, 73)):
+    original = dist / arquivo_fonte
+    nome = original.stem
     assinatura = sha256(original.read_bytes()).hexdigest()
     variantes = []
     with Image.open(original) as fonte:
@@ -25,7 +28,7 @@ for nome, larguras, sem_perda in (('logo-radar-araras', (360, 720, 1068), True),
             altura = round(imagem.height * largura / imagem.width)
             reduzida = imagem.resize((largura, altura), Image.Resampling.LANCZOS)
             temporario = dist / f'{nome}-{largura}.webp'
-            reduzida.save(temporario, 'WEBP', lossless=sem_perda, quality=90, method=6, exact=True)
+            reduzida.save(temporario, 'WEBP', lossless=sem_perda, quality=qualidade, method=6, exact=True)
             digesto = sha256(temporario.read_bytes()).hexdigest()[:12]
             arquivo = f'{nome}-{largura}-{digesto}.webp'
             alvo = dist / arquivo

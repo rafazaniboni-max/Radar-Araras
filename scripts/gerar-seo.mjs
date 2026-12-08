@@ -113,7 +113,6 @@ for (const mes of meses) adicionar(`/contas-da-camara/despesas/${mes.periodo}/`,
 for (const ano of ['',...(contexto.ARARAS_FINANCAS.contratos.anos || [])]) adicionar(`/contas-da-camara/contratos/${ano?ano+'/':''}`,`Contratos da Câmara de Araras${ano?' em '+ano:''} | Radar Araras`,'Contratos publicados pela Câmara de Araras: fornecedores, objetos, valores e vigência, com links oficiais.',executar(`accounts('contratos',${JSON.stringify(String(ano))})`),{ativo:'contas',rotas:[`contas/contratos${ano?'/'+ano:''}`]});
 adicionar('/fontes/','Fontes oficiais, metodologia e limites dos dados | Radar Araras','Saiba de onde vêm os números do Radar Araras, como as propostas são classificadas e quais dados não puderam ser confirmados.',executar('sources()')+`<section class="seo-texto"><h2>Baixar os dados organizados</h2><p>Base de propostas deduplicadas e lugares identificados automaticamente nos textos oficiais: <a href="/territorio.json">baixar JSON</a>. <a href="/atualizacao.json">Consultar o relatório da coleta aprovada</a>.</p><p>O Radar Araras é uma iniciativa independente. A organização e os cálculos são do projeto; os registros de origem são da Câmara e do TCE-SP.</p></section>`,{ativo:'fontes',rotas:['fontes','transparencia']});
 adicionar('/o-idealizador/','Rafael Zaniboni, idealizador do Radar Araras', 'Conheça Rafael Zaniboni e a proposta do Radar Araras, iniciativa independente de transparência e fiscalização cidadã em Araras/SP.',executar('idealizador()'),{ativo:'idealizador',rotas:['idealizador']});
-const formBusca = '<form class="seo-busca" data-busca-estatica action="/bairros-e-ruas/" method="get" role="search"><label class="sr-only" for="busca-seo">Bairro ou rua</label><input id="busca-seo" type="search" name="busca" placeholder="Digite seu bairro ou sua rua" maxlength="130"><button>Buscar</button></form>';
 const territorioHTML = executar('secaoBairros(pedidosSEO) + secaoRepetidos(cartoesRepetidosSEO) + dialogoRadar()');
 adicionar('/bairros-e-ruas/','O que pediram para seu bairro ou rua em Araras? | Radar Araras','Busque pedidos por bairro ou rua em Araras. Veja autores, datas, documentos e solicitações que voltaram a aparecer.',`<header class="page-intro"><h1>Bairros e ruas de Araras</h1><p>Encontre o que os vereadores pediram para cada lugar.</p></header><div id="radar">${territorioHTML}</div><p><a href="/bairros-e-ruas/locais/">Abrir a lista dos locais identificados</a></p>`,{interativo:true,ativo:'bairros',rotas:['bairros','repetidos']});
 // Publica páginas locais somente com mais evidências; os demais termos continuam pesquisáveis.
@@ -121,7 +120,18 @@ const ruasRecorrentes = new Set(territorio.repetidos.filter(r=>r.pedidos.length>
 const locais = territorio.lugares.filter(l=>l.total>=3 && l.nome.length<=80 && l.nome.trim().length>=3 &&
   (l.tipo==='rua' ? ruasRecorrentes.has(l.key) : /^bairro:(?:centro$|jardim |parque |vila |residencial |loteamento |conjunto habitacional |nucleo habitacional |distrito |fazenda |assentamento )/.test(l.key)));
 const locaisUrl = new Map(locais.map(l=>[l.key,`/${l.tipo==='bairro'?'bairros':'ruas'}/${slug(l.nome)}-${hash(l.key).slice(0,6)}/`]));
-adicionar('/bairros-e-ruas/locais/','Bairros e ruas citados nas propostas de Araras | Radar Araras','Consulte locais citados nas propostas e ruas com pedidos recorrentes nos documentos da Câmara de Araras.',`<header class="page-intro"><h1>Locais citados nas propostas</h1><p>Locais identificados automaticamente em pelo menos três propostas. As páginas de ruas destacam locais com pelo menos três pedidos recorrentes do mesmo tipo. Os nomes vêm dos textos dos documentos; esta lista não é um cadastro oficial de bairros e ruas. Outros locais podem ser consultados na busca.</p></header>${formBusca}${periodo}<ul class="seo-links">${locais.map(l=>`<li><a href="${locaisUrl.get(l.key)}">${escapar(l.nome)}</a><p>${oficial(n(l.total),executar(`fonteLocal(${JSON.stringify(l.nome)})`))} propostas citam este local.</p></li>`).join('')}</ul>`,{ativo:'bairros'});
+const diretorio = `<section class="diretorio-busca" aria-label="Consultar locais"><form class="seo-busca" action="/bairros-e-ruas/" method="get" role="search" aria-label="Locais citados">
+  <label for="busca-diretorio">Nome do bairro ou da rua</label>
+  <div><input id="busca-diretorio" type="search" name="busca" placeholder="Ex.: Belvedere" maxlength="130">
+  <button type="submit">Buscar nas propostas</button></div></form>
+  <fieldset hidden data-tipos-local><legend>Mostrar na lista</legend>
+  <label><input type="radio" name="tipo" value="todos" checked> Todos</label>
+  <label><input type="radio" name="tipo" value="bairro"> Bairros</label>
+  <label><input type="radio" name="tipo" value="rua"> Ruas</label></fieldset>
+  <p hidden role="status" data-resultado-diretorio></p>
+</section>
+<ul id="lista-locais" class="seo-links">${locais.map(l=>`<li data-tipo="${l.tipo}"><a href="${locaisUrl.get(l.key)}">${escapar(l.nome)}</a><p>${oficial(n(l.total),executar(`fonteLocal(${JSON.stringify(l.nome)})`))} propostas citam este local.</p></li>`).join('')}</ul>`;
+adicionar('/bairros-e-ruas/locais/','Bairros e ruas citados nas propostas de Araras | Radar Araras','Consulte locais citados nas propostas e ruas com pedidos recorrentes nos documentos da Câmara de Araras.',`<header class="page-intro"><h1>Locais citados nas propostas</h1><p>Abra um bairro ou uma rua para ver os pedidos, as datas e quem os apresentou. A lista reúne bairros citados em pelo menos três propostas e ruas com pelo menos três pedidos do mesmo tipo. Os nomes vêm dos documentos da Câmara. Você também pode buscar outros lugares no texto das propostas.</p></header>${periodo}${diretorio}`,{ativo:'bairros'});
 for (const l of locais) {
   const lista = territorio.pedidos.filter(p=>p[l.tipo+'s'].includes(l.key));
   if (lista.length!==l.total) throw Error('Contagem de local divergente: '+l.key);
@@ -146,7 +156,7 @@ adicionar('/sobre/','Sobre o Radar Araras e seus critérios de transparência','
 contexto.recentesSEO = recentes;
 adicionar('/boletim/','Registros recentes da Câmara de Araras | Radar Araras','Veja as propostas mais recentes e a última sessão nos dados oficiais coletados pelo Radar Araras.',`<header class="page-intro"><h1>Registros recentes da Câmara de Araras</h1><p>Resumo automático dos documentos da última base aprovada, sem avaliação política.</p></header>${periodo}<h2>Última sessão nos dados</h2><p><a href="/sessoes/${sessoes[0].id}/">${escapar(sessoes[0].titulo)}</a> · ${oficial(data(sessoes[0].data),sessoes[0].url)}</p><h2>Propostas mais recentes</h2><ul class="radar-pedidos">${executar('recentesSEO.map(pedidoNoRadar).join("")')}</ul><p><a href="/propostas/">Ler todos os grupos</a>.</p><p>Atualizar a coleta não significa que a Câmara publicou novos documentos. Os registros podem ser divulgados com atraso.</p>`);
 adicionar('/contato/','Contato e correções de dados | Radar Araras','Entre em contato com Rafael Zaniboni, idealizador do Radar Araras, para informar erros e sugerir melhorias.',`<article class="seo-texto"><header class="page-intro"><h1>Contato e correções</h1></header><p>O Radar Araras é uma iniciativa independente idealizada por Rafael Zaniboni.</p><p>Encontrou uma divergência? Envie o endereço da página e o link do registro oficial para que possamos conferir.</p><p><a href="https://wa.me/5519997538385" target="_blank" rel="noopener">Falar com Rafael Zaniboni pelo WhatsApp</a></p><p>O contato abre um serviço externo. Informações enviadas nessa conversa são recebidas pelo responsável pelo projeto.</p><p><a href="/o-idealizador/">Conheça o idealizador</a> · <a href="/fontes/">Fontes e critérios</a>.</p></article>`);
-adicionar('/privacidade/','Privacidade e uso de cookies | Radar Araras','Entenda os serviços de medição e publicidade, as preferências de cookies e os canais de contato do Radar Araras.',`<article class="seo-texto"><header class="page-intro"><h1>Privacidade e uso de cookies</h1></header><p>O Radar Araras é uma iniciativa independente de Rafael Zaniboni. Esta página explica o funcionamento dos serviços utilizados no site.</p><h2>Consulta dos dados públicos</h2><p>Você pode consultar os dados sem criar conta. Os documentos dos vereadores e os registros financeiros vêm das fontes oficiais indicadas nas páginas. A identificação de bairros e ruas é automática e pode exigir correção.</p><h2>Google Analytics</h2><p>Quando você permite os serviços opcionais, usamos Google Analytics para medir visitas, páginas consultadas e origem dos acessos. O Google processa informações técnicas da conexão e do dispositivo. O site configura a medição sem recursos de personalização de anúncios e sem enviar os termos digitados na nossa busca.</p><h2>Google AdSense</h2><p>Quando permitido nas preferências, o código de publicidade do Google AdSense é carregado. O Google e seus parceiros podem usar cookies para publicidade e medição, inclusive considerando visitas anteriores a este e a outros sites, conforme as configurações e políticas desses serviços. A exibição depende da aprovação e disponibilidade do AdSense.</p><p>Consulte <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa informações dos sites parceiros</a>, a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidade do Google</a> e os <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">controles de personalização de anúncios</a>.</p><h2>Consentimento na Europa, Reino Unido e Suíça</h2><p>Nessas regiões, a plataforma certificada de consentimento do Google apresenta opções para consentir, não consentir ou gerir as escolhas, com a lista de parceiros e finalidades. O Analytics aguarda os sinais de consentimento dessa plataforma antes de carregar. Se o Google não confirmar uma escolha válida ou que a regra não se aplica, a medição permanece bloqueada.</p><p>Quando disponível para sua região, use “Privacidade dos anúncios”, no rodapé, para rever ou retirar o consentimento junto ao Google. A escolha local de continuar sem serviços opcionais mantém publicidade e Analytics bloqueados no site.</p><p>Você também pode consultar as <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">opções de publicidade de fornecedores participantes</a>.</p><h2>Suas escolhas</h2><p>A preferência fica guardada no armazenamento local do navegador. Os serviços opcionais não são carregados pelo site antes da sua permissão. Você pode revisar sua escolha em “Preferências de privacidade”, no rodapé. Ao retirar a permissão, a página é recarregada; cookies anteriores também podem ser apagados nas configurações do navegador.</p><h2>Hospedagem e links externos</h2><p>A Hostinger entrega os arquivos do site e pode processar registros técnicos de acesso para operar e proteger a hospedagem. Fontes, retratos e links externos podem estabelecer conexões com seus respectivos provedores. Ao abrir WhatsApp e redes sociais, aplicam-se também as políticas desses serviços.</p><h2>Contato</h2><p>Para dúvidas de privacidade ou correções, <a href="/contato/">entre em contato com o responsável pelo projeto</a>.</p></article>`,{editorial:true});
+adicionar('/privacidade/','Privacidade e uso de cookies | Radar Araras','Entenda os serviços de medição e publicidade, as preferências de cookies e os canais de contato do Radar Araras.',`<article class="seo-texto"><header class="page-intro"><h1>Privacidade e uso de cookies</h1></header><p>O Radar Araras é uma iniciativa independente de Rafael Zaniboni. Esta página explica o funcionamento dos serviços utilizados no site.</p><h2>Consulta dos dados públicos</h2><p>Você pode consultar os dados sem criar conta. Os documentos dos vereadores e os registros financeiros vêm das fontes oficiais indicadas nas páginas. A identificação de bairros e ruas é automática e pode exigir correção.</p><h2>Google Analytics</h2><p>Quando você permite os serviços opcionais, usamos Google Analytics para medir visitas, páginas consultadas e origem dos acessos. O Google processa informações técnicas da conexão e do dispositivo. O site configura a medição sem recursos de personalização de anúncios e sem enviar os termos digitados na nossa busca.</p><h2>Google AdSense</h2><p>Quando permitido nas preferências, o código de publicidade do Google AdSense é carregado. O Google e seus parceiros podem usar cookies para publicidade e medição, inclusive considerando visitas anteriores a este e a outros sites, conforme as configurações e políticas desses serviços. A exibição depende da aprovação e disponibilidade do AdSense.</p><p>Consulte <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa informações dos sites parceiros</a>, a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidade do Google</a> e os <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">controles de personalização de anúncios</a>.</p><h2>Consentimento na Europa, Reino Unido e Suíça</h2><p>Nessas regiões, a plataforma certificada de consentimento do Google apresenta opções para consentir, não consentir ou gerir as escolhas, com a lista de parceiros e finalidades. O Analytics aguarda os sinais de consentimento dessa plataforma antes de carregar. Se o Google não confirmar uma escolha válida ou que a regra não se aplica, a medição permanece bloqueada.</p><p>Quando disponível para sua região, use “Privacidade dos anúncios”, no rodapé, para rever ou retirar o consentimento junto ao Google. A escolha local de continuar sem serviços opcionais mantém publicidade e Analytics bloqueados no site.</p><p>Você também pode consultar as <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">opções de publicidade de fornecedores participantes</a>.</p><h2>Suas escolhas</h2><p>A preferência fica guardada no armazenamento local do navegador. Os serviços opcionais não são carregados pelo site antes da sua permissão. Você pode revisar sua escolha em “Preferências de privacidade”, no rodapé. Ao retirar a permissão, a página é recarregada; cookies anteriores também podem ser apagados nas configurações do navegador.</p><h2>Hospedagem e links externos</h2><p>A Hostinger entrega os arquivos do site e pode processar registros técnicos de acesso para operar e proteger a hospedagem. As fontes de texto são carregadas da própria hospedagem. Retratos externos e links para outros sites podem estabelecer conexões com seus respectivos provedores. Ao abrir WhatsApp e redes sociais, aplicam-se também as políticas desses serviços.</p><h2>Contato</h2><p>Para dúvidas de privacidade ou correções, <a href="/contato/">entre em contato com o responsável pelo projeto</a>.</p></article>`,{editorial:true});
 adicionar('/404.html','Página não encontrada | Radar Araras','O endereço solicitado não corresponde a uma página do Radar Araras.',`<header class="page-intro"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="/">Voltar ao início</a> ou <a href="/bairros-e-ruas/">buscar um bairro ou rua</a>.</p></header>`,{noindex:true});
 
 // Reaproveita o mesmo conteúdo HTML para moradores e buscadores, sem renderização por user-agent.
@@ -195,13 +205,49 @@ gravar('abertura.js',`'use strict';\n(() => {\n${funcoesAbertura}\n
 const perfilIdealizador = origem + '/o-idealizador/';
 const fundador = {'@type':'Person','@id':perfilIdealizador+'#pessoa',name:config.editor,url:perfilIdealizador};
 const marca = { '@type':'Organization','@id':origem+'/#organizacao',name:config.nome,url:origem+'/',description:'Iniciativa independente de transparência e fiscalização cidadã em Araras/SP.',logo:origem+'/logo-radar-araras.png',founder:fundador};
+const secoes = [
+  ['/vereadores/', 'Vereadores'], ['/sessoes/', 'Sessões'], ['/contas-da-camara/', 'Contas da Câmara'],
+  ['/entenda/', 'Entenda a Câmara'], ['/propostas/', 'Propostas'], ['/bairros-e-ruas/', 'Bairros e ruas']
+];
+const urlsGuias = new Set(guias.map(([slugGuia]) => '/entenda/' + slugGuia + '/'));
+
+function montarTrilha(pagina, titulo) {
+  if (pagina.url === '/') return [];
+  const itens = [{url: '/', nome: 'Início'}];
+  const area = pagina.ativo === 'bairros' ? '/bairros-e-ruas/' : pagina.url;
+  const secao = secoes.find(([url]) => area.startsWith(url));
+  if (secao && secao[0] !== pagina.url) itens.push({url: secao[0], nome: secao[1]});
+  if (pagina.pessoa && perfilUrl(pagina.pessoa) !== pagina.url) {
+    itens.push({url: perfilUrl(pagina.pessoa), nome: pagina.pessoa.nomePublico});
+  }
+  itens.push({url: pagina.url, nome: titulo});
+  return itens;
+}
+
+function metadadosSociais(pagina, tipo) {
+  const idealizador = origem + pagina.url === perfilIdealizador;
+  const imagem = origem + (idealizador ? '/capa-social-rafael-zaniboni.jpg' : '/capa-social-radar-araras.jpg');
+  const alt = idealizador ? 'Rafael Zaniboni, idealizador do Radar Araras.' :
+    'Radar Araras. A Câmara de Araras em dados. Ao lado, a praça com o letreiro de Araras.';
+  const tags = [
+    ['property', 'og:type', tipo], ['property', 'og:locale', 'pt_BR'],
+    ['property', 'og:site_name', config.nome], ['property', 'og:url', origem + pagina.url],
+    ['property', 'og:title', pagina.titulo], ['property', 'og:description', pagina.descricao],
+    ['property', 'og:image', imagem], ['property', 'og:image:type', 'image/jpeg'],
+    ['property', 'og:image:width', '1200'], ['property', 'og:image:height', '630'], ['property', 'og:image:alt', alt],
+    ['name', 'twitter:card', 'summary_large_image'], ['name', 'twitter:title', pagina.titulo],
+    ['name', 'twitter:description', pagina.descricao], ['name', 'twitter:image', imagem], ['name', 'twitter:image:alt', alt]
+  ];
+  return tags.map(([atributo, chave, valor]) => `<meta ${atributo}="${chave}" content="${escapar(valor)}">`).join('\n');
+}
 function converter(html) {
-  return html.replace(/<img\b[^>]*src="\/?(logo-radar-araras|rafael-zaniboni)\.png"[^>]*>/g,(tag,nome)=>{
+  return html.replace(/<img\b[^>]*src="\/?(logo-radar-araras|rafael-zaniboni|praca-de-araras)\.(?:png|webp)"[^>]*>/g,(tag,nome)=>{
     const variantes=imagens?.[nome]?.variantes;
     if (!variantes?.length) return tag;
     const principal=variantes.at(-1);
     const hero=tag.includes('alt="Radar Araras"');
-    const tamanhos=nome==='logo-radar-araras'?(hero?'(max-width: 510px) 86vw, (max-width: 760px) 440px, (max-width: 1320px) 45vw, 590px':'150px'):'(max-width: 760px) 90vw, 340px';
+    const tamanhos=nome==='praca-de-araras'?'(max-width: 760px) 100vw, 58vw':
+      nome==='logo-radar-araras'?(hero?'(max-width: 510px) 86vw, (max-width: 760px) 440px, (max-width: 1320px) 45vw, 590px':'150px'):'(max-width: 760px) 90vw, 340px';
     return tag.replace(/src="[^"]*"/,`src="/${principal.arquivo}" srcset="${variantes.map(v=>`/${v.arquivo} ${v.largura}w`).join(', ')}" sizes="${tamanhos}"${hero?' fetchpriority="high"':''}`);
   }).replace(/<details data-historico-id="(\d+)"><summary>Ver versões registradas<\/summary><div data-versoes><p>Abra para consultar o histórico\.<\/p><\/div><\/details>/g,(original,id)=>{
     const item = historicoCompleto.documentos[id];
@@ -224,27 +270,45 @@ for (const pagina of paginas) {
   // Não troca a data só por uma nova execução ou pela passagem do contador.
   pagina.modificadoEm = conteudoAnterior.get(pagina.url)?.assinatura===assinatura ? conteudoAnterior.get(pagina.url).modificadoEm : new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(new Date());
   const tituloSemMarca = pagina.titulo.replace(/ \| Radar Araras$/,'');
-  const trilha = pagina.url==='/'?'':`<nav class="seo-caminho" aria-label="Caminho da página"><span><a href="/">Início</a></span>${pagina.ativo&&rotas[pagina.ativo]&&rotas[pagina.ativo]!==pagina.url?`<span><a href="${rotas[pagina.ativo]}">${escapar({vereadores:'Vereadores',bairros:'Bairros e ruas',contas:'Contas da Câmara',sessoes:'Sessões'}[pagina.ativo]||'Consulta')}</a></span>`:''}<span aria-current="page">${escapar(tituloSemMarca)}</span></nav>`;
-  const dados = [marca,{'@type':'WebSite','@id':origem+'/#site',url:origem+'/',name:config.nome,inLanguage:'pt-BR',publisher:{'@id':origem+'/#organizacao'}},{'@type':'WebPage',url:origem+pagina.url,name:pagina.titulo,description:pagina.descricao,inLanguage:'pt-BR',isPartOf:{'@id':origem+'/#site'}}];
-  if (pagina.url!=='/') dados.push({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Início',item:origem+'/'},{'@type':'ListItem',position:2,name:tituloSemMarca,item:origem+pagina.url}]});
+  const etapas = montarTrilha(pagina, tituloSemMarca);
+  const trilha = etapas.length ? `<nav class="seo-caminho" aria-label="Caminho da página">${etapas.map(({url,nome}) => url === pagina.url
+    ? `<span aria-current="page">${escapar(nome)}</span>` : `<span><a href="${escapar(url)}">${escapar(nome)}</a></span>`).join('')}</nav>` : '';
+  const urlPagina = origem + pagina.url;
+  const registroPagina = {'@type':'WebPage','@id':urlPagina+'#pagina',url:urlPagina,name:pagina.titulo,description:pagina.descricao,inLanguage:'pt-BR',isPartOf:{'@id':origem+'/#site'}};
+  const dados = [marca,{'@type':'WebSite','@id':origem+'/#site',url:origem+'/',name:config.nome,inLanguage:'pt-BR',publisher:{'@id':marca['@id']}},registroPagina];
+  if (etapas.length) {
+    registroPagina.breadcrumb = {'@id':urlPagina+'#caminho'};
+    dados.push({'@type':'BreadcrumbList','@id':registroPagina.breadcrumb['@id'],itemListElement:etapas.map(({url,nome},i) => (
+      {'@type':'ListItem',position:i+1,name:nome,item:origem+url}
+    ))});
+  }
+  const guia = urlsGuias.has(pagina.url);
+  if (guia) {
+    registroPagina.mainEntity = {'@id':urlPagina+'#guia'};
+    dados.push({'@type':'Article','@id':registroPagina.mainEntity['@id'],headline:tituloSemMarca,description:pagina.descricao,
+      inLanguage:'pt-BR',mainEntityOfPage:{'@id':registroPagina['@id']},author:{'@id':marca['@id']},publisher:{'@id':marca['@id']}});
+  }
   if (pagina.pessoa) {
     const p = pagina.pessoa;
     const url = origem+perfilUrl(p);
     const pessoa = {'@type':'Person','@id':url+'#pessoa',url,name:p.nomePublico};
     if (p.nome !== p.nomePublico) pessoa.alternateName = p.nome;
     if (p.perfil) pessoa.sameAs = p.perfil;
-    if (origem+pagina.url === url) dados[2].mainEntity = pessoa;
-    else dados[2].about = pessoa;
+    if (urlPagina === url) registroPagina.mainEntity = pessoa;
+    else registroPagina.about = pessoa;
   }
   if (origem+pagina.url === perfilIdealizador) {
-    dados[2]['@type'] = 'ProfilePage';
-    dados[2].mainEntity = {
+    registroPagina['@type'] = 'ProfilePage';
+    registroPagina.mainEntity = {
       ...fundador, description:'Idealizador do Radar Araras.', image:origem+'/rafael-zaniboni.png',
       sameAs:['https://www.instagram.com/rafazaniboni/','https://www.facebook.com/rafael.zaniboni.1','https://www.linkedin.com/in/rafaelzaniboni/']
     };
   }
   if (pagina.url==='/fontes/') dados.push({'@type':'Dataset',name:'Propostas dos vereadores de Araras e locais citados desde 2025',description:'Base organizada pelo Radar Araras a partir das listagens oficiais da Câmara, com identificação automática de lugares, autoria e classificação por assunto. Limites e critérios descritos nesta página.',url:origem+'/fontes/',creator:{'@id':origem+'/#organizacao'},temporalCoverage:'2025-01-01/'+fim,spatialCoverage:{'@type':'Place',name:'Araras, São Paulo, Brasil'},isBasedOn:fontePropostas,distribution:{'@type':'DataDownload',contentUrl:origem+'/territorio.json',encodingFormat:'application/json'}});
-  const metadata = `<link rel="canonical" href="${origem+pagina.url}"><meta name="robots" content="${pagina.noindex?'noindex,follow':'index,follow,max-image-preview:large'}"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Radar Araras"><meta property="og:title" content="${escapar(pagina.titulo)}"><meta property="og:description" content="${escapar(pagina.descricao)}"><meta property="og:url" content="${origem+pagina.url}"><meta property="og:image" content="${origem}/logo-radar-araras.png"><meta property="og:image:alt" content="Radar Araras"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escapar(pagina.titulo)}"><meta name="twitter:description" content="${escapar(pagina.descricao)}"><meta name="twitter:image" content="${origem}/logo-radar-araras.png"><meta name="google-adsense-account" content="${config.adsense}"><script type="application/ld+json">${jsonSeguro({'@context':'https://schema.org','@graph':dados})}</script>`;
+  const tipoSocial = guia ? 'article' : registroPagina.mainEntity?.['@type'] === 'Person' ? 'profile' : 'website';
+  const metadata = `<link rel="canonical" href="${urlPagina}"><meta name="robots" content="${pagina.noindex?'noindex,follow':'index,follow,max-image-preview:large'}">
+    ${metadadosSociais(pagina,tipoSocial)}
+    <meta name="google-adsense-account" content="${config.adsense}"><script type="application/ld+json">${jsonSeguro({'@context':'https://schema.org','@graph':dados})}</script>`;
   let html = template.replace(/<html[^>]*>/,`<html lang="pt-BR" data-coleta="${revisao}" data-seo="1" data-interativo="${pagina.interativo?'1':'0'}" data-publicidade="${pagina.publicidade?'1':'0'}" data-analytics="${escapar(config.analytics)}">`)
     .replace(/<title>[^<]*<\/title>/,`<title>${escapar(pagina.titulo)}</title>`)
     .replace(/<meta name="description"[^>]*>/,`<meta name="description" content="${escapar(pagina.descricao)}">`)

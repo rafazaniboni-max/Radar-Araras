@@ -18,11 +18,36 @@ for (const p of manifesto.paginas) {
   const html=ler(p.arquivo);
   assert.equal((html.match(/<h1\b/g)||[]).length,1,'Uma página precisa ter um título principal: '+p.url);
   assert(html.includes(`rel="canonical" href="${manifesto.origem+p.url}"`),'Canonical incorreto: '+p.url);
-  assert(html.includes('property="og:url"'),'Metadados sociais ausentes');
+  assert(html.includes(`property="og:url" content="${manifesto.origem+p.url}"`),'URL social divergente em '+p.url);
+  const imagem = p.url==='/o-idealizador/' ? 'capa-social-rafael-zaniboni.jpg' : 'capa-social-radar-araras.jpg';
+  for (const chave of ['property="og:image"', 'name="twitter:image"']) {
+    assert(html.includes(`${chave} content="${manifesto.origem}/${imagem}"`),'Imagem de compartilhamento incorreta em '+p.url);
+  }
+  assert(fs.existsSync(path.join(dist,imagem)), 'Imagem de compartilhamento ausente: '+imagem);
+  for (const [chave,valor] of [['width','1200'],['height','630'],['type','image/jpeg']]) {
+    assert(html.includes(`property="og:image:${chave}" content="${valor}"`),'Metadados da imagem incompletos em '+p.url);
+  }
+  assert(/name="twitter:image:alt" content="[^"]+"/.test(html),'Descrição de imagem ausente em '+p.url);
   assert(html.includes('rel="icon" href="/favicon.ico?v='),'Favicon ausente: '+p.url);
   assert(html.includes('rel="apple-touch-icon"'),'Ícone para celular ausente');
   const dados=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1]||'null');
   assert.equal(dados?.['@context'],'https://schema.org');
+  const registroPagina = dados['@graph'].find(item=>item['@id']===manifesto.origem+p.url+'#pagina');
+  assert.equal(registroPagina?.url,manifesto.origem+p.url,'Página sem identificação consistente em '+p.url);
+  if (p.url!=='/') {
+    const etapas = dados['@graph'].find(item=>item['@id']===registroPagina.breadcrumb?.['@id'])?.itemListElement;
+    const trilha = html.match(/<nav class="seo-caminho"[^>]*>([\s\S]*?)<\/nav>/)?.[1] || '';
+    assert.equal(etapas?.at(-1)?.item,registroPagina.url,'Caminho estruturado incompleto em '+p.url);
+    for (const etapa of etapas.slice(0,-1)) {
+      assert(trilha.includes(`href="${new URL(etapa.item).pathname}"`),'Etapa do caminho sem link visível em '+p.url);
+    }
+  }
+  if (/^\/entenda\/[^/]+\/$/.test(p.url)) {
+    const artigo = dados['@graph'].find(item=>item['@id']===registroPagina.mainEntity?.['@id']);
+    assert.equal(artigo?.['@type'],'Article','Guia sem artigo associado em '+p.url);
+    assert.equal(artigo.author['@id'],dados['@graph'].find(item=>item['@type']==='Organization')['@id']);
+    assert(html.includes('property="og:type" content="article"'),'Guia sem tipo editorial em '+p.url);
+  }
   if (p.url==='/o-idealizador/' || /^\/vereadores\/[^/]+\/$/.test(p.url)) {
     const pagina=dados['@graph'].find(item=>item.url===manifesto.origem+p.url);
     assert.equal(pagina?.mainEntity?.['@type'],'Person','Pessoa ausente no perfil '+p.url);

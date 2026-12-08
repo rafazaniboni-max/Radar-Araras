@@ -34,5 +34,23 @@
         "bytes": 52330
       }
     ]
+  },
+  "praca-de-araras": {
+    "original": "praca-de-araras.webp",
+    "sha256Original": "e11500becb7f4ce4723d2c43138cdde0cf29b8ba296dfd117ff4ebdbd82bec5f",
+    "variantes": [
+      {
+        "arquivo": "praca-de-araras-420-833ce7b9a487.webp",
+        "largura": 420,
+        "altura": 297,
+        "bytes": 24242
+      },
+      {
+        "arquivo": "praca-de-araras-638-fb959985797b.webp",
+        "largura": 638,
+        "altura": 451,
+        "bytes": 57312
+      }
+    ]
   }
 }

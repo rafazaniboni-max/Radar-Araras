@@ -115,7 +115,7 @@ function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date
     (registro.anulacoesPagamento || []).map(item => ({empenho, ...item})));
   const quadros = [
     ['salarios', 'Salários dos 11 vereadores e suplentes desde a posse', totais?.vereadores,
-      'E subindo... Subsídios e vencimentos pagos na legislatura 2025–2028.'],
+      projetar ? 'E subindo... Subsídios e vencimentos pagos na legislatura 2025–2028.' : 'Subsídios e vencimentos pagos na legislatura 2025–2028.'],
     ['contratos', 'Contratos e demais despesas desde a posse', outrasDespesas,
       'Inclui salários de concursados, funções de confiança, comissionados e horas extras.'],
     ['viagens', 'Viagens e despesas com hospedagem e alimentação', totais?.viagens,
@@ -128,8 +128,8 @@ function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date
     </header>
     ${quadros.map(([classe, titulo, valor, detalhe]) => `<article class="radar-finance-quadro radar-finance-${classe}">
       <h3>${titulo}</h3>
-      ${classe === 'salarios' && estimativa ? `<span class="radar-contador-rotulo">Estimativa em tempo real</span>
-        <div class="radar-finance-valor"><a data-contador-salarios href="${bethaSource}" target="_blank" rel="noopener noreferrer" aria-describedby="salarios-metodo" aria-label="Salários desde a posse, estimativa em tempo real ${moneyFormat.format(estimativa.valor / 100)}">${moneyFormat.format(estimativa.valor / 100)}</a></div>`
+      <span class="radar-contador-rotulo">${classe === 'salarios' && estimativa ? 'Estimativa em tempo real' : 'Pagamento registrado'}</span>
+      ${classe === 'salarios' && estimativa ? `<div class="radar-finance-valor"><a data-contador-salarios href="${bethaSource}" target="_blank" rel="noopener noreferrer" aria-describedby="salarios-metodo" aria-label="Salários desde a posse, estimativa em tempo real ${moneyFormat.format(estimativa.valor / 100)}">${moneyFormat.format(estimativa.valor / 100)}</a></div>`
         : `<div class="radar-finance-valor">${money(valor, bethaSource, titulo)}</div>`}
       <p>${detalhe}</p>
       ${classe === 'salarios' && estimativa ? `<div class="radar-contador-base"><p id="salarios-metodo">Até o momento o valor efetivo pago é de ${money(valor, bethaSource, 'Salários pagos registrados')}. O contador acima é somente um cálculo estimado em tempo real.</p></div>` : ''}
@@ -169,15 +169,34 @@ function dashboard(pedidos = null, cartoesRepetidos = '') {
     <section id="inicio" class="radar-hero" tabindex="-1">
       <div class="radar-palco">
         <div class="radar-abertura">
-          <div class="radar-paisagem"><img src="/praca-de-araras.webp" alt="Fonte e letreiro colorido Eu amo e cuido de Araras na praça" width="638" height="451" fetchpriority="high"></div>
+          <figure class="radar-paisagem"><img src="/praca-de-araras.webp" alt="Fonte e letreiro colorido Eu amo e cuido de Araras na praça" width="638" height="451" fetchpriority="high">
+            <figcaption><span class="radar-mapa-pino" aria-hidden="true"></span> Araras, São Paulo</figcaption>
+          </figure>
           <div class="radar-apresentacao">
             <a class="radar-period" href="/fontes/" data-status-coleta title="Consulte a última coleta aprovada e as fontes oficiais."><span class="radar-ponto" aria-hidden="true"></span><span>Ao vivo · <time data-status-texto>dados conferidos</time></span></a>
             <h1 class="radar-logo"><img src="logo-radar-araras.png" alt="Radar Araras" width="2137" height="736" decoding="async"><span class="sr-only"> — Transparência da Câmara Municipal de Araras/SP</span></h1>
-            <p class="radar-subtitle"><strong>Acompanhe, fiscalize e cobre.</strong> Saiba o que seus vereadores fazem — e o que deixam de fazer. Informação pública, transparência e cobrança em nome do cidadão.</p>
-            <div class="radar-acessos"><a class="radar-acao" href="/vereadores/">Consultar vereadores</a><a class="radar-acao-secundaria" href="/bairros-e-ruas/">Buscar meu bairro</a></div>
+            <p class="radar-subtitle"><strong>Acompanhe, <em>fiscalize</em> e cobre.</strong> Saiba o que seus vereadores fazem — e o que deixam de fazer. Informação pública, transparência e cobrança em nome do cidadão.</p>
+            <div class="consulta-inicial">
+              <fieldset class="consulta-modos" hidden>
+                <legend class="sr-only">Consultar por</legend>
+                <label><input type="radio" name="modo-consulta" value="local" checked><span>Bairro ou rua</span></label>
+                <label><input type="radio" name="modo-consulta" value="pessoa"><span>Vereador</span></label>
+              </fieldset>
+              <form class="consulta-campo" data-consulta-local action="/bairros-e-ruas/" method="get" role="search" aria-label="Buscar pedidos por bairro ou rua">
+                <label class="sr-only" for="local-inicial">Nome do bairro ou da rua</label><span class="radar-lupa" aria-hidden="true"></span>
+                <input id="local-inicial" type="search" name="busca" placeholder="Ex.: Belvedere" maxlength="130">
+                <button type="submit">Buscar <span aria-hidden="true">→</span></button>
+              </form>
+              <form class="consulta-campo" data-consulta-pessoa action="/vereadores/" hidden>
+                <label class="sr-only" for="pessoa-inicial">Vereador</label>
+                <select id="pessoa-inicial"><option value="">Todos os vereadores</option>${people.map(p => `<option value="${escapeHtml(personKey(p))}">${escapeHtml(publicName(p))}</option>`).join('')}</select>
+                <button type="submit">Consultar <span aria-hidden="true">→</span></button>
+              </form>
+              <div class="consulta-diretorios"><a href="/bairros-e-ruas/locais/">Lista de bairros e ruas</a><a href="/vereadores/">Todos os vereadores</a></div>
+            </div>
           </div>
         </div>
-        <div class="radar-faixa"><p>Vamos juntos fiscalizar a nossa Câmara Municipal.</p><a href="/contas-da-camara/">Ver contas da Câmara</a></div>
+        <div class="radar-faixa"><p>Vamos juntos fiscalizar a nossa Câmara Municipal.</p><a href="/contas-da-camara/">Ver contas da Câmara <span aria-hidden="true">↗</span></a></div>
       </div>
       ${quadroPagamentos(radarPagamentos, true, Date.parse(radarPagamentos?.consultadoEm))}
       <section class="radar-resumo" aria-labelledby="radar-titulo-numeros">
