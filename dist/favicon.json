@@ -23,25 +23,25 @@
       "arquivo": "favicon-96x96.png",
       "largura": 96,
       "altura": 96,
-      "bytes": 18052
+      "bytes": 18053
     },
     {
       "arquivo": "apple-touch-icon.png",
       "largura": 180,
       "altura": 180,
-      "bytes": 50857
+      "bytes": 50886
     },
     {
       "arquivo": "favicon-192x192.png",
       "largura": 192,
       "altura": 192,
-      "bytes": 56577
+      "bytes": 56604
     },
     {
       "arquivo": "favicon-512x512.png",
       "largura": 512,
       "altura": 512,
-      "bytes": 288538
+      "bytes": 289330
     }
   ]
 }
