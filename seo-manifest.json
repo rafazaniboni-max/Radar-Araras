@@ -1,15 +1,15 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "e3b0242c988306359eda",
+  "revisao": "eeaf10057117663eaf0a",
   "fim": "2026-12-07",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "f7565ee65e4a8e9288d6c09ec9d7e9ba8d5fa410f0df5bf3dc3488c34997f1fa",
-      "modificadoEm": "2026-12-07",
+      "assinatura": "b39838f9009bed50910d3a2df47c829e3653054dc2f0b4705bb482a2a56ea571",
+      "modificadoEm": "2026-12-08",
       "noindex": false,
       "publicidade": true
     },
@@ -4355,8 +4355,8 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "a88a2284f5d5aba7112b6e79f0da620bf631144e7d8f11d16bf2b9632a98d2e9",
-      "modificadoEm": "2026-12-07",
+      "assinatura": "866d21024940593215d7d2efe527d7b89b7fb4d437d6a248388148c4279be415",
+      "modificadoEm": "2026-12-08",
       "noindex": false,
       "publicidade": true
     },
@@ -4643,8 +4643,8 @@
       "url": "/bairros-e-ruas/locais/",
       "titulo": "Bairros e ruas citados nas propostas de Araras | Radar Araras",
       "arquivo": "bairros-e-ruas/locais/index.html",
-      "assinatura": "1983d2d5dd983b44b6ae7138d17b9886efd49a643fed996e57b5808feb64ae15",
-      "modificadoEm": "2026-12-05",
+      "assinatura": "ca99064c555ebd267be955e727729e489c39f9c4d5949c60c7a38ca705167080",
+      "modificadoEm": "2026-12-08",
       "noindex": false,
       "publicidade": false
     },
@@ -8747,8 +8747,8 @@
       "url": "/privacidade/",
       "titulo": "Privacidade e uso de cookies | Radar Araras",
       "arquivo": "privacidade/index.html",
-      "assinatura": "782513107b1a85b213beab09f4dabe9b8eff7eb38c3978e66eb66cd04cb25a90",
-      "modificadoEm": "2026-11-21",
+      "assinatura": "b143039e4eba0e77ee213d6e3def47aee8945a46c219a30c5190d9c1eeb0279d",
+      "modificadoEm": "2026-12-08",
       "noindex": false,
       "publicidade": false
     },
