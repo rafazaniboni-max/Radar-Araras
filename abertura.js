@@ -12,6 +12,7 @@ function tempoDesdeConferencia(data, agora = Date.now()) {
   return `há ${dias} dia${dias === 1 ? '' : 's'}`;
 }
 function estimarSalarios(dados, agora = Date.now()) {
+  if (dados?.salariosParciais) return null;
   const pago = dados?.totais?.vereadores;
   const inicio = Date.parse(`${dados?.inicio}T00:00:00-03:00`);
   const fim = Date.parse('2029-01-01T00:00:00-03:00');

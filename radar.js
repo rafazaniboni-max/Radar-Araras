@@ -56,6 +56,7 @@ function iniciarIndicadorConferencia(raiz) {
 }
 
 function estimarSalarios(dados, agora = Date.now()) {
+  if (dados?.salariosParciais) return null;
   const pago = dados?.totais?.vereadores;
   const inicio = Date.parse(`${dados?.inicio}T00:00:00-03:00`);
   const fim = Date.parse('2029-01-01T00:00:00-03:00');
@@ -108,6 +109,8 @@ function fontePedido(pedido) {
 }
 
 function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date.now()) {
+  const pendencias = (dados?.semValorDetalhes || []).filter(item => item.excluidoDosTotais);
+  const gruposPendentes = new Set(pendencias.map(item => item.grupo));
   const totais = dados?.totais;
   const estimativa = projetar ? estimarSalarios(dados, agora) : null;
   const outrasDespesas = totais && totais.contratos + totais.pessoal + totais.encargos + totais.demais;
@@ -126,9 +129,10 @@ function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date
       <p class="radar-chamada">Contadores.</p>
       <h2 id="radar-titulo-pagamentos">Salários, contratos e demais despesas. Os gastos da Câmara Municipal de Araras/SP.</h2>
     </header>
+    ${pendencias.length ? `<aside class="notice" aria-label="Dados financeiros pendentes"><h3>Pagamentos com informação pendente</h3><p>Os valores abaixo somam somente os registros que puderam ser conferidos. Os empenhos listados aqui ficaram fora dos totais porque há valores ausentes ou divergências entre os pagamentos e suas anulações na fonte oficial. As demais informações do site foram atualizadas. O robô verifica estes registros novamente em cada coleta e os inclui quando os dados permitem a conferência. Isso pode reduzir um total antes publicado.</p><ul>${pendencias.map(item => `<li>Empenho ${official(escapeHtml(item.empenho), item.fonte)} · ${escapeHtml(item.grupo === 'vereadores' ? 'salários de vereadores' : item.grupo === 'viagens' ? 'viagens' : 'contratos e demais despesas')} · verificado em ${escapeHtml(dateLabel(dados.fim))}. ${item.motivo === 'conferencia_pagamento_divergente' ? 'Parcelas e valor consolidado sem conciliação confirmada.' : 'Valor pago consolidado ausente.'} Registro excluído da soma.</li>`).join('')}</ul></aside>` : ''}
     ${quadros.map(([classe, titulo, valor, detalhe]) => `<article class="radar-finance-quadro radar-finance-${classe}">
       <h3>${titulo}</h3>
-      <span class="radar-contador-rotulo">${classe === 'salarios' && estimativa ? 'Estimativa em tempo real' : 'Pagamento registrado'}</span>
+      <span class="radar-contador-rotulo">${classe === 'salarios' && estimativa ? 'Estimativa em tempo real' : 'Pagamento registrado'}${(classe === 'salarios' ? gruposPendentes.has('vereadores') : classe === 'viagens' ? gruposPendentes.has('viagens') : ['contratos','pessoal','encargos','demais'].some(grupo => gruposPendentes.has(grupo))) ? ' · total parcial' : ''}</span>
       ${classe === 'salarios' && estimativa ? `<div class="radar-finance-valor"><a data-contador-salarios href="${bethaSource}" target="_blank" rel="noopener noreferrer" aria-describedby="salarios-metodo" aria-label="Salários desde a posse, estimativa em tempo real ${moneyFormat.format(estimativa.valor / 100)}">${moneyFormat.format(estimativa.valor / 100)}</a></div>`
         : `<div class="radar-finance-valor">${money(valor, bethaSource, titulo)}</div>`}
       <p>${detalhe}</p>
