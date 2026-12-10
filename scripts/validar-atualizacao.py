@@ -76,6 +76,11 @@ def reducao_comprovada(anterior, atual, fim):
     return sum(item['valorCentavos'] for item in restantes)
 
 
+def exclusoes_pendentes(atual):
+    return {r['empenho']: r for r in atual.get('semValorDetalhes', [])
+            if r.get('motivo') == 'valor_pago_consolidado_ausente' and r.get('excluidoDosTotais') is True}
+
+
 def conferir_empenhos(anterior, atual):
     """Campos vazios sem parcelas não são tratados como pagamento zero nem como perda automática."""
     if atual.get('conferenciaVersao') != 1:
@@ -102,8 +107,13 @@ def conferir_empenhos(anterior, atual):
         if valor is None:
             nulos.add(id)
             detalhe = ausentes.get(id, {})
-            exigir(parcelas == 0 and detalhe.get('parcelasDivulgadas') == 0 and detalhe.get('dataEmpenho') == data,
+            pendente = id in exclusoes_pendentes(atual)
+            exigir((parcelas == 0 or pendente) and detalhe.get('parcelasDivulgadas') == parcelas and detalhe.get('dataEmpenho') == data,
                    f'Valor pago ausente sem explicação no empenho {id}.')
+            if pendente:
+                exigir(atual.get('parcial') is True and detalhe.get('grupo') == registro['grupo']
+                       and detalhe.get('fonte', '').startswith('https://transparencia.betha.cloud/'),
+                       f'Pendência sem identificação pública no empenho {id}.')
             exigir(registro.get('pagoNoRecorteCentavos') is None, f'Valor desconhecido convertido em zero no empenho {id}.')
         else:
             exigir(type(valor) is int and valor >= 0, f'Valor pago inválido no empenho {id}.')
@@ -115,6 +125,8 @@ def conferir_empenhos(anterior, atual):
     for id, registro in anterior.get('empenhosConferidos', {}).items():
         pago = registro.get('valorPagoCentavos')
         if pago is not None and pago > 0:
+            if id in exclusoes_pendentes(atual) and id in nulos:
+                continue
             novo = registros.get(id, {}).get('valorPagoCentavos')
             comprovado = reducao_comprovada(registro, registros.get(id, {}), atual['fim'])
             exigir(type(novo) is int and novo >= pago - comprovado, f'Pagamento anteriormente informado desapareceu ou diminuiu sem anulação oficial no empenho {id}.')
@@ -170,7 +182,10 @@ def validar(base, candidata, fim):
         devolucoes = sum(reducao_comprovada(registro, atual['pagamentos'].get('empenhosConferidos', {}).get(id, {}), fim)
                         for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
                         if registro.get('grupo') == grupo)
-        exigir(type(valor) is int and valor >= antigo - devolucoes, f"Pagamento de {grupo} diminuiu sem anulação oficial ou ficou inválido.")
+        excluido = sum(registro.get('pagoNoRecorteCentavos') or 0
+                       for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
+                       if registro.get('grupo') == grupo and id in exclusoes_pendentes(pagamentos))
+        exigir(type(valor) is int and valor >= antigo - devolucoes - excluido, f"Pagamento de {grupo} diminuiu sem anulação oficial ou ficou inválido.")
         exigir(valor - antigo <= max(100_000_000, antigo // 4) * dias, f"Aumento financeiro inesperado em {grupo}.")
         exigir(sum(ano[grupo] for ano in pagamentos["porAno"].values()) == valor, f"Totais anuais divergentes em {grupo}.")
     conferir_empenhos(anterior['pagamentos'], pagamentos)
@@ -193,5 +208,7 @@ def validar(base, candidata, fim):
     return {"revisao": revisao[1] if revisao else None, "vereadoresEmExercicio": 11, "sessoes": len(sessoes), "sessoesAnteriores": len(antigas),
             "propostas": len(docs), "propostasAnteriores": len(docs_anteriores), "contratos": len(contratos),
             "mesesDespesas": len(meses), "pagamentosCentavos": pagamentos["totais"],
+            "pagamentosParciais": bool(pagamentos.get('parcial')),
+            "pendenciasPagamentos": list(exclusoes_pendentes(pagamentos).values()),
             "perfisSemConferenciaDeRelacionados": [id for id, p in atual['propostas']['perfis'].items() if p.get('relacionadosNaoConferidos')],
             "presencaConferida": auditoria["totais"], "sha256": hashes}

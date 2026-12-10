@@ -320,7 +320,7 @@ for (const pagina of paginas) {
   html=html.replace('</head>',`<link rel="icon" href="/favicon.ico?v=${revisaoFavicon}" sizes="16x16 32x32 48x48 64x64"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=${revisaoFavicon}"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=${revisaoFavicon}"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=${revisaoFavicon}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${revisaoFavicon}"></head>`);
   if (!pagina.interativo || pagina.url==='/') html=html.replace(/\s*<script src="(?:legislativo|auditoria-presencas|financas|pagamentos|propostas|historico-documentos|territorio-resumo|radar|app)\.js[^>]*><\/script>/g,'');
   if (pagina.url==='/') {
-    const dadosAbertura = {inicio:pagamentos.inicio,fim:pagamentos.fim,consultadoEm:pagamentos.consultadoEm,totais:{vereadores:pagamentos.totais.vereadores}};
+    const dadosAbertura = {inicio:pagamentos.inicio,fim:pagamentos.fim,consultadoEm:pagamentos.consultadoEm,salariosParciais:pagamentos.salariosParciais,totais:{vereadores:pagamentos.totais.vereadores}};
     const scriptsInterativos = ['legislativo','auditoria-presencas','financas','pagamentos','propostas','historico-documentos','territorio-resumo','radar','app'].map(nome=>'/'+nome+'.js?v='+revisao);
     html=html.replace('</head>',`<script id="dados-abertura" type="application/json">${jsonSeguro(dadosAbertura)}</script><script id="scripts-interativos" type="application/json">${jsonSeguro(scriptsInterativos)}</script><script src="/abertura.js?v=${revisao}" defer></script><script src="/movimento.js?v=${revisao}" defer></script><script src="/iniciar-interativos.js?v=${revisao}" defer></script></head>`);
   }

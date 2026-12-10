@@ -108,6 +108,9 @@ img { max-width: 100%; }
 .radar-contador-base a { color: inherit; }
 .radar-contador-base p { font-size: .8rem; }
 .radar-finance-rodape { display: grid; gap: 3px; font-size: .81rem; color: var(--muted); }
+.radar-finance > aside.notice { grid-column:1 / -1; padding:20px; border:1px solid #d6a743; background:#fff8e8; color:#493609; }
+.radar-finance > aside.notice h3 { font-size:1.1rem; margin-bottom:8px; }
+.radar-finance > aside.notice ul { padding-left:1.25rem; }
 .radar-finance-fontes { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .tom-neutro { --tom: #52606d; --tom-claro: #edf0f3; }
 .tom-azul { --tom: #1658d3; --tom-claro: #e9f0ff; }

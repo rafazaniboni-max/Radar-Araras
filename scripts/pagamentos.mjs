@@ -115,11 +115,12 @@ function calcular(arquivos, fim, consultadoEm) {
       empenhosConferidos[identificador] = { ano, dataEmpenho: registro.dataEmpenho,
         grupo, valorPagoCentavos: null, pagoNoRecorteCentavos: null, parcelasDivulgadas: pagamentos.length };
       if (registro.valorPagoEmpenho == null) {
-        if (pagamentos.length || centavos(registro.valorPagoRestosEmpenho ?? 0) > 0) {
-          throw new Error(`Há pagamento informado, mas falta o valor pago consolidado no empenho ${identificador}.`);
-        }
+        const pendente = pagamentos.length > 0 || centavos(registro.valorPagoRestosEmpenho ?? 0) > 0;
         semValor++;
-        semValorDetalhes.push({ empenho: identificador, dataEmpenho: registro.dataEmpenho, parcelasDivulgadas: 0 });
+        semValorDetalhes.push({ empenho: identificador, dataEmpenho: registro.dataEmpenho,
+          parcelasDivulgadas: pagamentos.length,
+          ...(pendente ? {motivo: 'valor_pago_consolidado_ausente', grupo,
+            excluidoDosTotais: true, fonte: portal + '/#/3EqrsBn0TZZ9CBAkiNBwSw==/dados-abertos'} : {}) });
         continue;
       }
       const pago = centavos(registro.valorPagoEmpenho);
@@ -172,6 +173,8 @@ function calcular(arquivos, fim, consultadoEm) {
   }
   const totais = Object.fromEntries(grupos.map(grupo => [grupo, Object.values(porAno).reduce((soma, ano) => soma + ano[grupo], 0)]));
   return { inicio, fim, ultimaData, consultadoEm, totais, porAno, semValor,
+    parcial: semValorDetalhes.some(item => item.excluidoDosTotais),
+    salariosParciais: semValorDetalhes.some(item => item.excluidoDosTotais && item.grupo === 'vereadores'),
     conferenciaVersao: 1, empenhosConferidos, semValorDetalhes };
 }
 

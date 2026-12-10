@@ -58,8 +58,17 @@ test('empenho sem valor e sem parcelas é identificado sem inventar zero',()=>{
   assert.equal(dados.semValorDetalhes[0].empenho,'2/2026');
 });
 
-test('pagamento com parcela e sem consolidado continua bloqueado',()=>{
-  assert.throws(()=>calcularUm([registro({valorPagoEmpenho:null,pagamentos:[{dataPagamento:'2026-11-18',valorPagamento:100}]})]),/falta o valor pago consolidado/);
+test('pagamento sem consolidado fica fora e os demais registros são publicados',()=>{
+  const pendente=registro({valorPagoEmpenho:null,pagamentos:[{dataPagamento:'2026-11-18',valorPagamento:100}]});
+  const dados=calcularUm([pendente,registro({numeroEmpenho:2,valorPagoEmpenho:50})]);
+  assert.equal(dados.totais.vereadores,5000);
+  assert.equal(dados.parcial,true);
+  assert.equal(dados.salariosParciais,true);
+  assert.equal(dados.empenhosConferidos['1/2026'].pagoNoRecorteCentavos,null);
+  assert.equal(dados.semValorDetalhes[0].excluidoDosTotais,true);
+  const resolvido=calcularUm([{...pendente,valorPagoEmpenho:100},registro({numeroEmpenho:2,valorPagoEmpenho:50})]);
+  assert.equal(resolvido.totais.vereadores,15000);
+  assert.equal(resolvido.parcial,false);
 });
 
 test('a soma do recorte distingue restos anteriores pagos desde 2025',()=>{

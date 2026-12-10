@@ -45,6 +45,17 @@ class ConferenciaFinanceira(unittest.TestCase):
         base=self.dados();nova={'semValor':0}
         with self.assertRaisesRegex(ValueError,'desapareceu'):m.conferir_empenhos(base,nova)
 
+    def test_pago_ausente_identificado_fica_fora_do_total(self):
+        base=self.dados();nova=deepcopy(base)
+        nova.update(parcial=True,semValor=1,totais={'vereadores':0},semValorDetalhes=[{
+            'empenho':'1/2026','dataEmpenho':'2026-11-12','parcelasDivulgadas':1,
+            'grupo':'vereadores','motivo':'valor_pago_consolidado_ausente',
+            'excluidoDosTotais':True,'fonte':'https://transparencia.betha.cloud/'}])
+        nova['empenhosConferidos']['1/2026'].update(valorPagoCentavos=None,pagoNoRecorteCentavos=None)
+        m.conferir_empenhos(base,nova)
+        nova['semValorDetalhes'][0]['excluidoDosTotais']=False
+        with self.assertRaises(ValueError):m.conferir_empenhos(base,nova)
+
     def test_devolucao_publicada_justifica_reducao(self):
         base=self.dados();nova=deepcopy(base)
         nova['totais']['vereadores']=8000
