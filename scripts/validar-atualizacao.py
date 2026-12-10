@@ -78,7 +78,43 @@ def reducao_comprovada(anterior, atual, fim):
 
 def exclusoes_pendentes(atual):
     return {r['empenho']: r for r in atual.get('semValorDetalhes', [])
-            if r.get('motivo') == 'valor_pago_consolidado_ausente' and r.get('excluidoDosTotais') is True}
+            if r.get('motivo') in ('valor_pago_consolidado_ausente', 'conferencia_pagamento_divergente')
+            and r.get('excluidoDosTotais') is True}
+
+
+def isolar_divergencias_pagamentos(base, candidata):
+    anterior = ler_dados(base, 'pagamentos.js', 'ARARAS_PAGAMENTOS')
+    atual = ler_dados(candidata, 'pagamentos.js', 'ARARAS_PAGAMENTOS')
+    for id, registro in atual.get('empenhosConferidos', {}).items():
+        antigo = anterior.get('empenhosConferidos', {}).get(id)
+        if not antigo or registro.get('valorPagoCentavos') is None:
+            continue
+        try:
+            devolucao = reducao_comprovada(antigo, registro, atual['fim'])
+            exigir(registro['valorPagoCentavos'] >= (antigo.get('valorPagoCentavos') or 0) - devolucao,
+                   'Redução do pagamento sem conciliação confirmada.')
+        except ValueError as erro:
+            distribuicao = registro.get('distribuicaoAnual', {})
+            exigir(sum(distribuicao.values()) == registro['pagoNoRecorteCentavos'],
+                   f'Distribuição anual ausente para excluir o empenho {id}.')
+            for ano, valor in distribuicao.items():
+                atual['porAno'][str(ano)][registro['grupo']] -= valor
+            atual['totais'][registro['grupo']] -= registro['pagoNoRecorteCentavos']
+            atual['semValorDetalhes'].append({
+                'empenho': id, 'dataEmpenho': registro['dataEmpenho'],
+                'parcelasDivulgadas': registro['parcelasDivulgadas'], 'grupo': registro['grupo'],
+                'motivo': 'conferencia_pagamento_divergente', 'detalhe': str(erro),
+                'excluidoDosTotais': True, 'fonte': 'https://transparencia.betha.cloud/#/3EqrsBn0TZZ9CBAkiNBwSw==/dados-abertos'})
+            registro['valorInformadoCentavos'] = registro['valorPagoCentavos']
+            registro['valorPagoCentavos'] = None
+            registro['pagoNoRecorteCentavos'] = None
+            atual['semValor'] += 1
+    pendencias = exclusoes_pendentes(atual)
+    atual['parcial'] = bool(pendencias)
+    atual['salariosParciais'] = any(r['grupo'] == 'vereadores' for r in pendencias.values())
+    (Path(candidata) / 'pagamentos.js').write_text(
+        'globalThis.ARARAS_PAGAMENTOS = ' + json.dumps(atual, ensure_ascii=False) + ';\n', encoding='utf-8')
+    return list(pendencias.values())
 
 
 def conferir_empenhos(anterior, atual):
@@ -181,7 +217,7 @@ def validar(base, candidata, fim):
         antigo = anterior["pagamentos"]["totais"][grupo]
         devolucoes = sum(reducao_comprovada(registro, atual['pagamentos'].get('empenhosConferidos', {}).get(id, {}), fim)
                         for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
-                        if registro.get('grupo') == grupo)
+                        if registro.get('grupo') == grupo and id not in exclusoes_pendentes(pagamentos))
         excluido = sum(registro.get('pagoNoRecorteCentavos') or 0
                        for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
                        if registro.get('grupo') == grupo and id in exclusoes_pendentes(pagamentos))

@@ -294,6 +294,8 @@ def atualizar(trabalho, fim):
     executar('node', 'scripts/auditar-presencas.js', '--site', '--dist', destino, '--atas', pasta_atas)
     ETAPA_ATUAL = 'exportação financeira da Câmara (Betha)'
     executar('node', 'scripts/coletar-financas.mjs', raw, destino, fim)
+    pendencias = validacao.isolar_divergencias_pagamentos(RAIZ / 'dist', destino)
+    print(f'Pagamentos pendentes, excluídos dos totais: {pendencias}', flush=True)
     ETAPA_ATUAL = 'despesas do TCE-SP'
     coletar_tce(raw, fim)
     executar(sys.executable, 'scripts/preparar-financas.py', '--inicio', '2025-01-01', '--fim', fim,

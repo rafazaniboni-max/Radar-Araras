@@ -2,12 +2,33 @@ from copy import deepcopy
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 import unittest
+import json
+import tempfile
 
 spec=spec_from_file_location('validacao',Path(__file__).with_name('validar-atualizacao.py'))
 m=module_from_spec(spec);spec.loader.exec_module(m)
 
 
 class ConferenciaFinanceira(unittest.TestCase):
+    def test_divergencia_isolada_preserva_os_outros_pagamentos(self):
+        base=self.dados();nova=deepcopy(base)
+        nova['empenhosConferidos']['1/2026'].update(
+            valorPagoCentavos=9000,pagoNoRecorteCentavos=9000,
+            distribuicaoAnual={'2026':9000},parcelasBrutasCentavos=10000)
+        nova['totais']['vereadores']=9000
+        nova['porAno']={'2026':{'vereadores':9000}}
+        with tempfile.TemporaryDirectory() as pasta:
+            anterior=Path(pasta)/'base';atual=Path(pasta)/'nova'
+            anterior.mkdir();atual.mkdir()
+            for destino,dados in [(anterior,base),(atual,nova)]:
+                (destino/'pagamentos.js').write_text(
+                    'globalThis.ARARAS_PAGAMENTOS = '+json.dumps(dados)+';',encoding='utf-8')
+            pendencias=m.isolar_divergencias_pagamentos(anterior,atual)
+            dados=m.ler_dados(atual,'pagamentos.js','ARARAS_PAGAMENTOS')
+            self.assertEqual(pendencias[0]['motivo'],'conferencia_pagamento_divergente')
+            self.assertEqual(dados['totais']['vereadores'],0)
+            self.assertEqual(dados['porAno']['2026']['vereadores'],0)
+            m.conferir_empenhos(base,dados)
     def dados(self):
         return {'fim':'2026-11-19','conferenciaVersao':1,'totais':{'vereadores':10000},'semValor':0,'semValorDetalhes':[],
                 'empenhosConferidos':{'1/2026':{'ano':2026,'dataEmpenho':'2026-11-12','grupo':'vereadores',

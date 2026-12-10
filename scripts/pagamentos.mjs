@@ -113,7 +113,7 @@ function calcular(arquivos, fim, consultadoEm) {
       const identificador = `${numero}/${ano}`;
       const grupo = categoria(registro);
       empenhosConferidos[identificador] = { ano, dataEmpenho: registro.dataEmpenho,
-        grupo, valorPagoCentavos: null, pagoNoRecorteCentavos: null, parcelasDivulgadas: pagamentos.length };
+        grupo, valorPagoCentavos: null, pagoNoRecorteCentavos: null, parcelasDivulgadas: pagamentos.length, distribuicaoAnual: {} };
       if (registro.valorPagoEmpenho == null) {
         const pendente = pagamentos.length > 0 || centavos(registro.valorPagoRestosEmpenho ?? 0) > 0;
         semValor++;
@@ -141,6 +141,7 @@ function calcular(arquivos, fim, consultadoEm) {
       if (restos > pago) throw new Error(`Restos acima do total no empenho ${numero}/${ano}.`);
       if (porAno[ano]) {
         porAno[ano][grupo] += pago - restos;
+        empenhosConferidos[identificador].distribuicaoAnual[ano] = pago - restos;
         empenhosConferidos[identificador].pagoNoRecorteCentavos += pago - restos;
       }
       if (!restos) continue;
@@ -156,6 +157,7 @@ function calcular(arquivos, fim, consultadoEm) {
         for (const [anoPago, valor] of porAnoDosRestos) {
           if (porAno[anoPago]) {
             porAno[anoPago][grupo] += valor;
+            empenhosConferidos[identificador].distribuicaoAnual[anoPago] = valor;
             empenhosConferidos[identificador].pagoNoRecorteCentavos += valor;
           }
         }
@@ -164,6 +166,7 @@ function calcular(arquivos, fim, consultadoEm) {
         const anoPago = porAnoDosRestos.keys().next().value;
         if (porAno[anoPago]) {
           porAno[anoPago][grupo] += restos;
+          empenhosConferidos[identificador].distribuicaoAnual[anoPago] = restos;
           empenhosConferidos[identificador].pagoNoRecorteCentavos += restos;
         }
       } else {
