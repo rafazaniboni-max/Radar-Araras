@@ -79,13 +79,14 @@ function listarPropostas(lista,base,titulo,descricao,cabecalho,opcoes={}) {
     adicionar(url,`${titulo}${i>1?` — página ${i}`:''} | Radar Araras`,`${descricao}${i>1?` Página ${i}.`:''}`,corpo,{...opcoes,rotas:i===1?opcoes.rotas:[]});
   }
 }
-const conteudo = conteudoCidadao({territorio,pessoas,sessoes,pagamentos,auditoria:contexto.ARARAS_AUDITORIA_PRESENCAS,
+const galeriaDados = fs.existsSync(path.join(dist, 'galeria-pagamentos.json')) ? JSON.parse(ler('galeria-pagamentos.json')) : null;
+const conteudo = conteudoCidadao({territorio,pessoas,sessoes,pagamentos,galeriaDados,auditoria:contexto.ARARAS_AUDITORIA_PRESENCAS,
   grupos,fim,escapar,oficial,data,n,perfilUrl,fontePropostas,fonteBetha,fonteSessoes});
 contexto.pedidosSEO = territorio.pedidos;
 contexto.repetidosSEO = territorio.repetidos;
 contexto.cartoesRepetidosSEO = executar('listaDeRepeticoes(repetidosSEO, new Map(pedidosSEO.map(p => [p.id,p])))');
-contexto.galeriaSEO = fs.existsSync(path.join(dist, 'galeria-pagamentos.json'))
-  ? galeriaPresidentes(JSON.parse(ler('galeria-pagamentos.json')), {
+contexto.galeriaSEO = galeriaDados
+  ? galeriaPresidentes(galeriaDados, {
       oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100),
       existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
     }) : '';
@@ -167,8 +168,7 @@ adicionar('/404.html','Página não encontrada | Radar Araras','O endereço soli
 
 // Reaproveita o mesmo conteúdo HTML para moradores e buscadores, sem renderização por user-agent.
 const template = fs.readFileSync(path.join(raiz,'templates/base.html'),'utf8');
-const paginasComPublicidade = new Set(['/', '/contas-da-camara/', '/fontes/', '/sobre/',
-  ...guias.map(([url]) => `/entenda/${url}/`)]);
+const paginasComPublicidade = new Set(guias.map(([url]) => `/entenda/${url}/`));
 // Reutiliza as funções puras já testadas; a abertura não precisa carregar a base legislativa inteira.
 const funcoesAbertura = executar('[tempoDesdeConferencia,estimarSalarios].map(fn=>fn.toString()).join("\\n")');
 gravar('abertura.js',`'use strict';\n(() => {\n${funcoesAbertura}\n

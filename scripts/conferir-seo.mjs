@@ -79,6 +79,8 @@ for (const p of manifesto.paginas) {
   assert(html.includes(`data-publicidade="${p.publicidade?'1':'0'}"`),'Seleção de publicidade sem sinalização no HTML');
   if (p.publicidade) {
     assert(!p.noindex,'Página sem indexação com publicidade');
+    assert(/^\/entenda\/[^/]+\/$/.test(p.url) && html.includes('guia-exemplo'),
+      'Publicidade em página sem guia com exemplo verificável: '+p.url);
     assert(anuncios[0].includes('type="text/plain"')&&anuncios[0].includes('data-publicidade'),'Publicidade deve respeitar preferências');
   }
   if (p.noindex || p.url==='/bairros-e-ruas/' || p.url.includes('/pagina/') || p.url==='/contato/' || p.url==='/privacidade/') {

@@ -196,7 +196,7 @@ function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '') {
                 <select id="pessoa-inicial"><option value="">Todos os vereadores</option>${people.map(p => `<option value="${escapeHtml(personKey(p))}">${escapeHtml(publicName(p))}</option>`).join('')}</select>
                 <button type="submit">Consultar <span aria-hidden="true">→</span></button>
               </form>
-              <div class="consulta-diretorios"><a href="/bairros-e-ruas/locais/">Lista de bairros e ruas</a><a href="/vereadores/">Todos os vereadores</a></div>
+              <div class="consulta-diretorios"><a href="/bairros-e-ruas/locais/">Lista de bairros e ruas</a><a href="/vereadores/">Todos os vereadores</a><a href="/entenda/">Análises e guias</a></div>
             </div>
           </div>
         </div>

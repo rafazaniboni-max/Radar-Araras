@@ -1,5 +1,5 @@
 /** Explicações próprias e cálculos reproduzíveis sobre a coleta aprovada. */
-export function conteudoCidadao({territorio, pessoas, sessoes, pagamentos, auditoria, grupos, fim,
+export function conteudoCidadao({territorio, pessoas, sessoes, pagamentos, galeriaDados, auditoria, grupos, fim,
   escapar, oficial, data, n, perfilUrl, fontePropostas, fonteBetha, fonteSessoes}) {
   const documento = p => 'https://araras.siscam.com.br/Documentos/Documento/' + p.id;
   const moeda = valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100);
@@ -38,7 +38,53 @@ export function conteudoCidadao({territorio, pessoas, sessoes, pagamentos, audit
   const pedidosRepetidos = repetido ? territorio.pedidos.filter(p=>repetido.pedidos.includes(p.id)).sort((a,b)=>a.data.localeCompare(b.data)) : [];
   const exemploRepetido = repetido && pedidosRepetidos.length ? `<section class="guia-exemplo"><h2>Conferindo ${escapar(repetido.rua)}</h2><p>O cruzamento encontrou ${oficial(n(pedidosRepetidos.length),fontePropostas)} pedidos do tipo “${escapar(repetido.tema)}” para essa via, de ${oficial(data(pedidosRepetidos[0].data),documento(pedidosRepetidos[0]))} a ${oficial(data(pedidosRepetidos.at(-1).data),documento(pedidosRepetidos.at(-1)))}.</p><ol>${[pedidosRepetidos[0],pedidosRepetidos.at(-1)].filter((p,i,a)=>a.findIndex(q=>q.id===p.id)===i).map(p=>`<li>${oficial(p.titulo,documento(p))} — ${escapar(p.assunto)}</li>`).join('')}</ol><p><a href="/bairros-e-ruas/?busca=${encodeURIComponent(repetido.rua)}">Abrir a busca para esta rua</a>. O exemplo é o primeiro grupo da base ordenada por recorrência. Abra todos os documentos para comparar trechos, endereços e datas.</p></section>` : '';
 
+  const turnos = ['1952','1958'].map(id => {
+    const sessao = sessoes.find(item => String(item.id) === id);
+    const votacao = sessao?.votacoes.find(item => item.url === documento({id:202485}) && item.tipo === 'Nominal' && item.votos?.length);
+    return votacao ? {sessao,votacao} : null;
+  });
+  const totaisAno = [2023,2024].map(ano => {
+    const meses = Array.from({length:12}, (_, i) => galeriaDados?.meses?.[`${ano}-${String(i + 1).padStart(2,'0')}`]);
+    return meses.every(m => Number.isSafeInteger(m?.centavos))
+      ? meses.reduce((total,m) => total + m.centavos,0) : null;
+  });
+  const analises = [];
+  if (turnos.every(Boolean)) {
+    const linhas = turnos.map(({sessao,votacao}) => {
+      const situacoes = new Map();
+      for (const voto of votacao.votos) {
+        const nomes = situacoes.get(voto.situacao) || [];
+        nomes.push(voto.nome);
+        situacoes.set(voto.situacao, nomes);
+      }
+      const itens = [...situacoes].map(([situacao,nomes]) =>
+        `<li><strong>${escapar(situacao)} (${nomes.length})</strong> · ${escapar(nomes.join(', '))}</li>`).join('');
+      return `<section class="guia-exemplo"><h2>${escapar(votacao.fase)} em ${data(sessao.data)}</h2>
+        <p>Resultado divulgado: ${escapar(votacao.resultado)}. ${oficial(sessao.titulo,sessao.url)}.</p>
+        <ul>${itens}</ul><p><a href="/sessoes/${sessao.id}/">Conferir os registros completos da sessão no Radar</a>.</p></section>`;
+    }).join('');
+    analises.push(['dois-turnos-emenda-lei-organica-2026','Uma emenda à Lei Orgânica em dois turnos',
+      `<p>Em novembro e dezembro de 2026, a Câmara de Araras votou em duas sessões o ${oficial('Projeto de Emenda à Lei Orgânica nº 2/2026',documento({id:202485}))}. Cruzamos as duas listas nominais pelo documento da matéria. Isso permite conferir o resultado e a participação em cada votação sem misturar os turnos.</p>${linhas}
+      <h2>O que a comparação permite afirmar</h2><p>Os dois resultados são apresentados separadamente. “Não vota” e “Ausente” são situações da ficha de votação. Para verificar se alguém estava na sessão, consulte a chamada e, quando disponível, a ata. Para saber se a alteração entrou em vigor, procure o ato de promulgação e sua publicação na ficha oficial da matéria.</p>
+      <p>O Radar contou uma vez cada registro nominal dentro de seu turno e manteve as categorias divulgadas pela Câmara. As listas acima são uma comparação inicial para quem quiser conferir os documentos originais.</p>`]);
+  }
+  const [total2023,total2024] = totaisAno;
+  if (total2023 > 0 && total2024 !== null) {
+    const fonteAno = ano => `https://transparencia.tce.sp.gov.br/municipio/araras/${ano}/despesas`;
+    const diferenca = total2024 - total2023;
+    const variacao = new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigits:1}).format(diferenca/total2023);
+    analises.push(['gastos-camara-2023-2024','Quanto a Câmara de Araras pagou em 2023 e 2024?',
+      `<p>O biênio 2023–2024 teve dois anos completos sob a mesma Mesa Diretora. Separamos os pagamentos ano a ano para mostrar como se compõe o total exibido na <a href="/#galeria-dos-presidentes">Galeria dos Presidentes</a>.</p>
+      <section class="guia-exemplo"><h2>Os dois anos na mesma base</h2><ul>
+      <li>2023 · ${oficial(moeda(total2023),fonteAno(2023))} em pagamentos.</li>
+      <li>2024 · ${oficial(moeda(total2024),fonteAno(2024))} em pagamentos.</li></ul>
+      <p>A diferença de 2024 em relação a 2023 foi de ${moeda(diferenca)} (${variacao}), em valores nominais. O biênio soma ${moeda(total2023 + total2024)}. <a href="/galeria-pagamentos.json">Confira os 24 totais mensais usados no cálculo</a>.</p></section>
+      <h2>Como investigar a diferença</h2><p>Use os painéis do Tribunal para filtrar o órgão Câmara Municipal de Araras e o evento “Valor Pago”. Compare os mesmos meses e abra os empenhos para identificar se a diferença se concentrou em pessoal, custeio ou investimentos. Para um pagamento de contrato, confira também o objeto e o exercício do empenho. Um desembolso pode corresponder a um compromisso assumido em outro ano.</p>
+      <h2>O que estes totais medem</h2><p>O cálculo considera todos os meses de referência divulgados para os dois anos e soma os registros de pagamento com o sinal publicado na fonte. O total é do órgão inteiro. A comparação mede a variação nominal do desembolso. Avaliar os motivos exige conferir o objeto e a data dos lançamentos individuais.</p>`]);
+  }
+
   const guias = [
+    ...analises,
     ['indicacao-requerimento-projeto-de-lei','Indicação, requerimento e projeto de lei: o que muda?',
       `<p>Os documentos que chegam à Câmara de Araras têm finalidades diferentes. Para acompanhar uma demanda, comece pelo assunto e depois confira o tipo, a autoria, a data e o andamento na ficha oficial. O Radar aproxima essas informações e organiza os objetivos em linguagem simples.</p>
       <h2>Indicação e o pedido de uma providência</h2><p>Uma indicação pode sugerir uma obra, manutenção ou melhoria de serviço. A informação verificável é que o pedido foi apresentado. Para saber o que aconteceu depois, é preciso procurar o encaminhamento, uma resposta e os registros de execução do órgão responsável.</p>${exemplo(indicacao)}
