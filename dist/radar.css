@@ -407,5 +407,26 @@ img { max-width: 100%; }
 .transparencia-grid p { color:var(--muted); font-size:1rem; line-height:1.6; }
 .transparencia-grid a { text-decoration-thickness:1px; }
 .transparencia-normas { margin-top:22px; }
+
+.presidencias { padding:clamp(16px,3.5vw,40px); background:var(--wash); border:1px solid var(--line); border-radius:24px; margin-bottom:clamp(38px,5vw,72px); }
+.presidencias header p:last-child,.presidencias-nota { max-width:72ch; color:var(--muted); }
+.presidencias-lista { list-style:none; margin:24px 0 16px; padding:0; display:grid; gap:10px; }
+.presidencia-item { display:grid; grid-template-columns:42px minmax(0,1fr) auto; align-items:start; gap:8px 14px; padding:16px; border:1px solid var(--line); border-radius:14px; background:var(--white); }
+.presidencia-posicao { display:grid; place-items:center; aspect-ratio:1; border-radius:10px; background:#e5f0fc; color:#184c86; font-weight:700; }
+.presidencia-identidade h3 { font-size:1.05rem; margin:0; }
+.presidencia-identidade p,.presidencia-status,.presidencia-valor small,.presidencia-detalhes { color:var(--muted); font-size:.85rem; }
+.presidencia-status,.presidencia-valor small { display:block; }
+.presidencia-valor { text-align:right; font:700 clamp(1.1rem,2.5vw,1.6rem)/1.4 var(--display); font-variant-numeric:tabular-nums; }
+.presidencia-valor small { font-family:var(--body); font-weight:400; }
+.presidencia-barra,.presidencia-detalhes { grid-column:2 / -1; }
+.presidencia-barra { height:5px; border-radius:5px; background:#e6eef7; overflow:hidden; }
+.presidencia-barra span { display:block; height:100%; border-radius:inherit; background:#2466ac; }
+.presidencia-detalhes summary { cursor:pointer; padding-block:8px; }
+.presidencia-detalhes ul { margin-block:6px; }
+.presidencias-mais { display:grid; gap:8px; margin-top:14px; }
+@media(max-width:620px) {
+  .presidencia-item { grid-template-columns:34px minmax(0,1fr); padding:12px; }
+  .presidencia-valor { grid-column:2; text-align:left; margin:0; }
+}
 @media (max-width:1050px) { .transparencia-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:620px) { .transparencia-grid { grid-template-columns:minmax(0,1fr); } .transparencia-grid article { padding:20px; } }

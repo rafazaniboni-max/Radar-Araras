@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {conteudoCidadao} from './conteudo-cidadao.mjs';
+import {galeriaPresidentes} from './galeria-presidentes.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argumento = process.argv.indexOf('--dist');
@@ -83,7 +84,11 @@ const conteudo = conteudoCidadao({territorio,pessoas,sessoes,pagamentos,auditori
 contexto.pedidosSEO = territorio.pedidos;
 contexto.repetidosSEO = territorio.repetidos;
 contexto.cartoesRepetidosSEO = executar('listaDeRepeticoes(repetidosSEO, new Map(pedidosSEO.map(p => [p.id,p])))');
-adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte salários, contratos, viagens, propostas, presenças e votos na Câmara Municipal de Araras/SP. Plataforma independente com links para os registros oficiais desde 2025.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO)')+conteudo.inicio,{interativo:true,rotas:['inicio']});
+contexto.galeriaSEO = fs.existsSync(path.join(dist, 'galeria-pagamentos.json'))
+  ? galeriaPresidentes(JSON.parse(ler('galeria-pagamentos.json')), {
+      oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100)
+    }) : '';
+adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO)')+conteudo.inicio,{interativo:true,rotas:['inicio']});
 adicionar('/vereadores/','Vereadores de Araras: propostas, presença e votos | Radar Araras','Consulte a atuação dos vereadores de Araras/SP, com dados oficiais de presença, propostas e votações desde 2025.',executar('home()').replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/,'<h1$1>$2</h1>'),{interativo:true,ativo:'vereadores',rotas:['vereadores']});
 for (const p of pessoas) {
   const base = perfilUrl(p);

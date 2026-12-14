@@ -37,6 +37,7 @@ propostas = modulo('ler-propostas-por-autor')
 classificacao = modulo('classificar-propostas')
 validacao = modulo('validar-atualizacao')
 historico = modulo('historico-documentos')
+galeria = modulo('galeria-presidentes')
 ETAPA_ATUAL = 'preparação'
 
 
@@ -249,10 +250,10 @@ def versionar_dados(destino):
     assinatura.update((destino / 'territorio.json').read_bytes())
     for nome in ('estilos', 'radar'):
         assinatura.update((destino/f'{nome}.css').read_bytes())
-    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json'):
+    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json'):
         if (destino / caminho).exists():
             assinatura.update((destino / caminho).read_bytes())
-    for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs'):
+    for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs', 'scripts/galeria-presidentes.mjs'):
         if (RAIZ / caminho).exists():
             assinatura.update((RAIZ / caminho).read_bytes())
     versao = assinatura.hexdigest()[:20]
@@ -298,6 +299,8 @@ def atualizar(trabalho, fim):
     print(f'Pagamentos pendentes, excluídos dos totais: {pendencias}', flush=True)
     ETAPA_ATUAL = 'despesas do TCE-SP'
     coletar_tce(raw, fim)
+    if (destino / 'galeria-pagamentos.json').exists():
+        galeria.atualizar(destino / 'galeria-pagamentos.json', raw / 'tcesp-desde-2025', fim)
     executar(sys.executable, 'scripts/preparar-financas.py', '--inicio', '2025-01-01', '--fim', fim,
              '--origem', raw, '--destino', destino)
     ETAPA_ATUAL = 'validação final'
