@@ -1,0 +1,595 @@
+{
+  "consultadoAte": "2026-12-14",
+  "meses": {
+    "2017-01": {
+      "centavos": 31439303,
+      "registros": 49,
+      "ultimoPagamento": "2017-01-31"
+    },
+    "2017-02": {
+      "centavos": 32112248,
+      "registros": 60,
+      "ultimoPagamento": "2017-02-24"
+    },
+    "2017-03": {
+      "centavos": 34017994,
+      "registros": 65,
+      "ultimoPagamento": "2017-03-31"
+    },
+    "2017-04": {
+      "centavos": 39639756,
+      "registros": 60,
+      "ultimoPagamento": "2017-04-28"
+    },
+    "2017-05": {
+      "centavos": 35700299,
+      "registros": 58,
+      "ultimoPagamento": "2017-05-31"
+    },
+    "2017-06": {
+      "centavos": 35971812,
+      "registros": 56,
+      "ultimoPagamento": "2017-06-30"
+    },
+    "2017-07": {
+      "centavos": 35238325,
+      "registros": 62,
+      "ultimoPagamento": "2017-07-31"
+    },
+    "2017-08": {
+      "centavos": 34909763,
+      "registros": 51,
+      "ultimoPagamento": "2017-08-31"
+    },
+    "2017-09": {
+      "centavos": 33543967,
+      "registros": 48,
+      "ultimoPagamento": "2017-09-29"
+    },
+    "2017-10": {
+      "centavos": 37399111,
+      "registros": 64,
+      "ultimoPagamento": "2017-10-31"
+    },
+    "2017-11": {
+      "centavos": 38400918,
+      "registros": 53,
+      "ultimoPagamento": "2017-11-30"
+    },
+    "2017-12": {
+      "centavos": 47794711,
+      "registros": 68,
+      "ultimoPagamento": "2017-12-26"
+    },
+    "2018-01": {
+      "centavos": 33528525,
+      "registros": 43,
+      "ultimoPagamento": "2018-01-31"
+    },
+    "2018-02": {
+      "centavos": 32859567,
+      "registros": 58,
+      "ultimoPagamento": "2018-02-28"
+    },
+    "2018-03": {
+      "centavos": 35282845,
+      "registros": 69,
+      "ultimoPagamento": "2018-03-29"
+    },
+    "2018-04": {
+      "centavos": 36778965,
+      "registros": 58,
+      "ultimoPagamento": "2018-04-27"
+    },
+    "2018-05": {
+      "centavos": 39686399,
+      "registros": 59,
+      "ultimoPagamento": "2018-05-30"
+    },
+    "2018-06": {
+      "centavos": 38936814,
+      "registros": 64,
+      "ultimoPagamento": "2018-06-29"
+    },
+    "2018-07": {
+      "centavos": 37113409,
+      "registros": 52,
+      "ultimoPagamento": "2018-07-31"
+    },
+    "2018-08": {
+      "centavos": 37249086,
+      "registros": 49,
+      "ultimoPagamento": "2018-08-31"
+    },
+    "2018-09": {
+      "centavos": 37993021,
+      "registros": 61,
+      "ultimoPagamento": "2018-09-28"
+    },
+    "2018-10": {
+      "centavos": 37059259,
+      "registros": 48,
+      "ultimoPagamento": "2018-10-31"
+    },
+    "2018-11": {
+      "centavos": 40847555,
+      "registros": 53,
+      "ultimoPagamento": "2018-11-30"
+    },
+    "2018-12": {
+      "centavos": 53933560,
+      "registros": 79,
+      "ultimoPagamento": "2018-12-27"
+    },
+    "2019-01": {
+      "centavos": 34847349,
+      "registros": 42,
+      "ultimoPagamento": "2019-01-31"
+    },
+    "2019-02": {
+      "centavos": 36160465,
+      "registros": 51,
+      "ultimoPagamento": "2019-02-28"
+    },
+    "2019-03": {
+      "centavos": 40656100,
+      "registros": 62,
+      "ultimoPagamento": "2019-03-29"
+    },
+    "2019-04": {
+      "centavos": 44695579,
+      "registros": 64,
+      "ultimoPagamento": "2019-04-30"
+    },
+    "2019-05": {
+      "centavos": 39270844,
+      "registros": 53,
+      "ultimoPagamento": "2019-05-31"
+    },
+    "2019-06": {
+      "centavos": 41241111,
+      "registros": 58,
+      "ultimoPagamento": "2019-06-28"
+    },
+    "2019-07": {
+      "centavos": 39703615,
+      "registros": 61,
+      "ultimoPagamento": "2019-07-31"
+    },
+    "2019-08": {
+      "centavos": 38861822,
+      "registros": 52,
+      "ultimoPagamento": "2019-08-30"
+    },
+    "2019-09": {
+      "centavos": 39660744,
+      "registros": 53,
+      "ultimoPagamento": "2019-09-30"
+    },
+    "2019-10": {
+      "centavos": 38505822,
+      "registros": 51,
+      "ultimoPagamento": "2019-10-31"
+    },
+    "2019-11": {
+      "centavos": 41606202,
+      "registros": 50,
+      "ultimoPagamento": "2019-11-29"
+    },
+    "2019-12": {
+      "centavos": 54062119,
+      "registros": 68,
+      "ultimoPagamento": "2019-12-26"
+    },
+    "2020-01": {
+      "centavos": 38624882,
+      "registros": 66,
+      "ultimoPagamento": "2020-01-31"
+    },
+    "2020-02": {
+      "centavos": 38162472,
+      "registros": 49,
+      "ultimoPagamento": "2020-02-28"
+    },
+    "2020-03": {
+      "centavos": 38955321,
+      "registros": 56,
+      "ultimoPagamento": "2020-03-31"
+    },
+    "2020-04": {
+      "centavos": 45430563,
+      "registros": 48,
+      "ultimoPagamento": "2020-04-29"
+    },
+    "2020-05": {
+      "centavos": 40581348,
+      "registros": 45,
+      "ultimoPagamento": "2020-05-29"
+    },
+    "2020-06": {
+      "centavos": 39721374,
+      "registros": 53,
+      "ultimoPagamento": "2020-06-30"
+    },
+    "2020-07": {
+      "centavos": 39247612,
+      "registros": 47,
+      "ultimoPagamento": "2020-07-31"
+    },
+    "2020-08": {
+      "centavos": 39425894,
+      "registros": 53,
+      "ultimoPagamento": "2020-08-31"
+    },
+    "2020-09": {
+      "centavos": 42618153,
+      "registros": 62,
+      "ultimoPagamento": "2020-09-29"
+    },
+    "2020-10": {
+      "centavos": 39469836,
+      "registros": 53,
+      "ultimoPagamento": "2020-10-28"
+    },
+    "2020-11": {
+      "centavos": 42675077,
+      "registros": 49,
+      "ultimoPagamento": "2020-11-30"
+    },
+    "2020-12": {
+      "centavos": 75474463,
+      "registros": 67,
+      "ultimoPagamento": "2020-12-28"
+    },
+    "2021-01": {
+      "centavos": 33980719,
+      "registros": 39,
+      "ultimoPagamento": "2021-01-29"
+    },
+    "2021-02": {
+      "centavos": 37963069,
+      "registros": 56,
+      "ultimoPagamento": "2021-02-26"
+    },
+    "2021-03": {
+      "centavos": 43414484,
+      "registros": 57,
+      "ultimoPagamento": "2021-03-31"
+    },
+    "2021-04": {
+      "centavos": 41030449,
+      "registros": 54,
+      "ultimoPagamento": "2021-04-30"
+    },
+    "2021-05": {
+      "centavos": 43430536,
+      "registros": 69,
+      "ultimoPagamento": "2021-05-31"
+    },
+    "2021-06": {
+      "centavos": 41920797,
+      "registros": 84,
+      "ultimoPagamento": "2021-06-30"
+    },
+    "2021-07": {
+      "centavos": 42297530,
+      "registros": 73,
+      "ultimoPagamento": "2021-07-30"
+    },
+    "2021-08": {
+      "centavos": 38666035,
+      "registros": 59,
+      "ultimoPagamento": "2021-08-31"
+    },
+    "2021-09": {
+      "centavos": 42938563,
+      "registros": 71,
+      "ultimoPagamento": "2021-09-30"
+    },
+    "2021-10": {
+      "centavos": 39882723,
+      "registros": 58,
+      "ultimoPagamento": "2021-10-29"
+    },
+    "2021-11": {
+      "centavos": 46520106,
+      "registros": 77,
+      "ultimoPagamento": "2021-11-30"
+    },
+    "2021-12": {
+      "centavos": 54872502,
+      "registros": 88,
+      "ultimoPagamento": "2021-12-27"
+    },
+    "2022-01": {
+      "centavos": 36292644,
+      "registros": 50,
+      "ultimoPagamento": "2022-01-31"
+    },
+    "2022-02": {
+      "centavos": 41383487,
+      "registros": 55,
+      "ultimoPagamento": "2022-02-25"
+    },
+    "2022-03": {
+      "centavos": 44933851,
+      "registros": 80,
+      "ultimoPagamento": "2022-03-31"
+    },
+    "2022-04": {
+      "centavos": 77222448,
+      "registros": 61,
+      "ultimoPagamento": "2022-04-29"
+    },
+    "2022-05": {
+      "centavos": 63153467,
+      "registros": 69,
+      "ultimoPagamento": "2022-05-31"
+    },
+    "2022-06": {
+      "centavos": 64823931,
+      "registros": 65,
+      "ultimoPagamento": "2022-06-30"
+    },
+    "2022-07": {
+      "centavos": 60529560,
+      "registros": 55,
+      "ultimoPagamento": "2022-07-29"
+    },
+    "2022-08": {
+      "centavos": 76807095,
+      "registros": 62,
+      "ultimoPagamento": "2022-08-31"
+    },
+    "2022-09": {
+      "centavos": 74189294,
+      "registros": 62,
+      "ultimoPagamento": "2022-09-30"
+    },
+    "2022-10": {
+      "centavos": 53703887,
+      "registros": 54,
+      "ultimoPagamento": "2022-10-28"
+    },
+    "2022-11": {
+      "centavos": 67532659,
+      "registros": 59,
+      "ultimoPagamento": "2022-11-30"
+    },
+    "2022-12": {
+      "centavos": 91717221,
+      "registros": 74,
+      "ultimoPagamento": "2022-12-28"
+    },
+    "2023-01": {
+      "centavos": 40790233,
+      "registros": 103,
+      "ultimoPagamento": "2023-01-31"
+    },
+    "2023-02": {
+      "centavos": 34648719,
+      "registros": 47,
+      "ultimoPagamento": "2023-02-28"
+    },
+    "2023-03": {
+      "centavos": 51972301,
+      "registros": 71,
+      "ultimoPagamento": "2023-03-31"
+    },
+    "2023-04": {
+      "centavos": 46244580,
+      "registros": 64,
+      "ultimoPagamento": "2023-04-28"
+    },
+    "2023-05": {
+      "centavos": 57767793,
+      "registros": 78,
+      "ultimoPagamento": "2023-05-31"
+    },
+    "2023-06": {
+      "centavos": 58696639,
+      "registros": 81,
+      "ultimoPagamento": "2023-06-30"
+    },
+    "2023-07": {
+      "centavos": 59694073,
+      "registros": 98,
+      "ultimoPagamento": "2023-07-31"
+    },
+    "2023-08": {
+      "centavos": 61959007,
+      "registros": 101,
+      "ultimoPagamento": "2023-08-31"
+    },
+    "2023-09": {
+      "centavos": 68585640,
+      "registros": 98,
+      "ultimoPagamento": "2023-09-29"
+    },
+    "2023-10": {
+      "centavos": 73775926,
+      "registros": 103,
+      "ultimoPagamento": "2023-10-31"
+    },
+    "2023-11": {
+      "centavos": 82393940,
+      "registros": 103,
+      "ultimoPagamento": "2023-11-30"
+    },
+    "2023-12": {
+      "centavos": 105405689,
+      "registros": 160,
+      "ultimoPagamento": "2023-12-28"
+    },
+    "2024-01": {
+      "centavos": 54794470,
+      "registros": 35,
+      "ultimoPagamento": "2024-01-30"
+    },
+    "2024-02": {
+      "centavos": 161629418,
+      "registros": 74,
+      "ultimoPagamento": "2024-02-28"
+    },
+    "2024-03": {
+      "centavos": 100532106,
+      "registros": 73,
+      "ultimoPagamento": "2024-03-26"
+    },
+    "2024-04": {
+      "centavos": 96297623,
+      "registros": 97,
+      "ultimoPagamento": "2024-04-30"
+    },
+    "2024-05": {
+      "centavos": 107395895,
+      "registros": 97,
+      "ultimoPagamento": "2024-05-28"
+    },
+    "2024-06": {
+      "centavos": 95511428,
+      "registros": 83,
+      "ultimoPagamento": "2024-06-28"
+    },
+    "2024-07": {
+      "centavos": 98467774,
+      "registros": 90,
+      "ultimoPagamento": "2024-07-30"
+    },
+    "2024-08": {
+      "centavos": 83362193,
+      "registros": 79,
+      "ultimoPagamento": "2024-08-30"
+    },
+    "2024-09": {
+      "centavos": 108690267,
+      "registros": 78,
+      "ultimoPagamento": "2024-09-27"
+    },
+    "2024-10": {
+      "centavos": 155294987,
+      "registros": 102,
+      "ultimoPagamento": "2024-10-30"
+    },
+    "2024-11": {
+      "centavos": 180166453,
+      "registros": 107,
+      "ultimoPagamento": "2024-11-29"
+    },
+    "2024-12": {
+      "centavos": 253386421,
+      "registros": 166,
+      "ultimoPagamento": "2024-12-27"
+    },
+    "2025-01": {
+      "centavos": 52586243,
+      "registros": 41,
+      "ultimoPagamento": "2025-01-30"
+    },
+    "2025-02": {
+      "centavos": 77313636,
+      "registros": 73,
+      "ultimoPagamento": "2025-02-28"
+    },
+    "2025-03": {
+      "centavos": 91727126,
+      "registros": 78,
+      "ultimoPagamento": "2025-03-31"
+    },
+    "2025-04": {
+      "centavos": 93577943,
+      "registros": 87,
+      "ultimoPagamento": "2025-04-30"
+    },
+    "2025-05": {
+      "centavos": 92602218,
+      "registros": 153,
+      "ultimoPagamento": "2025-05-30"
+    },
+    "2025-06": {
+      "centavos": 78606134,
+      "registros": 111,
+      "ultimoPagamento": "2025-06-27"
+    },
+    "2025-07": {
+      "centavos": 89223451,
+      "registros": 76,
+      "ultimoPagamento": "2025-07-31"
+    },
+    "2025-08": {
+      "centavos": 81789847,
+      "registros": 80,
+      "ultimoPagamento": "2025-08-29"
+    },
+    "2025-09": {
+      "centavos": 85082230,
+      "registros": 89,
+      "ultimoPagamento": "2025-09-30"
+    },
+    "2025-10": {
+      "centavos": 103342894,
+      "registros": 86,
+      "ultimoPagamento": "2025-10-30"
+    },
+    "2025-11": {
+      "centavos": 96744088,
+      "registros": 95,
+      "ultimoPagamento": "2025-11-28"
+    },
+    "2025-12": {
+      "centavos": 153507242,
+      "registros": 123,
+      "ultimoPagamento": "2025-12-26"
+    },
+    "2026-01": {
+      "centavos": 62633654,
+      "registros": 49,
+      "ultimoPagamento": "2026-01-28"
+    },
+    "2026-02": {
+      "centavos": 96701944,
+      "registros": 79,
+      "ultimoPagamento": "2026-02-27"
+    },
+    "2026-03": {
+      "centavos": 102860628,
+      "registros": 94,
+      "ultimoPagamento": "2026-03-31"
+    },
+    "2026-04": {
+      "centavos": 105622845,
+      "registros": 87,
+      "ultimoPagamento": "2026-04-30"
+    },
+    "2026-05": {
+      "centavos": 94464985,
+      "registros": 82,
+      "ultimoPagamento": "2026-05-27"
+    },
+    "2026-06": {
+      "centavos": 90615147,
+      "registros": 98,
+      "ultimoPagamento": "2026-06-30"
+    },
+    "2026-07": {
+      "centavos": 102374205,
+      "registros": 75,
+      "ultimoPagamento": "2026-07-31"
+    },
+    "2026-08": {
+      "centavos": 103500836,
+      "registros": 75,
+      "ultimoPagamento": "2026-08-31"
+    },
+    "2026-09": {
+      "centavos": 96045307,
+      "registros": 82,
+      "ultimoPagamento": "2026-09-28"
+    },
+    "2026-10": {
+      "centavos": 98621481,
+      "registros": 91,
+      "ultimoPagamento": "2026-10-29"
+    }
+  }
+}
