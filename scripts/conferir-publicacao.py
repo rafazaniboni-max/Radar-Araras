@@ -45,6 +45,8 @@ def conferir(pasta, ler=baixar):
         arquivos.extend(('sitemap.xml', 'robots.txt', 'ads.txt', 'navegacao.js', 'privacidade.js', 'seo.css', 'rotas.js'))
         arquivos.extend(nome for nome in ('abertura.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'favicon.ico', 'favicon-48x48.png', 'galeria-pagamentos.json')
                         if nome in esperado['verificacoes']['sha256'])
+        arquivos.extend(nome for nome in esperado['verificacoes']['sha256']
+                        if nome.startswith('retratos-presidencias/') and nome.endswith('.webp'))
         imagens = pasta / 'imagens.json'
         if imagens.exists():
             arquivos.append('imagens.json')

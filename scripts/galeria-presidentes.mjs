@@ -6,8 +6,15 @@ const mandatos = [
   [2025, 19, 'Rodrigo Soares dos Santos', 'https://www.araras.sp.leg.br/noticias/rodrigo-soares-e-o-novo-presidente-da-camara-municipal-de-araras']
 ];
 const fonteAno = ano => `https://transparencia.tce.sp.gov.br/municipio/araras/${ano}/despesas`;
+// Retratos da galeria oficial de ex-presidentes da Câmara.
+const retratos = {
+  'Pedro Eliseu Sobrinho': 'pedro-eliseu',
+  'Carlos Alberto Jacovetti': 'carlos-jacovetti',
+  'Rodrigo Soares dos Santos': 'rodrigo-soares',
+  'Mirian Vanessa Pires Franzini': 'mirian-franzini'
+};
 
-export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda, data}) {
+export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda, data, existeArquivo}) {
   const linhas = mandatos.filter(([inicio]) => inicio <= Number(fim.slice(0, 4))).map(([inicio, legislatura, nome, fonte]) => {
     const fimBienio = `${inicio + 1}-12-31`;
     const ate = fim < fimBienio ? fim : fimBienio;
@@ -31,6 +38,9 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
     const status = !ultimo ? 'Dados a confirmar' : fechado ? 'Biênio encerrado' :
       ate < fimBienio ? 'Biênio em andamento · parcial' : 'Cobertura parcial · fora da classificação';
     const largura = classificavel ? Math.max(0, Math.round((total / maximo) * 100)) : 0;
+    const retrato = retratos[nome] && `retratos-presidencias/${retratos[nome]}.webp`;
+    const imagem = retrato && existeArquivo(retrato)
+      ? `<img src="/${retrato}" alt="" width="52" height="52" loading="lazy" decoding="async">` : '';
     const links = [inicio, inicio + 1].filter(ano => String(ano) <= ate.slice(0, 4)).map(ano => {
       const disponiveis = encontrados.filter(periodo => periodo.startsWith(String(ano)));
       const soma = disponiveis.reduce((valor, periodo) => valor + meses[periodo].centavos, 0);
@@ -38,9 +48,10 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
     }).join('');
     return `<li class="presidencia-item">
       <span class="presidencia-posicao" aria-label="${classificavel ? ordem + ' lugar' : 'Fora da classificação'}">${ordem}</span>
-      <div class="presidencia-identidade"><h3>${oficial(nome, fonte)}</h3>
+      <div class="presidencia-identidade"><span class="presidencia-retrato" aria-hidden="true">${imagem}</span>
+      <div><h3>${oficial(nome, fonte)}</h3>
         <p>${inicio}–${inicio + 1} · ${legislatura}ª Legislatura</p><span class="presidencia-status">${status}</span>
-        ${!fechado && ultimo ? `<p>Último pagamento disponível em ${oficial(data(ultimo), fonteAno(Number(ultimo.slice(0,4))))}.</p>` : ''}</div>
+        ${!fechado && ultimo ? `<p>Último pagamento disponível em ${oficial(data(ultimo), fonteAno(Number(ultimo.slice(0,4))))}.</p>` : ''}</div></div>
       <p class="presidencia-valor">${ultimo ? oficial(moeda(total), fonteAno(Number(ultimo.slice(0,4)))) : '—'}<small>Pagamentos da Câmara no período</small></p>
       <div class="presidencia-barra" aria-hidden="true"><span style="width:${largura}%"></span></div>
       <details class="presidencia-detalhes"><summary>Ver valores por ano e cobertura</summary>
@@ -59,7 +70,7 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
       <details class="details-row"><summary>Como calculamos o ranking</summary>
         <p>Somamos os lançamentos classificados como “Valor Pago” para a Câmara Municipal de Araras nos meses de referência da API do TCE-SP. Os valores negativos publicados nessa categoria entram com seu sinal. Os valores cobrem o órgão inteiro, incluindo pessoal, custeio e investimentos, e podem refletir compromissos assumidos em períodos anteriores. A base do Tribunal tem calendário próprio de divulgação. Os contadores de despesas acima usam a exportação Betha da Câmara.</p>
         <p>Em 2018, Pedro Eliseu Sobrinho, Carlos Alberto Jacovetti e Anete Monteiro dos Santos Casagrande exerceram a Presidência em momentos diferentes. O recorte mantém juntos os pagamentos de 2017–2018, o biênio da Mesa eleita em 2017. ${oficial('Registro oficial de substituição em 2018','https://araras.sp.leg.br/Noticia/Visualizar/4921')}</p>
-        <p>${oficial('Documentação dos dados do TCE-SP','https://transparencia.tce.sp.gov.br/apis')} · ${oficial('Baixar os totais mensais do ranking','/galeria-pagamentos.json')} · ${oficial('Galeria oficial da Câmara','https://www.araras.sp.leg.br/vereador/expresidentes')}</p>
+        <p>${oficial('Documentação dos dados do TCE-SP','https://transparencia.tce.sp.gov.br/apis')} · ${oficial('Baixar os totais mensais do ranking','/galeria-pagamentos.json')} · ${oficial('Galeria oficial e fonte dos retratos','https://www.araras.sp.leg.br/vereador/expresidentes')}</p>
       </details>
       <details class="details-row"><summary>O que faz a Presidência da Câmara?</summary>
         <p>Os vereadores elegem a Mesa Diretora. A Presidência dirige os trabalhos legislativos e administrativos da Câmara e representa o Legislativo.</p>

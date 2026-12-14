@@ -413,6 +413,9 @@ img { max-width: 100%; }
 .presidencias-lista { list-style:none; margin:24px 0 16px; padding:0; display:grid; gap:10px; }
 .presidencia-item { display:grid; grid-template-columns:42px minmax(0,1fr) auto; align-items:start; gap:8px 14px; padding:16px; border:1px solid var(--line); border-radius:14px; background:var(--white); }
 .presidencia-posicao { display:grid; place-items:center; aspect-ratio:1; border-radius:10px; background:#e5f0fc; color:#184c86; font-weight:700; }
+.presidencia-identidade { display:flex; align-items:start; gap:clamp(8px,2vw,14px); }
+.presidencia-retrato { display:block; flex:none; width:clamp(44px,7vw,52px); aspect-ratio:1; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--white); }
+.presidencia-retrato img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 27%; }
 .presidencia-identidade h3 { font-size:1.05rem; margin:0; }
 .presidencia-identidade p,.presidencia-status,.presidencia-valor small,.presidencia-detalhes { color:var(--muted); font-size:.85rem; }
 .presidencia-status,.presidencia-valor small { display:block; }

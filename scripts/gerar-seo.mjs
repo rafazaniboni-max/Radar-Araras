@@ -86,7 +86,8 @@ contexto.repetidosSEO = territorio.repetidos;
 contexto.cartoesRepetidosSEO = executar('listaDeRepeticoes(repetidosSEO, new Map(pedidosSEO.map(p => [p.id,p])))');
 contexto.galeriaSEO = fs.existsSync(path.join(dist, 'galeria-pagamentos.json'))
   ? galeriaPresidentes(JSON.parse(ler('galeria-pagamentos.json')), {
-      oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100)
+      oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100),
+      existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
     }) : '';
 adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO)')+conteudo.inicio,{interativo:true,rotas:['inicio']});
 adicionar('/vereadores/','Vereadores de Araras: propostas, presença e votos | Radar Araras','Consulte a atuação dos vereadores de Araras/SP, com dados oficiais de presença, propostas e votações desde 2025.',executar('home()').replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/,'<h1$1>$2</h1>'),{interativo:true,ativo:'vereadores',rotas:['vereadores']});

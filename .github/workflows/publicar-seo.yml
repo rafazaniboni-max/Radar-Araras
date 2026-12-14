@@ -21,6 +21,7 @@ on:
       - 'dist/radar.js'
       - 'dist/radar.css'
       - 'dist/galeria-pagamentos.json'
+      - 'dist/retratos-presidencias/**'
       - 'dist/estilos.css'
       - 'dist/tipografia/**'
       - 'dist/capa-social-*.jpg'
