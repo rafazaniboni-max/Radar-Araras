@@ -1,17 +1,17 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "804817f4336314bfc4ef",
+  "revisao": "7d7d9c8cb0167a983fee",
   "fim": "2026-12-10",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "18719c74118006ff07baac8803ca5a6a50bfdd627388393506fdb1f1e4b3431c",
+      "assinatura": "86d615a008dbc0cec91356d3b9f4cb155bce11c3bb662dc4b2ed847d4f4b6c03",
       "modificadoEm": "2026-12-14",
       "noindex": false,
-      "publicidade": true
+      "publicidade": false
     },
     {
       "url": "/vereadores/",
@@ -4403,7 +4403,7 @@
       "assinatura": "87bfb7ac8161cd46807fb245286871b57a7b5c3dc2aed76abe3cdc130d621b27",
       "modificadoEm": "2026-12-10",
       "noindex": false,
-      "publicidade": true
+      "publicidade": false
     },
     {
       "url": "/contas-da-camara/despesas/",
@@ -4664,7 +4664,7 @@
       "assinatura": "d20ce44b3d0c6d6390e72ec95323aa24a94968cb15820d8999c219783a48020f",
       "modificadoEm": "2026-12-10",
       "noindex": false,
-      "publicidade": true
+      "publicidade": false
     },
     {
       "url": "/o-idealizador/",
@@ -8747,10 +8747,28 @@
       "url": "/entenda/",
       "titulo": "Entenda a Câmara Municipal de Araras | Radar Araras",
       "arquivo": "entenda/index.html",
-      "assinatura": "d384f0e99448dbeea527b79b61d012ed2d606c10464690d656d7680235f804d9",
-      "modificadoEm": "2026-12-03",
+      "assinatura": "ce4e60b30f9e080efbc9f15c83c41aaebbaf8088bfce8854273f6f20571acd78",
+      "modificadoEm": "2026-12-14",
       "noindex": false,
       "publicidade": false
+    },
+    {
+      "url": "/entenda/dois-turnos-emenda-lei-organica-2026/",
+      "titulo": "Uma emenda à Lei Orgânica em dois turnos | Radar Araras",
+      "arquivo": "entenda/dois-turnos-emenda-lei-organica-2026/index.html",
+      "assinatura": "97a5a16b9182b87d2844cf7f9b7bdfac0897913b35b52126afc4b36127a53a5c",
+      "modificadoEm": "2026-12-14",
+      "noindex": false,
+      "publicidade": true
+    },
+    {
+      "url": "/entenda/gastos-camara-2023-2024/",
+      "titulo": "Quanto a Câmara de Araras pagou em 2023 e 2024? | Radar Araras",
+      "arquivo": "entenda/gastos-camara-2023-2024/index.html",
+      "assinatura": "9dd3b18d7da99211ca00d34836a1437906b402819bc099e49f9185411d6679f0",
+      "modificadoEm": "2026-12-14",
+      "noindex": false,
+      "publicidade": true
     },
     {
       "url": "/entenda/indicacao-requerimento-projeto-de-lei/",
@@ -8795,7 +8813,7 @@
       "assinatura": "40ffa4b1461dd42581718b2190a1aba185bbc637e563c19c96eb678482e38290",
       "modificadoEm": "2026-12-10",
       "noindex": false,
-      "publicidade": true
+      "publicidade": false
     },
     {
       "url": "/boletim/",
