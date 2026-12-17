@@ -110,6 +110,9 @@ class BloqueioDeColeta(unittest.TestCase):
         self.assertEqual((self.candidata / 'pagamentos.js').read_bytes(), (self.base / 'pagamentos.js').read_bytes())
         self.assertIn('status-financeiro.json', resultado['sha256'])
 
+        for script in ['gerar-seo.mjs', 'conferir-seo.mjs']:
+            subprocess.run(['node', f'scripts/{script}', '--dist', str(self.candidata)], cwd=RAIZ, check=True)
+
         self.alterar('pagamentos', lambda dados: dados['totais'].__setitem__('vereadores', 0))
         with self.assertRaisesRegex(ValueError, 'histórico de pagamentos preservado foi alterado'):
             validacao.validar(self.base, self.candidata, novo_fim)

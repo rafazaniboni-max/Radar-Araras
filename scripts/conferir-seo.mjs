@@ -9,6 +9,8 @@ const dist=path.resolve(i>=0?process.argv[i+1]:path.join(raiz,'dist'));
 const ler=p=>fs.readFileSync(path.join(dist,p),'utf8');
 const manifesto=JSON.parse(ler('seo-manifest.json'));
 const territorio=JSON.parse(ler('territorio.json'));
+const statusFinanceiro=fs.existsSync(path.join(dist,'status-financeiro.json')) ? JSON.parse(ler('status-financeiro.json')) : null;
+const pagamentosDesatualizados=statusFinanceiro?.pagamentos?.situacao==='desatualizado';
 const nomes=new Set(), urls=new Set(manifesto.paginas.map(p=>p.url));
 const sitemap=ler('sitemap.xml');
 assert.equal(urls.size,manifesto.paginas.length,'URLs duplicadas');
@@ -62,8 +64,13 @@ for (const p of manifesto.paginas) {
   assert(!html.includes('<div id="painel"></div>'),'Conteúdo vazio');
   if (p.url==='/') {
     assert(!/<script src="\/legislativo\.js/.test(html),'A abertura carrega dados pesados antes do uso');
-    assert(html.includes('data-contador-salarios'),'Contador ausente na abertura');
-    assert(html.includes('/abertura.js?v='),'Contador independente ausente');
+    assert.equal(html.includes('data-contador-salarios'),!pagamentosDesatualizados,'Contador incompatível com a conferência dos pagamentos');
+    assert(html.includes('/abertura.js?v='),'Script de abertura ausente');
+  }
+  if (pagamentosDesatualizados && (p.url==='/' || p.url==='/contas-da-camara/')) {
+    const aviso=html.match(/<aside class="notice aviso-atualizacao-financeira"[^>]*>([\s\S]*?)<\/aside>/)?.[1];
+    assert(aviso?.includes('Pagamentos dos contadores'),'Aviso sobre pagamentos ausente em '+p.url);
+    assert(aviso.includes(`datetime="${statusFinanceiro.pagamentos.ultimoRecorte}"`),'Última coleta financeira ausente em '+p.url);
   }
   assert(!html.includes('http://127.0.0.1'),'Endereço local publicado');
   assert(!/<a[^>]*href="#(?:vereador|sessao|contas|fontes|idealizador)(?:\/|")/.test(html),'Link de conteúdo ainda depende de hash: '+p.url);
