@@ -195,10 +195,110 @@ def conferir_empenhos(anterior, atual):
             exigir(type(novo) is int and novo >= pago - comprovado, f'Pagamento anteriormente informado desapareceu ou diminuiu sem anulação oficial no empenho {id}.')
 
 
+def validar_pagamentos(anterior, atual, fim):
+    exigir(atual.get('inicio') == '2025-01-01' and atual.get('fim') == fim,
+           'Período dos pagamentos incorreto.')
+    dias = max(1, (date.fromisoformat(fim) - date.fromisoformat(anterior['fim'])).days)
+    pendencias = exclusoes_pendentes(atual)
+    exigir(atual['totais'].keys() == anterior['totais'].keys(), 'Grupos de pagamentos incompletos.')
+    for grupo, valor in atual['totais'].items():
+        antigo = anterior['totais'][grupo]
+        devolucoes = sum(reducao_comprovada(registro, atual.get('empenhosConferidos', {}).get(id, {}), fim)
+                        for id, registro in anterior.get('empenhosConferidos', {}).items()
+                        if registro.get('grupo') == grupo and id not in pendencias
+                        and 'ultimaConferencia' not in registro)
+        excluido = sum(registro.get('pagoNoRecorteCentavos') or 0
+                       for id, registro in anterior.get('empenhosConferidos', {}).items()
+                       if registro.get('grupo') == grupo and id in pendencias)
+        exigir(type(valor) is int and valor >= antigo - devolucoes - excluido,
+               f'Pagamento de {grupo} diminuiu sem anulação oficial ou ficou inválido.')
+        exigir(valor - antigo <= max(100_000_000, antigo // 4) * dias, f'Aumento financeiro inesperado em {grupo}.')
+        exigir(sum(ano[grupo] for ano in atual['porAno'].values()) == valor, f'Totais anuais divergentes em {grupo}.')
+    conferir_empenhos(anterior, atual)
+
+
+def validar_contratos(anterior, atual):
+    numeros = {registro['numero'] for registro in atual['lista']}
+    exigir(len(numeros) == len(atual['lista']), 'Contratos duplicados.')
+    exigir({registro['numero'] for registro in anterior['lista']} <= numeros, 'Contratos anteriores desapareceram.')
+
+
+def validar_despesas(anterior, atual):
+    meses = {mes['periodo']: mes for mes in atual}
+    exigir(len(meses) == len(atual), 'Meses de despesas duplicados.')
+    for mes in anterior:
+        exigir(mes['periodo'] in meses, f"As despesas de {mes['periodo']} desapareceram.")
+        if mes['nomeFonte'] == 'TCE-SP':
+            exigir(meses[mes['periodo']]['nomeFonte'] == 'TCE-SP', f"O arquivo do TCE-SP de {mes['periodo']} ficou indisponível.")
+
+
+def recortes_financeiros(pasta, dados):
+    arquivo = Path(pasta) / 'status-financeiro.json'
+    preservados = json.loads(arquivo.read_text(encoding='utf-8')) if arquivo.exists() else {}
+    recortes = {grupo: preservados.get(grupo, {}).get('ultimoRecorte', dados['financas']['fim'])
+                for grupo in ('despesas', 'contratos')}
+    recortes['pagamentos'] = dados['pagamentos']['fim']
+    galeria = Path(pasta) / 'galeria-pagamentos.json'
+    if galeria.exists():
+        recortes['galeria'] = json.loads(galeria.read_text(encoding='utf-8'))['consultadoAte']
+    return recortes
+
+
+def validar_financas(base, candidata, anterior, atual, fim):
+    arquivo = Path(candidata) / 'status-financeiro.json'
+    status = json.loads(arquivo.read_text(encoding='utf-8')) if arquivo.exists() else None
+    velha, nova = anterior['financas'], atual['financas']
+    exigir(nova.get('inicio') == '2025-01-01', 'Início incorreto em financas.')
+    if not arquivo.exists():
+        exigir(nova.get('fim') == fim, 'Data de coleta incorreta em financas.')
+        validar_pagamentos(anterior['pagamentos'], atual['pagamentos'], fim)
+        validar_despesas(velha['despesas'], nova['despesas'])
+        validar_contratos(velha['contratos'], nova['contratos'])
+        return None
+
+    recortes = recortes_financeiros(base, anterior)
+    exigir(isinstance(status, dict) and status.get('tentativa') == fim and status.keys() == recortes.keys() | {'tentativa'},
+           'Relatório das etapas financeiras incompleto ou fora da data de coleta.')
+    for grupo, recorte in recortes.items():
+        etapa = status[grupo]
+        exigir(isinstance(etapa, dict) and etapa.get('situacao') in ('atualizado', 'desatualizado'),
+               f'Situação inválida em {grupo}.')
+        esperado = fim if etapa['situacao'] == 'atualizado' else recorte
+        exigir(etapa.get('ultimoRecorte') == esperado, f'Data divulgada incorreta em {grupo}.')
+
+    def renovado(grupo):
+        return status[grupo]['situacao'] == 'atualizado'
+
+    pagamentos = atual['pagamentos']
+    if renovado('pagamentos'):
+        validar_pagamentos(anterior['pagamentos'], pagamentos, fim)
+    else:
+        exigir(pagamentos == anterior['pagamentos'], 'O histórico de pagamentos preservado foi alterado.')
+    if renovado('contratos'):
+        validar_contratos(velha['contratos'], nova['contratos'])
+    else:
+        exigir(nova['contratos'] == velha['contratos'], 'Os contratos preservados foram alterados.')
+    if renovado('despesas'):
+        validar_despesas(velha['despesas'], nova['despesas'])
+    else:
+        for chave in ('despesas', 'lacunasDespesas'):
+            exigir(nova.get(chave) == velha.get(chave), f'A série preservada em {chave} foi alterada.')
+    if 'galeria' in status:
+        antes = (Path(base) / 'galeria-pagamentos.json').read_bytes()
+        depois = (Path(candidata) / 'galeria-pagamentos.json').read_bytes()
+        if renovado('galeria'):
+            exigir(json.loads(depois).get('consultadoAte') == fim, 'Data da consulta histórica incorreta.')
+        else:
+            exigir(depois == antes, 'Os dados históricos preservados foram alterados.')
+    exigir(nova.get('fim') == min(status[grupo]['ultimoRecorte'] for grupo in ('despesas', 'contratos')),
+           'Recorte geral das contas incompatível com as etapas.')
+    return status
+
+
 def validar(base, candidata, fim):
     anterior = carregar(base)
     atual = carregar(candidata)
-    for nome in ["legislativo", "propostas", "financas", "pagamentos"]:
+    for nome in ["legislativo", "propostas"]:
         exigir(atual[nome].get("inicio") == "2025-01-01", f"Início incorreto em {nome}.")
         exigir(atual[nome].get("fim") == fim, f"Data de coleta incorreta em {nome}.")
     pessoas = atual["legislativo"]["vereadores"]
@@ -239,28 +339,10 @@ def validar(base, candidata, fim):
     exigir(dict(Counter(grupo for grupo, _ in docs.values())) == atual["territorio"]["porGrupo"], "Totais dos grupos divergentes.")
     for repetido in territorio["repetidos"]:
         exigir(len(set(repetido["pedidos"])) >= 2 and set(repetido["pedidos"]) <= docs.keys(), "Agrupamento de pedidos repetidos inválido.")
+    status_financeiro = validar_financas(base, candidata, anterior, atual, fim)
     pagamentos = atual["pagamentos"]
-    pendencias = exclusoes_pendentes(pagamentos)
-    for grupo, valor in pagamentos["totais"].items():
-        antigo = anterior["pagamentos"]["totais"][grupo]
-        devolucoes = sum(reducao_comprovada(registro, atual['pagamentos'].get('empenhosConferidos', {}).get(id, {}), fim)
-                        for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
-                        if registro.get('grupo') == grupo and id not in pendencias
-                        and 'ultimaConferencia' not in registro)
-        excluido = sum(registro.get('pagoNoRecorteCentavos') or 0
-                       for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
-                       if registro.get('grupo') == grupo and id in pendencias)
-        exigir(type(valor) is int and valor >= antigo - devolucoes - excluido, f"Pagamento de {grupo} diminuiu sem anulação oficial ou ficou inválido.")
-        exigir(valor - antigo <= max(100_000_000, antigo // 4) * dias, f"Aumento financeiro inesperado em {grupo}.")
-        exigir(sum(ano[grupo] for ano in pagamentos["porAno"].values()) == valor, f"Totais anuais divergentes em {grupo}.")
-    conferir_empenhos(anterior['pagamentos'], pagamentos)
     contratos = atual["financas"]["contratos"]["lista"]
-    exigir({r["numero"] for r in anterior["financas"]["contratos"]["lista"]} <= {r["numero"] for r in contratos}, "Contratos anteriores desapareceram.")
     meses = {m["periodo"]: m for m in atual["financas"]["despesas"]}
-    for mes in anterior["financas"]["despesas"]:
-        exigir(mes["periodo"] in meses, f"As despesas de {mes['periodo']} desapareceram.")
-        if mes["nomeFonte"] == "TCE-SP":
-            exigir(meses[mes["periodo"]]["nomeFonte"] == "TCE-SP", f"O arquivo do TCE-SP de {mes['periodo']} ficou indisponível.")
     auditoria = atual["auditoria"]
     exigir(auditoria["recorte"] == fim, "A conferência das atas não foi atualizada.")
     exigir(sum(auditoria["totais"].values()) == len(sessoes), "Auditoria de presença incompleta.")
@@ -274,6 +356,7 @@ def validar(base, candidata, fim):
             "propostas": len(docs), "propostasAnteriores": len(docs_anteriores), "contratos": len(contratos),
             "mesesDespesas": len(meses), "pagamentosCentavos": pagamentos["totais"],
             "pagamentosParciais": bool(pagamentos.get('parcial')),
+            "statusFinanceiro": status_financeiro,
             "pendenciasPagamentos": list(exclusoes_pendentes(pagamentos).values()),
             "perfisSemConferenciaDeRelacionados": [id for id, p in atual['propostas']['perfis'].items() if p.get('relacionadosNaoConferidos')],
             "presencaConferida": auditoria["totais"], "sha256": hashes}

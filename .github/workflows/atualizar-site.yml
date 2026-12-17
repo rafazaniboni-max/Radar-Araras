@@ -41,8 +41,12 @@ jobs:
           try:
               with urlopen(url, timeout=20) as resposta:
                   relatorio = json.load(resposta)
+              financeiro = relatorio.get("verificacoes", {}).get("statusFinanceiro") or {}
               atualizado = (relatorio["aprovado"] is True and relatorio["fim"] == hoje
-                            and str(relatorio["concluidoEm"]).startswith(hoje + "T"))
+                            and str(relatorio["concluidoEm"]).startswith(hoje + "T")
+                            and financeiro.get("tentativa") == hoje
+                            and all(etapa["situacao"] == "atualizado" for grupo, etapa in financeiro.items()
+                                    if grupo != "tentativa"))
           except (OSError, KeyError, TypeError, ValueError):
               atualizado = False
           if atualizado:
@@ -50,7 +54,7 @@ jobs:
                   print("atualizado=sim", file=saida)
               print(f"A coleta de {hoje} já está publicada.")
           else:
-              print("A entrega do dia não foi confirmada. Iniciando a coleta de reserva.")
+              print("A entrega do dia não foi confirmada ou há etapas financeiras pendentes. Iniciando a coleta de reserva.")
   atualizar:
     concurrency:
       group: radar-araras-producao
@@ -93,7 +97,7 @@ jobs:
           path: |
             .build/atualizacao/relatorio.json
             .build/atualizacao/raw/atas/diagnostico.json
-            .build/atualizacao/raw/diagnostico-financeiro.json
+            .build/atualizacao/raw/diagnostico-financeiro-*.json
           if-no-files-found: ignore
           retention-days: 30
       - name: Configurar a publicação

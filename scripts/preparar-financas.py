@@ -96,6 +96,22 @@ def contratos(inicio, fim):
         ]}
 
 
+def montar_despesas(inicio, fim):
+    dados = {"despesas": [], "lacunasDespesas": []}
+    anos = range(int(inicio[:4]), int(fim[:4]) + 1)
+    periodos = [f"{ano}-{mes:02d}" for ano in anos for mes in range(1, 13)]
+    for periodo in reversed(periodos):
+        if not inicio[:7] <= periodo <= fim[:7]:
+            continue
+        tce = despesas_tce(periodo, inicio, fim)
+        mes = tce if "pagamentos" in tce else despesas_betha(periodo, inicio, fim)
+        if mes:
+            dados["despesas"].append(mes)
+        else:
+            dados["lacunasDespesas"].append({**tce, "situacao": "Nenhum lançamento disponível neste mês nas fontes consultadas."})
+    return dados
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Prepara os dados oficiais das contas da Câmara.")
     parser.add_argument("--inicio", default="2025-01-01", type=lambda texto: date.fromisoformat(texto).isoformat())
@@ -104,18 +120,7 @@ if __name__ == "__main__":
     parser.add_argument("--destino", type=Path, default=PROJETO / "dist")
     args = parser.parse_args()
     AMOSTRAS = args.origem
-    dados = {"inicio": args.inicio, "fim": args.fim, "despesas": [], "lacunasDespesas": [],
+    dados = {"inicio": args.inicio, "fim": args.fim, **montar_despesas(args.inicio, args.fim),
              "contratos": contratos(args.inicio, args.fim)}
-    anos = range(int(args.inicio[:4]), int(args.fim[:4]) + 1)
-    periodos = [f"{ano}-{mes:02d}" for ano in anos for mes in range(1, 13)]
-    for periodo in reversed(periodos):
-        if not args.inicio[:7] <= periodo <= args.fim[:7]:
-            continue
-        tce = despesas_tce(periodo, args.inicio, args.fim)
-        mes = tce if "pagamentos" in tce else despesas_betha(periodo, args.inicio, args.fim)
-        if mes:
-            dados["despesas"].append(mes)
-        else:
-            dados["lacunasDespesas"].append({**tce, "situacao": "Nenhum lançamento disponível neste mês nas fontes consultadas."})
     conteudo = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
     (args.destino / "financas.js").write_text(f"globalThis.ARARAS_FINANCAS = {conteudo};\n", encoding="utf-8")

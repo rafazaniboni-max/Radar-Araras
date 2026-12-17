@@ -40,6 +40,7 @@ for (const nome of ['legislativo','auditoria-presencas','financas','pagamentos',
 const aplicativo = ler('app.js').split("panel.addEventListener('click', event => {")[0];
 vm.runInContext(aplicativo,contexto,{filename:'app.js'});
 const executar = expressao => vm.runInContext(expressao,contexto);
+contexto.statusFinanceiroSEO = fs.existsSync(path.join(dist,'status-financeiro.json')) ? JSON.parse(ler('status-financeiro.json')) : null;
 const pessoas = executar('people.map(p => ({...p,nomePublico:publicName(p),chave:personKey(p)}))');
 const sessoes = executar('sessions');
 const grupos = contexto.ARARAS_PROPOSTAS.grupos;
@@ -90,7 +91,7 @@ contexto.galeriaSEO = galeriaDados
       oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100),
       existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
     }) : '';
-adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO)')+conteudo.inicio,{interativo:true,rotas:['inicio']});
+adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO)')+conteudo.inicio,{interativo:true,rotas:['inicio']});
 adicionar('/vereadores/','Vereadores de Araras: propostas, presença e votos | Radar Araras','Consulte a atuação dos vereadores de Araras/SP, com dados oficiais de presença, propostas e votações desde 2025.',executar('home()').replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/,'<h1$1>$2</h1>'),{interativo:true,ativo:'vereadores',rotas:['vereadores']});
 for (const p of pessoas) {
   const base = perfilUrl(p);
@@ -113,11 +114,21 @@ for (const p of pessoas) {
 adicionar('/sessoes/','Sessões da Câmara Municipal de Araras: presenças e votos | Radar Araras','Consulte as sessões ordinárias e extraordinárias de Araras desde 2025, com chamadas, atas e votos publicados.',executar('sessionIndex()'),{ativo:'sessoes',rotas:['sessoes']});
 for (const s of sessoes) adicionar(`/sessoes/${s.id}/`,`${s.titulo} de Araras | Radar Araras`,`Registros de ${data(s.data)}: chamada, ata e votações da ${s.titulo}, na Câmara de Araras.`,executar(`sessionPage(${JSON.stringify(String(s.id))})`),{ativo:'sessoes',rotas:[`sessao/${s.id}`]});
 const meses = [...contexto.ARARAS_FINANCAS.despesas,...(contexto.ARARAS_FINANCAS.lacunasDespesas||[])];
-const quadro = executar('quadroPagamentos(radarPagamentos,false)');
-adicionar('/contas-da-camara/','Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras','Consulte os pagamentos registrados pela Câmara de Araras desde 2025, separados em vereadores, demais despesas e viagens.',`<header class="page-intro"><h1>Contas da Câmara Municipal de Araras</h1><p>Valores pagos registrados nas fontes oficiais.</p></header>${quadro}${conteudo.contas}<nav class="seo-atalhos"><a href="/contas-da-camara/despesas/">Despesas por mês</a><a href="/contas-da-camara/contratos/">Contratos publicados</a></nav>${periodo}`,{ativo:'contas',rotas:['contas']});
-adicionar('/contas-da-camara/despesas/','Despesas mensais da Câmara de Araras | Radar Araras','Pagamentos, valores liquidados e empenhados da Câmara Municipal de Araras, por mês e com fonte oficial.',executar("accounts('despesas')"),{ativo:'contas',rotas:['contas/despesas']});
-for (const mes of meses) adicionar(`/contas-da-camara/despesas/${mes.periodo}/`,`Despesas da Câmara de Araras em ${mes.periodo} | Radar Araras`,`Consulte pagamentos registrados no período ${mes.periodo}, com valores, fornecedores e fonte oficial.`,executar(`accounts('despesas',${JSON.stringify(mes.periodo)})`),{ativo:'contas',rotas:[`contas/despesas/${mes.periodo}`]});
-for (const ano of ['',...(contexto.ARARAS_FINANCAS.contratos.anos || [])]) adicionar(`/contas-da-camara/contratos/${ano?ano+'/':''}`,`Contratos da Câmara de Araras${ano?' em '+ano:''} | Radar Araras`,'Contratos publicados pela Câmara de Araras: fornecedores, objetos, valores e vigência, com links oficiais.',executar(`accounts('contratos',${JSON.stringify(String(ano))})`),{ativo:'contas',rotas:[`contas/contratos${ano?'/'+ano:''}`]});
+const quadro = executar('quadroPagamentos(radarPagamentos,false,undefined,statusFinanceiroSEO)');
+function listagemContas(tipo, recorte = '') {
+  const conta = executar(`accounts(${JSON.stringify(tipo)},${JSON.stringify(recorte)})`);
+  const status = contexto.statusFinanceiroSEO?.[tipo];
+  if (!status) return conta;
+  const fonte = tipo === 'contratos' ? 'bethaSource' : 'financeSource';
+  const periodoEspecifico = executar(`periodLabel(${fonte},finances.inicio,${JSON.stringify(status.ultimoRecorte)})`);
+  const aviso = executar(`avisoAtualizacaoFinanceira(statusFinanceiroSEO,[${JSON.stringify(tipo)}])`);
+  return conta.replace(/<p class="section-note account-period">[\s\S]*?<\/p>/,
+    aviso || `<p class="section-note account-period">${periodoEspecifico}</p>`);
+}
+adicionar('/contas-da-camara/','Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras','Consulte os pagamentos registrados pela Câmara de Araras desde 2025, separados em vereadores, demais despesas e viagens.',`<header class="page-intro"><h1>Contas da Câmara Municipal de Araras</h1><p>Valores pagos registrados nas fontes oficiais.</p></header>${quadro}${conteudo.contas}<nav class="seo-atalhos"><a href="/contas-da-camara/despesas/">Despesas por mês</a><a href="/contas-da-camara/contratos/">Contratos publicados</a></nav>`,{ativo:'contas',rotas:['contas']});
+adicionar('/contas-da-camara/despesas/','Despesas mensais da Câmara de Araras | Radar Araras','Pagamentos, valores liquidados e empenhados da Câmara Municipal de Araras, por mês e com fonte oficial.',listagemContas('despesas'),{ativo:'contas',rotas:['contas/despesas']});
+for (const mes of meses) adicionar(`/contas-da-camara/despesas/${mes.periodo}/`,`Despesas da Câmara de Araras em ${mes.periodo} | Radar Araras`,`Consulte pagamentos registrados no período ${mes.periodo}, com valores, fornecedores e fonte oficial.`,listagemContas('despesas',mes.periodo),{ativo:'contas',rotas:[`contas/despesas/${mes.periodo}`]});
+for (const ano of ['',...(contexto.ARARAS_FINANCAS.contratos.anos || [])]) adicionar(`/contas-da-camara/contratos/${ano?ano+'/':''}`,`Contratos da Câmara de Araras${ano?' em '+ano:''} | Radar Araras`,'Contratos publicados pela Câmara de Araras: fornecedores, objetos, valores e vigência, com links oficiais.',listagemContas('contratos',String(ano)),{ativo:'contas',rotas:[`contas/contratos${ano?'/'+ano:''}`]});
 adicionar('/fontes/','Fontes oficiais, metodologia e limites dos dados | Radar Araras','Saiba de onde vêm os números do Radar Araras, como as propostas são classificadas e quais dados não puderam ser confirmados.',executar('sources()')+`<section class="seo-texto"><h2>Baixar os dados organizados</h2><p>Base de propostas deduplicadas e lugares identificados automaticamente nos textos oficiais: <a href="/territorio.json">baixar JSON</a>. <a href="/atualizacao.json">Consultar o relatório da coleta aprovada</a>.</p><p>O Radar Araras é uma iniciativa independente. A organização e os cálculos são do projeto; os registros de origem são da Câmara e do TCE-SP.</p></section>`,{ativo:'fontes',rotas:['fontes','transparencia']});
 adicionar('/o-idealizador/','Rafael Zaniboni, idealizador do Radar Araras', 'Conheça Rafael Zaniboni e a proposta do Radar Araras, iniciativa independente de transparência e fiscalização cidadã em Araras/SP.',executar('idealizador()'),{ativo:'idealizador',rotas:['idealizador']});
 const territorioHTML = executar('secaoBairros(pedidosSEO) + secaoRepetidos(cartoesRepetidosSEO) + dialogoRadar()');
@@ -326,7 +337,7 @@ for (const pagina of paginas) {
   html=html.replace('</head>',`<link rel="icon" href="/favicon.ico?v=${revisaoFavicon}" sizes="16x16 32x32 48x48 64x64"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=${revisaoFavicon}"><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=${revisaoFavicon}"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=${revisaoFavicon}"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=${revisaoFavicon}"></head>`);
   if (!pagina.interativo || pagina.url==='/') html=html.replace(/\s*<script src="(?:legislativo|auditoria-presencas|financas|pagamentos|propostas|historico-documentos|territorio-resumo|radar|app)\.js[^>]*><\/script>/g,'');
   if (pagina.url==='/') {
-    const dadosAbertura = {inicio:pagamentos.inicio,fim:pagamentos.fim,consultadoEm:pagamentos.consultadoEm,salariosParciais:pagamentos.salariosParciais,totais:{vereadores:pagamentos.totais.vereadores}};
+    const dadosAbertura = {inicio:pagamentos.inicio,fim:contexto.ARARAS_LEGISLATIVO.fim,consultadoEm:pagamentos.consultadoEm,salariosParciais:pagamentos.salariosParciais,totais:{vereadores:pagamentos.totais.vereadores}};
     const scriptsInterativos = ['legislativo','auditoria-presencas','financas','pagamentos','propostas','historico-documentos','territorio-resumo','radar','app'].map(nome=>'/'+nome+'.js?v='+revisao);
     html=html.replace('</head>',`<script id="dados-abertura" type="application/json">${jsonSeguro(dadosAbertura)}</script><script id="scripts-interativos" type="application/json">${jsonSeguro(scriptsInterativos)}</script><script src="/abertura.js?v=${revisao}" defer></script><script src="/movimento.js?v=${revisao}" defer></script><script src="/iniciar-interativos.js?v=${revisao}" defer></script></head>`);
   }

@@ -12,6 +12,7 @@ import re
 import shutil
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 import time
 from urllib.parse import urlencode, urljoin
 from urllib.request import Request, urlopen
@@ -38,11 +39,12 @@ classificacao = modulo('classificar-propostas')
 validacao = modulo('validar-atualizacao')
 historico = modulo('historico-documentos')
 galeria = modulo('galeria-presidentes')
+preparacao_financeira = modulo('preparar-financas')
 ETAPA_ATUAL = 'preparação'
 
 
-def executar(*comando):
-    subprocess.run([str(p) for p in comando], cwd=RAIZ, check=True)
+def executar(*comando, timeout=None):
+    subprocess.run([str(p) for p in comando], cwd=RAIZ, check=True, timeout=timeout)
 
 
 def baixar_bytes(url):
@@ -241,6 +243,78 @@ def coletar_tce(raw, fim):
     print(f'TCE-SP consultado em {len(periodos)} meses.', flush=True)
 
 
+def atualizar_financas(base, destino, raw, fim):
+    """Cada fonte só substitui o conjunto financeiro que passou na conferência."""
+    nomes = ('pagamentos', 'financas')
+    anteriores = {nome: validacao.ler_dados(base, *validacao.ARQUIVOS[nome]) for nome in nomes}
+    contas = anteriores['financas'].copy()
+    recortes = validacao.recortes_financeiros(base, anteriores)
+    status = {grupo: {'situacao': 'desatualizado', 'ultimoRecorte': data} for grupo, data in recortes.items()}
+
+    def tentar(rotulo, coletar):
+        try:
+            coletar()
+        except (OSError, ValueError, KeyError, TypeError, ArithmeticError, AttributeError, subprocess.SubprocessError) as erro:
+            print(f'{rotulo}: mantida a última base aprovada ({erro}).', flush=True)
+            return False
+        return True
+
+    def atualizar_grupo(grupo, coletar):
+        if tentar(grupo, coletar):
+            status[grupo] = {'situacao': 'atualizado', 'ultimoRecorte': fim}
+
+    # Diretório novo evita ler exportações de uma tentativa anterior após uma falha.
+    with TemporaryDirectory(prefix='financas-', dir=raw) as pasta:
+        temporaria = Path(pasta)
+        preparacao_financeira.AMOSTRAS = temporaria
+
+        def betha(grupo):
+            try:
+                executar('node', 'scripts/coletar-financas.mjs', temporaria, temporaria, fim, grupo, timeout=420)
+            finally:
+                diagnostico = temporaria / f'diagnostico-financeiro-{grupo}.json'
+                if diagnostico.is_file():
+                    shutil.copyfile(diagnostico, raw / diagnostico.name)
+
+        def pagamentos():
+            betha('pagamentos')
+            pendencias = validacao.isolar_divergencias_pagamentos(base, temporaria)
+            novos = validacao.ler_dados(temporaria, *validacao.ARQUIVOS['pagamentos'])
+            validacao.validar_pagamentos(anteriores['pagamentos'], novos, fim)
+            (temporaria / 'pagamentos.js').replace(destino / 'pagamentos.js')
+            print(f'Pagamentos pendentes, excluídos dos totais: {pendencias}', flush=True)
+
+        def contratos():
+            betha('contratos')
+            novos = preparacao_financeira.contratos('2025-01-01', fim)
+            validacao.validar_contratos(contas['contratos'], novos)
+            contas['contratos'] = novos
+
+        def despesas():
+            novas = preparacao_financeira.montar_despesas('2025-01-01', fim)
+            validacao.validar_despesas(contas['despesas'], novas['despesas'])
+            contas.update(novas)
+
+        def historico_galeria():
+            nome = 'galeria-pagamentos.json'
+            shutil.copyfile(base / nome, temporaria / nome)
+            galeria.atualizar(temporaria / nome, temporaria / 'tcesp-desde-2025', fim)
+            (temporaria / nome).replace(destino / nome)
+
+        atualizar_grupo('pagamentos', pagamentos)
+        atualizar_grupo('contratos', contratos)
+        if tentar('TCE-SP', lambda: coletar_tce(temporaria, fim)):
+            atualizar_grupo('despesas', despesas)
+            if 'galeria' in status:
+                atualizar_grupo('galeria', historico_galeria)
+
+    contas['fim'] = min(status[grupo]['ultimoRecorte'] for grupo in ('despesas', 'contratos'))
+    (destino / 'financas.js').write_text(
+        'globalThis.ARARAS_FINANCAS = ' + json.dumps(contas, ensure_ascii=False) + ';\n', encoding='utf-8')
+    (destino / 'status-financeiro.json').write_text(
+        json.dumps({'tentativa': fim, **status}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
 def versionar_dados(destino):
     """Cada base aprovada tem URLs próprias para evitar dados antigos no cache do navegador."""
     nomes = ('legislativo', 'auditoria-presencas', 'financas', 'pagamentos', 'propostas', 'territorio-resumo', 'historico-documentos', 'app', 'radar')
@@ -250,7 +324,7 @@ def versionar_dados(destino):
     assinatura.update((destino / 'territorio.json').read_bytes())
     for nome in ('estilos', 'radar'):
         assinatura.update((destino/f'{nome}.css').read_bytes())
-    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json'):
+    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json', 'status-financeiro.json'):
         if (destino / caminho).exists():
             assinatura.update((destino / caminho).read_bytes())
     for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs', 'scripts/galeria-presidentes.mjs'):
@@ -293,16 +367,8 @@ def atualizar(trabalho, fim):
     ETAPA_ATUAL = 'atas e conferência de presença'
     pasta_atas = coletar_atas(legislativo['sessoes'], cache, raw)
     executar('node', 'scripts/auditar-presencas.js', '--site', '--dist', destino, '--atas', pasta_atas)
-    ETAPA_ATUAL = 'exportação financeira da Câmara (Betha)'
-    executar('node', 'scripts/coletar-financas.mjs', raw, destino, fim)
-    pendencias = validacao.isolar_divergencias_pagamentos(RAIZ / 'dist', destino)
-    print(f'Pagamentos pendentes, excluídos dos totais: {pendencias}', flush=True)
-    ETAPA_ATUAL = 'despesas do TCE-SP'
-    coletar_tce(raw, fim)
-    if (destino / 'galeria-pagamentos.json').exists():
-        galeria.atualizar(destino / 'galeria-pagamentos.json', raw / 'tcesp-desde-2025', fim)
-    executar(sys.executable, 'scripts/preparar-financas.py', '--inicio', '2025-01-01', '--fim', fim,
-             '--origem', raw, '--destino', destino)
+    ETAPA_ATUAL = 'contas da Câmara'
+    atualizar_financas(RAIZ / 'dist', destino, raw, fim)
     ETAPA_ATUAL = 'validação final'
     executar(sys.executable, 'scripts/otimizar-imagens.py', '--dist', destino)
     executar(sys.executable, 'scripts/gerar-favicons.py', '--dist', destino)

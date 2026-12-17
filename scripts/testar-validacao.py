@@ -1,17 +1,23 @@
 """Testa se arquivos incompletos e valores anormais são recusados sem alterar a referência."""
 
+from datetime import date, timedelta
 import hashlib
 from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 RAIZ = Path(__file__).resolve().parents[1]
 spec = spec_from_file_location('validacao', RAIZ / 'scripts' / 'validar-atualizacao.py')
 validacao = module_from_spec(spec)
 spec.loader.exec_module(validacao)
+spec_atualizacao = spec_from_file_location('atualizacao', RAIZ / 'scripts' / 'atualizar-site.py')
+atualizacao = module_from_spec(spec_atualizacao)
+spec_atualizacao.loader.exec_module(atualizacao)
 
 
 def assinatura(pasta):
@@ -73,6 +79,40 @@ class BloqueioDeColeta(unittest.TestCase):
     def test_valor_financeiro_menor_e_bloqueado(self):
         self.alterar('pagamentos', lambda dados: dados['totais'].__setitem__('vereadores', 0))
         self.reprovar()
+
+    def test_falha_nos_pagamentos_nao_bloqueia_a_publicacao_legislativa(self):
+        novo_fim = (date.fromisoformat(self.fim) + timedelta(days=1)).isoformat()
+        raw = self.candidata.parent
+        recortes = validacao.recortes_financeiros(self.base, self.dados)
+        tentativas = []
+
+        def executar(*comando, timeout=None):
+            grupo = comando[-1]
+            tentativas.append(grupo)
+            if grupo == 'pagamentos':
+                raise subprocess.CalledProcessError(1, comando)
+
+        with (patch.object(atualizacao, 'executar', side_effect=executar),
+              patch.object(atualizacao.preparacao_financeira, 'contratos', return_value=self.dados['financas']['contratos']),
+              patch.object(atualizacao, 'coletar_tce', side_effect=OSError('Fonte indisponível'))):
+            atualizacao.atualizar_financas(self.base, self.candidata, raw, novo_fim)
+
+        for nome, chave in [('legislativo', 'fim'), ('propostas', 'fim'), ('auditoria', 'recorte')]:
+            self.alterar(nome, lambda dados: dados.__setitem__(chave, novo_fim))
+
+        self.assertEqual(tentativas, ['pagamentos', 'contratos'])
+        resultado = validacao.validar(self.base, self.candidata, novo_fim)
+        status = resultado['statusFinanceiro']
+        self.assertEqual(status['tentativa'], novo_fim)
+        self.assertEqual(status['pagamentos'], {'situacao': 'desatualizado', 'ultimoRecorte': recortes['pagamentos']})
+        self.assertEqual(status['contratos'], {'situacao': 'atualizado', 'ultimoRecorte': novo_fim})
+        self.assertEqual(status['despesas'], {'situacao': 'desatualizado', 'ultimoRecorte': recortes['despesas']})
+        self.assertEqual((self.candidata / 'pagamentos.js').read_bytes(), (self.base / 'pagamentos.js').read_bytes())
+        self.assertIn('status-financeiro.json', resultado['sha256'])
+
+        self.alterar('pagamentos', lambda dados: dados['totais'].__setitem__('vereadores', 0))
+        with self.assertRaisesRegex(ValueError, 'histórico de pagamentos preservado foi alterado'):
+            validacao.validar(self.base, self.candidata, novo_fim)
 
     def test_data_incorreta_e_bloqueada(self):
         self.alterar('propostas', lambda dados: dados.__setitem__('fim', '2024-12-31'))
