@@ -10,6 +10,58 @@ m=module_from_spec(spec);spec.loader.exec_module(m)
 
 
 class ConferenciaFinanceira(unittest.TestCase):
+    def reconciliar(self, base, nova):
+        with tempfile.TemporaryDirectory() as pasta:
+            anterior = Path(pasta) / 'base'
+            atual = Path(pasta) / 'nova'
+            for destino, dados in [(anterior, base), (atual, nova)]:
+                destino.mkdir()
+                (destino / 'pagamentos.js').write_text(
+                    'globalThis.ARARAS_PAGAMENTOS = ' + json.dumps(dados) + ';', encoding='utf-8')
+            m.isolar_divergencias_pagamentos(anterior, atual)
+            dados = m.ler_dados(atual, 'pagamentos.js', 'ARARAS_PAGAMENTOS')
+            m.conferir_empenhos(base, dados)
+            return dados
+
+    def test_pagamento_e_anulacao_que_deixam_de_aparecer_viram_pendencia(self):
+        base = self.dados()
+        id = '1/2026'
+        base['empenhosConferidos'][id]['anulacoesPagamento'] = [
+            {'data':'2026-11-18', 'motivo':'Devolução do pagamento', 'valorCentavos':2000}]
+        nova = deepcopy(base)
+        registro = nova['empenhosConferidos'][id]
+        registro.pop('anulacoesPagamento')
+        registro.update(valorPagoCentavos=None, pagoNoRecorteCentavos=None, parcelasDivulgadas=0)
+        nova.update(totais={'vereadores':0}, semValor=1, semValorDetalhes=[
+            {'empenho':id, 'dataEmpenho':registro['dataEmpenho'], 'parcelasDivulgadas':0}])
+
+        pendente = self.reconciliar(base, nova)
+        self.assertEqual(pendente['semValorDetalhes'][0]['motivo'], 'pagamento_anterior_sem_confirmacao')
+        self.assertEqual(pendente['empenhosConferidos'][id]['ultimaConferencia'], base['empenhosConferidos'][id])
+        self.assertEqual(pendente, self.reconciliar(pendente, nova))
+        recuperado = self.reconciliar(pendente, base)
+        self.assertEqual(recuperado['totais']['vereadores'], 10000)
+        self.assertFalse(recuperado['parcial'])
+
+    def test_pendencia_anterior_sem_parcelas_continua_fora(self):
+        base = self.dados()
+        id = '1/2026'
+        registro = base['empenhosConferidos'][id]
+        registro.update(valorPagoCentavos=None, pagoNoRecorteCentavos=None, parcelasDivulgadas=0)
+        base.update(parcial=True, semValor=1, totais={'vereadores':0}, semValorDetalhes=[{
+            'empenho':id, 'dataEmpenho':registro['dataEmpenho'], 'parcelasDivulgadas':0,
+            'grupo':'vereadores', 'motivo':'conferencia_pagamento_divergente',
+            'excluidoDosTotais':True, 'fonte':'https://transparencia.betha.cloud/'}])
+        nova = self.dados()
+        nova['porAno'] = {'2026':{'vereadores':10000}}
+        registro = nova['empenhosConferidos'][id]
+        registro.update(parcelasDivulgadas=0, parcelasBrutasCentavos=0, distribuicaoAnual={'2026':10000})
+        pendente = self.reconciliar(base, nova)
+        self.assertEqual(pendente['totais']['vereadores'], 0)
+        self.assertIsNone(pendente['empenhosConferidos'][id]['valorPagoCentavos'])
+        registro.update(parcelasDivulgadas=1, parcelasBrutasCentavos=10000)
+        self.assertEqual(self.reconciliar(pendente, nova)['totais']['vereadores'], 10000)
+
     def test_divergencia_isolada_preserva_os_outros_pagamentos(self):
         base=self.dados();nova=deepcopy(base)
         nova['empenhosConferidos']['1/2026'].update(

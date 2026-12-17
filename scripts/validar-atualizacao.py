@@ -78,20 +78,43 @@ def reducao_comprovada(anterior, atual, fim):
 
 def exclusoes_pendentes(atual):
     return {r['empenho']: r for r in atual.get('semValorDetalhes', [])
-            if r.get('motivo') in ('valor_pago_consolidado_ausente', 'conferencia_pagamento_divergente')
+            if r.get('motivo') in ('valor_pago_consolidado_ausente', 'conferencia_pagamento_divergente',
+                                  'pagamento_anterior_sem_confirmacao')
             and r.get('excluidoDosTotais') is True}
 
 
 def isolar_divergencias_pagamentos(base, candidata):
     anterior = ler_dados(base, 'pagamentos.js', 'ARARAS_PAGAMENTOS')
     atual = ler_dados(candidata, 'pagamentos.js', 'ARARAS_PAGAMENTOS')
+    sem_valor = {item['empenho']: item for item in atual['semValorDetalhes']}
+    pendencias_anteriores = exclusoes_pendentes(anterior)
+    fonte = 'https://transparencia.betha.cloud/#/3EqrsBn0TZZ9CBAkiNBwSw==/dados-abertos'
     for id, registro in atual.get('empenhosConferidos', {}).items():
         antigo = anterior.get('empenhosConferidos', {}).get(id)
-        if not antigo or registro.get('valorPagoCentavos') is None:
+        if not antigo:
+            continue
+        referencia = antigo.get('ultimaConferencia', antigo)
+        divergencia_sem_historico = (referencia.get('valorPagoCentavos') is None
+                                    and pendencias_anteriores.get(id, {}).get('motivo') == 'conferencia_pagamento_divergente')
+        if registro.get('valorPagoCentavos') is None:
+            if (referencia.get('valorPagoCentavos') or 0) > 0 or referencia.get('anulacoesPagamento'):
+                # A fonte ainda lista o empenho, mas já não confirma um pagamento ou estorno anterior.
+                sem_valor[id].update(motivo='pagamento_anterior_sem_confirmacao', grupo=registro['grupo'],
+                                     excluidoDosTotais=True, fonte=fonte)
+                registro['ultimaConferencia'] = referencia
+            elif divergencia_sem_historico:
+                sem_valor[id].update(motivo='conferencia_pagamento_divergente', grupo=registro['grupo'],
+                                     excluidoDosTotais=True, fonte=fonte)
             continue
         try:
-            devolucao = reducao_comprovada(antigo, registro, atual['fim'])
-            exigir(registro['valorPagoCentavos'] >= (antigo.get('valorPagoCentavos') or 0) - devolucao,
+            devolucao = reducao_comprovada(referencia, registro, atual['fim'])
+            if divergencia_sem_historico:
+                anulacoes = sum(item['valorCentavos'] for item in registro.get('anulacoesPagamento', []))
+                bruto = registro.get('parcelasBrutasCentavos')
+                exigir(registro['parcelasDivulgadas'] > 0 and type(bruto) is int
+                       and bruto - anulacoes == registro['valorPagoCentavos'],
+                       'A divergência anterior ainda não tem parcelas que confirmem o valor pago.')
+            exigir(registro['valorPagoCentavos'] >= (referencia.get('valorPagoCentavos') or 0) - devolucao,
                    'Redução do pagamento sem conciliação confirmada.')
         except ValueError as erro:
             distribuicao = registro.get('distribuicaoAnual', {})
@@ -104,7 +127,9 @@ def isolar_divergencias_pagamentos(base, candidata):
                 'empenho': id, 'dataEmpenho': registro['dataEmpenho'],
                 'parcelasDivulgadas': registro['parcelasDivulgadas'], 'grupo': registro['grupo'],
                 'motivo': 'conferencia_pagamento_divergente', 'detalhe': str(erro),
-                'excluidoDosTotais': True, 'fonte': 'https://transparencia.betha.cloud/#/3EqrsBn0TZZ9CBAkiNBwSw==/dados-abertos'})
+                'excluidoDosTotais': True, 'fonte': fonte})
+            if referencia.get('valorPagoCentavos') is not None:
+                registro['ultimaConferencia'] = referencia
             registro['valorInformadoCentavos'] = registro['valorPagoCentavos']
             registro['valorPagoCentavos'] = None
             registro['pagoNoRecorteCentavos'] = None
@@ -130,6 +155,7 @@ def conferir_empenhos(anterior, atual):
     ausentes = {r['empenho']: r for r in detalhes}
     exigir(len(ausentes) == len(detalhes) == atual['semValor'], 'Contagem de empenhos sem valor divergente.')
     nulos = set()
+    pendencias = exclusoes_pendentes(atual)
     somas = {grupo: 0 for grupo in atual['totais']}
     for id, registro in registros.items():
         exigir(re.fullmatch(r'\d+/\d{4}', id) is not None, 'Identificador de empenho inválido.')
@@ -143,7 +169,7 @@ def conferir_empenhos(anterior, atual):
         if valor is None:
             nulos.add(id)
             detalhe = ausentes.get(id, {})
-            pendente = id in exclusoes_pendentes(atual)
+            pendente = id in pendencias
             exigir((parcelas == 0 or pendente) and detalhe.get('parcelasDivulgadas') == parcelas and detalhe.get('dataEmpenho') == data,
                    f'Valor pago ausente sem explicação no empenho {id}.')
             if pendente:
@@ -159,12 +185,13 @@ def conferir_empenhos(anterior, atual):
     exigir(nulos == ausentes.keys(), 'Lista de empenhos sem valor divergente da conferência individual.')
     exigir(somas == atual['totais'], 'A soma da conferência dos empenhos diverge dos totais publicados.')
     for id, registro in anterior.get('empenhosConferidos', {}).items():
-        pago = registro.get('valorPagoCentavos')
+        referencia = registro.get('ultimaConferencia', registro)
+        pago = referencia.get('valorPagoCentavos')
         if pago is not None and pago > 0:
-            if id in exclusoes_pendentes(atual) and id in nulos:
+            if id in pendencias and id in nulos:
                 continue
             novo = registros.get(id, {}).get('valorPagoCentavos')
-            comprovado = reducao_comprovada(registro, registros.get(id, {}), atual['fim'])
+            comprovado = reducao_comprovada(referencia, registros.get(id, {}), atual['fim'])
             exigir(type(novo) is int and novo >= pago - comprovado, f'Pagamento anteriormente informado desapareceu ou diminuiu sem anulação oficial no empenho {id}.')
 
 
@@ -213,14 +240,16 @@ def validar(base, candidata, fim):
     for repetido in territorio["repetidos"]:
         exigir(len(set(repetido["pedidos"])) >= 2 and set(repetido["pedidos"]) <= docs.keys(), "Agrupamento de pedidos repetidos inválido.")
     pagamentos = atual["pagamentos"]
+    pendencias = exclusoes_pendentes(pagamentos)
     for grupo, valor in pagamentos["totais"].items():
         antigo = anterior["pagamentos"]["totais"][grupo]
         devolucoes = sum(reducao_comprovada(registro, atual['pagamentos'].get('empenhosConferidos', {}).get(id, {}), fim)
                         for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
-                        if registro.get('grupo') == grupo and id not in exclusoes_pendentes(pagamentos))
+                        if registro.get('grupo') == grupo and id not in pendencias
+                        and 'ultimaConferencia' not in registro)
         excluido = sum(registro.get('pagoNoRecorteCentavos') or 0
                        for id, registro in anterior['pagamentos'].get('empenhosConferidos', {}).items()
-                       if registro.get('grupo') == grupo and id in exclusoes_pendentes(pagamentos))
+                       if registro.get('grupo') == grupo and id in pendencias)
         exigir(type(valor) is int and valor >= antigo - devolucoes - excluido, f"Pagamento de {grupo} diminuiu sem anulação oficial ou ficou inválido.")
         exigir(valor - antigo <= max(100_000_000, antigo // 4) * dias, f"Aumento financeiro inesperado em {grupo}.")
         exigir(sum(ano[grupo] for ano in pagamentos["porAno"].values()) == valor, f"Totais anuais divergentes em {grupo}.")
