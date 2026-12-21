@@ -132,13 +132,27 @@ function avisoAtualizacaoFinanceira(status, conjuntos = ['pagamentos', 'despesas
   </aside>`;
 }
 
-function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date.now(), statusFinanceiro = null) {
-  const pendencias = (dados?.semValorDetalhes || []).filter(item => item.excluidoDosTotais);
+function pagamentosPendentes(dados) {
+  return (dados?.semValorDetalhes || []).filter(item => item.excluidoDosTotais);
+}
+
+function avisoPendenciasPagamentos(dados = radarPagamentos) {
+  const pendencias = pagamentosPendentes(dados);
+  if (!pendencias.length) return '';
   const motivosPendencia = {
     conferencia_pagamento_divergente: 'Parcelas e valor consolidado sem conciliação confirmada.',
     pagamento_anterior_sem_confirmacao: 'A fonte deixou de informar um pagamento ou uma anulação que aparecia na coleta anterior.'
   };
-  const gruposPendentes = new Set(pendencias.map(item => item.grupo));
+  const rotulos = { vereadores: 'salários de vereadores', viagens: 'viagens' };
+  return `<aside class="notice radar-pendencias-pagamentos" aria-labelledby="radar-pendencias-titulo">
+    <h2 id="radar-pendencias-titulo">Pagamentos com informação pendente</h2>
+    <p>Os totais exibidos consideram somente os registros que puderam ser conferidos. Os empenhos listados aqui ficaram fora dos totais porque há valores ausentes ou divergências entre os pagamentos e suas anulações na fonte oficial. O robô verifica estes registros novamente em cada coleta e os inclui quando os dados permitem a conferência. Isso pode reduzir um total antes publicado.</p>
+    <ul>${pendencias.map(item => `<li>Empenho ${official(item.empenho, item.fonte)} · ${escapeHtml(rotulos[item.grupo] || 'contratos e demais despesas')} · verificado em ${escapeHtml(dateLabel(dados.fim))}. ${motivosPendencia[item.motivo] || 'Valor pago consolidado ausente.'} Registro excluído da soma.</li>`).join('')}</ul>
+  </aside>`;
+}
+
+function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date.now(), statusFinanceiro = null) {
+  const gruposPendentes = new Set(pagamentosPendentes(dados).map(item => item.grupo));
   const totais = dados?.totais;
   const estimativa = projetar && statusFinanceiro?.pagamentos?.situacao !== 'desatualizado' ? estimarSalarios(dados, agora) : null;
   const outrasDespesas = totais && totais.contratos + totais.pessoal + totais.encargos + totais.demais;
@@ -158,7 +172,6 @@ function quadroPagamentos(dados = radarPagamentos, projetar = true, agora = Date
       <h2 id="radar-titulo-pagamentos">Salários, contratos e demais despesas. Os gastos da Câmara Municipal de Araras/SP.</h2>
     </header>
     ${avisoAtualizacaoFinanceira(statusFinanceiro)}
-    ${pendencias.length ? `<aside class="notice" aria-label="Dados financeiros pendentes"><h3>Pagamentos com informação pendente</h3><p>Os valores abaixo somam somente os registros que puderam ser conferidos. Os empenhos listados aqui ficaram fora dos totais porque há valores ausentes ou divergências entre os pagamentos e suas anulações na fonte oficial. O robô verifica estes registros novamente em cada coleta e os inclui quando os dados permitem a conferência. Isso pode reduzir um total antes publicado.</p><ul>${pendencias.map(item => `<li>Empenho ${official(escapeHtml(item.empenho), item.fonte)} · ${escapeHtml(item.grupo === 'vereadores' ? 'salários de vereadores' : item.grupo === 'viagens' ? 'viagens' : 'contratos e demais despesas')} · verificado em ${escapeHtml(dateLabel(dados.fim))}. ${motivosPendencia[item.motivo] || 'Valor pago consolidado ausente.'} Registro excluído da soma.</li>`).join('')}</ul></aside>` : ''}
     ${quadros.map(([classe, titulo, valor, detalhe]) => `<article class="radar-finance-quadro radar-finance-${classe}">
       <h3>${titulo}</h3>
       <span class="radar-contador-rotulo">${classe === 'salarios' && estimativa ? 'Estimativa em tempo real' : 'Pagamento registrado'}${(classe === 'salarios' ? gruposPendentes.has('vereadores') : classe === 'viagens' ? gruposPendentes.has('viagens') : ['contratos','pessoal','encargos','demais'].some(grupo => gruposPendentes.has(grupo))) ? ' · total parcial' : ''}</span>
@@ -192,11 +205,14 @@ async function carregarQuadroPagamentos(raiz) {
   const quadro = raiz.querySelector('.radar-finance');
   if (raiz.isConnected && quadro && !quadro.contains(document.activeElement)) {
     quadro.outerHTML = quadroPagamentos();
+    const pendencias = raiz.querySelector('[data-pendencias-pagamentos]');
+    if (pendencias && !pendencias.contains(document.activeElement)) pendencias.innerHTML = avisoPendenciasPagamentos();
     iniciarContadorSalarios(raiz);
   }
 }
 
-function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFinanceiro = null) {
+function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFinanceiro = null,
+    { mural = '', renderizarPendencias = true } = {}) {
   const totals = radarResumo?.porGrupo || {};
   const summary = [
     ['Propostas no período', radarResumo?.total, 'neutro'], ['Pedidos de melhoria', totals.melhorias, 'azul'],
@@ -236,6 +252,7 @@ function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFi
         <div class="radar-faixa"><p>Vamos juntos fiscalizar a nossa Câmara Municipal.</p><a href="/contas-da-camara/">Ver contas da Câmara <span aria-hidden="true">↗</span></a></div>
       </div>
       ${quadroPagamentos(radarPagamentos, true, Date.parse(radarPagamentos?.consultadoEm), statusFinanceiro)}
+      ${mural}
       ${galeria}
       <section class="radar-resumo" aria-labelledby="radar-titulo-numeros">
         <header class="radar-bloco-titulo">
@@ -268,6 +285,7 @@ function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFi
     ${home()}
     ${quadroTransparencia()}
     ${dialogoRadar()}
+    ${renderizarPendencias ? `<div data-pendencias-pagamentos>${avisoPendenciasPagamentos()}</div>` : ''}
   </div>`;
 }
 
