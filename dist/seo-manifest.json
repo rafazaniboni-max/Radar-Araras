@@ -1,14 +1,14 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "42672b5f9bc3e979d316",
+  "revisao": "1daff4f44aa05500576d",
   "fim": "2026-12-21",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "cc9b4ff1371e11b8ea0ac5b2ab444b928c0a1f13211895cdfd9c5b88023563e6",
+      "assinatura": "b199bd142ccf66dbfc0e89dc82c057146b06580d7016cc512c028d176ca08798",
       "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
@@ -4427,7 +4427,7 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "45291c727d47158326aad72efabed8d04c9ad0d3e7a2eb923773cc54707b61a5",
+      "assinatura": "6aa38e1525813389c225b155b36ee4424a8cf04520323eda692477469a6ff0bf",
       "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
