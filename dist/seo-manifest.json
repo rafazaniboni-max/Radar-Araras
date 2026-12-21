@@ -1,15 +1,15 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "b70360212b2cd5918a47",
-  "fim": "2026-12-20",
+  "revisao": "42672b5f9bc3e979d316",
+  "fim": "2026-12-21",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "726d4513d3bbf8fe150703c6fe9aa25f23b6cc8a878100831b3413b1cff02c77",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "cc9b4ff1371e11b8ea0ac5b2ab444b928c0a1f13211895cdfd9c5b88023563e6",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
@@ -125,8 +125,8 @@
       "url": "/vereadores/ana-julia-casagrande-4067/propostas/melhorias/pagina/8/",
       "titulo": "Pedidos de melhoria nos bairros de Ana Júlia Casagrande — página 8 | Radar Araras",
       "arquivo": "vereadores/ana-julia-casagrande-4067/propostas/melhorias/pagina/8/index.html",
-      "assinatura": "8f04560f233118d53aa3defddb75208dd6cc81021e1c41d2c3233f1768e06c2c",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "e7bbd674da1954770c6d9403d007ee7f7b6d3c9c864e9ca5ca70c30b1030fb42",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
@@ -4427,8 +4427,8 @@
       "url": "/contas-da-camara/",
       "titulo": "Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras",
       "arquivo": "contas-da-camara/index.html",
-      "assinatura": "202a5d8f74f41f42b37b18261ec9700ad2990f05391f6f0ef9d35b8c9b4133d6",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "45291c727d47158326aad72efabed8d04c9ad0d3e7a2eb923773cc54707b61a5",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
@@ -6056,8 +6056,8 @@
       "url": "/bairros/vila-bressan-1f2442/",
       "titulo": "Pedidos e propostas para Vila Bressan, em Araras | Radar Araras",
       "arquivo": "bairros/vila-bressan-1f2442/index.html",
-      "assinatura": "2e31843fa6c50b631e1bbf76cb457268ee8dd49a0cb567d792894555829cc13a",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "8fe58c1bf8af78616b820e122e0f2a86c9218f3de147912f57c1c8b61f22da68",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
@@ -6938,8 +6938,8 @@
       "url": "/propostas/pedidos-de-melhoria/pagina/32/",
       "titulo": "Pedidos de melhoria nos bairros na Câmara de Araras — página 32 | Radar Araras",
       "arquivo": "propostas/pedidos-de-melhoria/pagina/32/index.html",
-      "assinatura": "b07d7333a661b91e21e5be659fd3901abefc32208d181291a657ce73224a5057",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "4bc07bb3bf5c5c82461ae460fdb8cd81a4530f46d56f563824bc232c571eb576",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
@@ -8819,8 +8819,8 @@
       "url": "/entenda/como-conferir-presenca-e-votos/",
       "titulo": "Como conferir a presença e os votos dos vereadores de Araras | Radar Araras",
       "arquivo": "entenda/como-conferir-presenca-e-votos/index.html",
-      "assinatura": "9df8de8f305a67a26713488a7f9315374f028e35caa909c6315c8667fe0cd3e0",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "f44f6c7cd2a7b0108b3dd84901535ac283b8cdf33c979905825790e0a8ed6c6f",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": true
     },
@@ -8828,8 +8828,8 @@
       "url": "/entenda/como-entender-gastos-da-camara/",
       "titulo": "Como entender salários, contratos e viagens da Câmara de Araras | Radar Araras",
       "arquivo": "entenda/como-entender-gastos-da-camara/index.html",
-      "assinatura": "427c6387aa44a21e76d6464bd4661c9ea5a8c5c818e4900e6a8888ab74f48288",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "aafccb6b218d73dc27e1f5ef8522f18791b0c00e1de33320aac1516b4801014b",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": true
     },
@@ -8846,8 +8846,8 @@
       "url": "/sobre/",
       "titulo": "Sobre o Radar Araras e seus critérios de transparência",
       "arquivo": "sobre/index.html",
-      "assinatura": "88600d730494fb7f21b9551abe52fdc50caaa3cb5adebc594898fd28c088622c",
-      "modificadoEm": "2026-12-20",
+      "assinatura": "49be44e11d4361f5016d278a77718e1961e5680e5f253c8f8756110ed0ba55d5",
+      "modificadoEm": "2026-12-21",
       "noindex": false,
       "publicidade": false
     },
