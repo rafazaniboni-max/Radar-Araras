@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "1daff4f44aa05500576d",
+  "revisao": "73b66666eb25d9ece91b",
   "fim": "2026-12-21",
   "paginas": [
     {
@@ -11,6 +11,15 @@
       "assinatura": "b199bd142ccf66dbfc0e89dc82c057146b06580d7016cc512c028d176ca08798",
       "modificadoEm": "2026-12-21",
       "noindex": false,
+      "publicidade": false
+    },
+    {
+      "url": "/fala-araras/",
+      "titulo": "Fala, Araras! | Radar Araras",
+      "arquivo": "fala-araras/index.html",
+      "assinatura": "48d5f12d84dcd68c82bde0357c28b6dfffbdb25d71bc64d3553fed770746e27d",
+      "modificadoEm": "2026-12-22",
+      "noindex": true,
       "publicidade": false
     },
     {
@@ -8873,8 +8882,8 @@
       "url": "/privacidade/",
       "titulo": "Privacidade e uso de cookies | Radar Araras",
       "arquivo": "privacidade/index.html",
-      "assinatura": "b143039e4eba0e77ee213d6e3def47aee8945a46c219a30c5190d9c1eeb0279d",
-      "modificadoEm": "2026-12-08",
+      "assinatura": "9f3b25fd5873caee234a02664bf5e7abbe0a8b800c4162fc3f25dead324649ce",
+      "modificadoEm": "2026-12-22",
       "noindex": false,
       "publicidade": false
     },
