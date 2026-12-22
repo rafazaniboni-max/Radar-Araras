@@ -12,7 +12,10 @@ on:
       - 'scripts/conteudo-cidadao.mjs'
       - 'scripts/conferir-seo.mjs'
       - 'scripts/testar-privacidade.mjs'
+      - 'scripts/testar-fala-api.mjs'
       - 'scripts/preparar-publicacao-seo.py'
+      - 'scripts/preparar-pages.py'
+      - 'scripts/conferir-publicacao.py'
       - 'scripts/otimizar-imagens.py'
       - 'scripts/gerar-favicons.py'
       - 'assets/**'
@@ -31,6 +34,10 @@ on:
       - 'dist/iniciar-interativos.js'
       - 'dist/privacidade.js'
       - 'dist/seo.css'
+      - 'dist/fala-*.css'
+      - 'dist/fala-*.js'
+      - 'dist/fala-*.php'
+      - 'dist/google-g.png'
       - '.github/workflows/publicar-seo.yml'
 
 permissions:
@@ -68,12 +75,16 @@ jobs:
           node --test scripts/testar-financas.mjs
           node --test scripts/testar-status.mjs
           node --test scripts/testar-privacidade.mjs
+          php -l dist/fala-api.php
+          node scripts/testar-fala-api.mjs
           python scripts/testar-conferencia-financeira.py
           python scripts/testar-publicacao.py
       - uses: actions/configure-pages@v5
+      - name: Preparar os arquivos estáticos para o GitHub Pages
+        run: python scripts/preparar-pages.py .build/atualizacao/dist
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: .build/atualizacao/dist
+          path: .build/pages
       - name: Publicar a apresentação conferida
         id: publicacao
         uses: actions/deploy-pages@v4

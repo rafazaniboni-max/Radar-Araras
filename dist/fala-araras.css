@@ -1,0 +1,285 @@
+.fala-pagina {
+  --fala-blue: #1452af;
+  --fala-blue-deep: #103f87;
+  --fala-wash: #edf4ff;
+  --fala-line: #d6e3f0;
+  --fala-danger: #a02525;
+  --fala-google-ink: #1f1f1f;
+  --fala-google-line: #747775;
+  --fala-google-hover: #f8fafd;
+  max-width: 70rem;
+  margin-inline: auto;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.fala-pagina [hidden] { display: none !important; }
+
+.fala-abertura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #cdddf0;
+  border-radius: 22px;
+  background: #eaf2ff;
+}
+
+.fala-abertura-texto {
+  z-index: 1;
+  padding: clamp(24px, 3.35vw, 40px) clamp(26px, 4.4vw, 56px);
+}
+
+.fala-local {
+  color: var(--fala-blue-deep);
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.fala-abertura h1 {
+  margin: 7px 0 9px;
+  color: #102b4e;
+  font-size: clamp(3rem, 7vw, 5.35rem);
+  font-weight: 800;
+  letter-spacing: -.065em;
+  line-height: 1;
+}
+
+.fala-chamada {
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.55vw, 1.125rem);
+}
+
+.fala-abertura .fala-botao { margin-top: 22px; }
+.fala-abertura-imagem { position: relative; min-height: 100%; }
+.fala-abertura-imagem img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 59% 65%;
+}
+.fala-abertura-imagem::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: linear-gradient(90deg, #eaf2ff, transparent 34%);
+}
+
+.fala-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font: 700 .9rem/1.3 var(--body);
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.fala-primario, .fala-primario:hover { color: white; background-color: var(--fala-blue); }
+.fala-primario:hover { background-color: var(--fala-blue-deep); }
+.fala-google, .fala-google:hover {
+  width: 100%;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-color: var(--fala-google-line);
+  border-radius: 4px;
+  color: var(--fala-google-ink);
+  background-color: white;
+  font: 500 .875rem/20px "Google Sans", Roboto, Arial, sans-serif;
+}
+.fala-google:hover { background-color: var(--fala-google-hover); }
+.fala-google img { flex: 0 0 18px; width: 18px; height: 18px; }
+.fala-secundario {
+  width: 100%;
+  margin-top: 14px;
+  border-color: var(--fala-line);
+  background: white;
+  color: var(--fala-blue-deep);
+}
+.fala-secundario:hover { background-color: var(--fala-wash); }
+.fala-pagina button:disabled { cursor: default; opacity: .65; }
+.fala-botao-texto {
+  min-height: 44px;
+  padding: 5px 7px;
+  color: var(--fala-blue-deep);
+  background: transparent;
+  border: 0;
+  border-radius: 7px;
+  font-size: .875rem;
+  font-weight: 650;
+}
+.fala-botao-texto:hover { text-decoration: underline; }
+.fala-pagina :focus-visible { outline: 3px solid var(--fala-blue); outline-offset: 4px; }
+
+.fala-quadro, .fala-comentario {
+  background: white;
+  border: 1px solid var(--fala-line);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px #1534570a;
+}
+
+.fala-apresentacao {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  gap: clamp(14px, 2.4vw, 30px);
+  margin-top: clamp(16px, 2.5vw, 28px);
+  padding: clamp(16px, 2.6vw, 30px);
+  color: var(--muted);
+}
+.fala-apresentacao-texto { max-width: 70ch; }
+.fala-apresentacao-texto p + p { margin-top: 10px; }
+.fala-apresentacao strong, .fala-apresentacao-nota h2 { color: var(--ink); }
+.fala-apresentacao-nota { padding: 14px 16px; border-radius: 10px; background: var(--fala-wash); font-size: .875rem; }
+.fala-apresentacao-nota h2 { margin-bottom: 5px; font-size: 1.125rem; letter-spacing: -.02em; }
+
+.fala-colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(270px, 320px);
+  grid-template-areas: 'mural participar' 'mural regras';
+  column-gap: clamp(18px, 3vw, 34px);
+  row-gap: 14px;
+  align-items: start;
+  grid-template-rows: auto 1fr;
+  margin-block: clamp(25px, 4.2vw, 46px) 56px;
+}
+.fala-participar { grid-area: participar; }
+.fala-mural { grid-area: mural; }
+.fala-regras { grid-area: regras; }
+.fala-participar, .fala-regras { padding: 22px; }
+.fala-participar-icone {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  margin-bottom: 10px;
+  background: var(--fala-wash);
+  color: var(--fala-blue);
+}
+.fala-participar h2, .fala-regras h2 { font-size: 1.3rem; font-weight: 800; letter-spacing: -.026em; line-height: 1.2; }
+.fala-participar p, .fala-regras li { color: var(--muted); font-size: .9rem; }
+#fala-visitante > p:first-child { margin: 8px 0 14px; }
+.fala-status:not(:empty), .fala-politica { margin-top: 9px; }
+.fala-participar .fala-status { color: var(--ink); font-size: .875rem; }
+.fala-regras h2 { font-size: 1.125rem; }
+.fala-regras ul { margin: 10px 0 0; padding-inline-start: 1.125rem; }
+.fala-regras li + li { margin-top: 6px; }
+.fala-regras li::marker { color: var(--fala-blue); }
+
+.fala-mural-cabecalho { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 3px 16px; }
+.fala-mural-cabecalho h2 { font-size: clamp(1.45rem, 3vw, 2.08rem); font-weight: 800; line-height: 1.2; }
+#fala-total { color: var(--muted); font-size: .875rem; }
+.fala-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
+.fala-filtros button {
+  min-height: 44px;
+  padding: 6px 15px;
+  border: 1px solid var(--fala-line);
+  border-radius: 999px;
+  background: white;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.fala-filtros button:hover { background: var(--fala-wash); color: var(--fala-blue-deep); }
+.fala-filtros [aria-pressed="true"] { background: #e5efff; border-color: #a8c6ec; color: var(--fala-blue-deep); }
+.fala-comentarios { display: grid; gap: 11px; list-style: none; margin: 0; padding: 0; }
+.fala-mural-status { margin-bottom: 12px; padding: 16px; color: var(--muted); }
+.fala-comentario { display: flex; align-items: flex-start; gap: 13px; padding: 17px 18px; }
+.fala-comentario img, .fala-perfil img { border-radius: 50%; flex: 0 0 auto; object-fit: cover; background: var(--fala-wash); }
+.fala-comentario img { width: 44px; height: 44px; }
+.fala-comentario-corpo { flex: 1; min-width: 0; }
+.fala-comentario-meta, .fala-autoria { display: flex; flex-wrap: wrap; }
+.fala-comentario-meta { justify-content: space-between; align-items: flex-start; gap: 4px 10px; }
+.fala-autoria { align-items: baseline; gap: 2px 8px; }
+.fala-autoria strong { font-size: .9375rem; font-weight: 700; }
+.fala-autoria time, .fala-email-publico { color: var(--muted); font-size: .8125rem; }
+.fala-email-publico { flex: 0 0 100%; overflow-wrap: anywhere; }
+.fala-categoria { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 99px; font-size: .75rem; font-weight: 700; }
+.fala-categoria--sugestao { color: #205c44; background: #e6f5ec; }
+.fala-categoria--pedido { color: #174b8f; background: #e7f0ff; }
+.fala-categoria--critica { color: #914504; background: #fdf0df; }
+.fala-comentario-texto { margin-top: 6px; color: var(--muted); font-size: .9375rem; white-space: pre-wrap; }
+.fala-comentario-acoes { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 4px; }
+.fala-comentario-acoes .fala-botao-texto { padding-inline: 0; text-align: start; }
+.fala-comentario-acoes .fala-acao-excluir { color: var(--fala-danger); }
+#fala-acao-status:not(:empty) { margin-bottom: 8px; color: var(--muted); font-size: .875rem; }
+
+.fala-perfil {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--fala-line);
+  margin: 6px 0 12px;
+}
+.fala-perfil div { flex: 1; min-width: 0; }
+.fala-perfil strong, .fala-perfil small { display: block; }
+.fala-perfil strong { font-size: .875rem; }
+.fala-perfil small { color: var(--muted); font-size: .75rem; }
+.fala-perfil .fala-perfil-moderador { font-weight: 700; color: var(--fala-blue-deep); }
+.fala-excluir { padding-inline: 0; color: var(--muted); text-align: start; }
+.fala-form label { display: block; margin: 9px 0 4px; font-size: .875rem; font-weight: 650; }
+.fala-form :is(select, textarea) {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #8ba7cb;
+  border-radius: 9px;
+  padding: 8px 10px;
+  background: white;
+  color: var(--ink);
+  font: 400 1rem var(--body);
+}
+.fala-form textarea { display: block; resize: vertical; }
+.fala-form textarea::placeholder { color: #526882; }
+.fala-form .fala-contagem { margin: 4px 0 9px; text-align: right; font-size: .75rem; }
+.fala-opcao-email { margin-block: 8px 14px; }
+.fala-opcao-email label { display: flex; gap: 8px; align-items: start; cursor: pointer; }
+.fala-opcao-email input { width: 1rem; height: 1rem; margin-top: 3px; flex: 0 0 auto; accent-color: var(--fala-blue); }
+.fala-opcao-email p { font-size: .8125rem; }
+.fala-form .fala-botao { width: 100%; }
+
+.fala-dialogo {
+  width: min(28rem, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 20px;
+  border: 1px solid var(--fala-line);
+  border-radius: 16px;
+  color: var(--ink);
+  background: white;
+  overflow-wrap: anywhere;
+}
+.fala-dialogo::backdrop { background: #10203179; }
+.fala-dialogo h2 { margin: 0 0 6px; font-size: 1.2rem; }
+.fala-dialogo p { color: var(--muted); }
+.fala-dialogo-acoes { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; margin-top: 16px; }
+.fala-dialogo-acoes .fala-secundario { width: auto; margin: 0; }
+.fala-perigo, .fala-perigo:hover { background: var(--fala-danger); color: white; }
+
+@media (max-width: 760px) {
+  .fala-abertura { grid-template-columns: 1fr; border-radius: 16px; }
+  .fala-abertura-texto { padding: 22px; }
+  .fala-abertura h1 { font-size: clamp(2.65rem, 10vw, 4rem); }
+  .fala-abertura-imagem { min-height: 130px; }
+  .fala-abertura-imagem::after { background: linear-gradient(180deg, #eaf2ff, transparent 46%); }
+  .fala-apresentacao { grid-template-columns: 1fr; }
+  .fala-colunas { grid-template-columns: 1fr; grid-template-areas: 'participar' 'mural' 'regras'; margin-bottom: 34px; }
+  .fala-participar, .fala-regras { padding: 16px; }
+  .fala-comentario { gap: 10px; padding: 13px; }
+  .fala-comentario img { width: 38px; height: 38px; }
+}
+
+@media (max-width: 392px) {
+  .fala-filtros { gap: 5px; }
+  .fala-filtros button { padding-inline: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fala-botao { transition: none; }
+}

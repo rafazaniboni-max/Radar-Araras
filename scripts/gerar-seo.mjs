@@ -12,6 +12,13 @@ const argumento = process.argv.indexOf('--dist');
 const dist = path.resolve(argumento >= 0 ? process.argv[argumento + 1] : path.join(raiz, 'dist'));
 if (dist !== path.join(raiz,'dist') && !dist.startsWith(path.join(raiz,'.build') + path.sep)) throw Error('Destino fora do projeto.');
 const config = JSON.parse(fs.readFileSync(path.join(raiz,'config/seo.json'),'utf8'));
+const previaFala = process.argv.includes('--previa-fala');
+if (previaFala && dist === path.join(raiz, 'dist')) throw Error('A prévia do Fala, Araras! deve ficar em .build.');
+const falaPublico = config.falaAraras === true;
+const validarFala = config.falaAraras === 'validacao';
+const falaHabilitado = falaPublico || validarFala || previaFala;
+const mostrarMuralFala = falaPublico || previaFala;
+const lerTemplate = nome => fs.readFileSync(path.join(raiz,'templates',nome),'utf8');
 const origem = config.origem;
 if (origem !== 'https://radarararas.com.br') throw Error('Domínio público inesperado.');
 const ler = nome => fs.readFileSync(path.join(dist,nome),'utf8');
@@ -92,7 +99,12 @@ contexto.galeriaSEO = galeriaDados
       existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
     }) : '';
 const pendenciasPagamentos = executar('avisoPendenciasPagamentos()');
-adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO, {renderizarPendencias: false})')+conteudo.inicio+pendenciasPagamentos,{interativo:true,rotas:['inicio']});
+contexto.muralSEO = mostrarMuralFala ? lerTemplate('fala-mural.html') : '';
+adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO, {mural: muralSEO, renderizarPendencias: false})')+conteudo.inicio+pendenciasPagamentos,{interativo:true,rotas:['inicio']});
+if (falaHabilitado) {
+  const avisoValidacao = validarFala ? '<p class="notice">O login está em validação. O mural abre para comentários após a conferência.</p>' : '';
+  adicionar('/fala-araras/','Fala, Araras! | Radar Araras','Espaço dos moradores de Araras para sugestões, pedidos de melhoria e críticas à atuação dos vereadores. Leia o mural e participe com sua conta Google.',avisoValidacao+lerTemplate('fala-araras.html'),{noindex:!falaPublico || previaFala});
+}
 adicionar('/vereadores/','Vereadores de Araras: propostas, presença e votos | Radar Araras','Consulte a atuação dos vereadores de Araras/SP, com dados oficiais de presença, propostas e votações desde 2025.',executar('home()').replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/,'<h1$1>$2</h1>'),{interativo:true,ativo:'vereadores',rotas:['vereadores']});
 for (const p of pessoas) {
   const base = perfilUrl(p);
@@ -177,6 +189,10 @@ adicionar('/boletim/','Registros recentes da Câmara de Araras | Radar Araras','
 adicionar('/contato/','Contato e correções de dados | Radar Araras','Entre em contato com Rafael Zaniboni, idealizador do Radar Araras, para informar erros e sugerir melhorias.',`<article class="seo-texto"><header class="page-intro"><h1>Contato e correções</h1></header><p>O Radar Araras é uma iniciativa independente idealizada por Rafael Zaniboni.</p><p>Encontrou uma divergência? Envie o endereço da página e o link do registro oficial para que possamos conferir.</p><p><a href="https://wa.me/5519997538385" target="_blank" rel="noopener">Falar com Rafael Zaniboni pelo WhatsApp</a></p><p>O contato abre um serviço externo. Informações enviadas nessa conversa são recebidas pelo responsável pelo projeto.</p><p><a href="/o-idealizador/">Conheça o idealizador</a> · <a href="/fontes/">Fontes e critérios</a>.</p></article>`);
 adicionar('/privacidade/','Privacidade e uso de cookies | Radar Araras','Entenda os serviços de medição e publicidade, as preferências de cookies e os canais de contato do Radar Araras.',`<article class="seo-texto"><header class="page-intro"><h1>Privacidade e uso de cookies</h1></header><p>O Radar Araras é uma iniciativa independente de Rafael Zaniboni. Esta página explica o funcionamento dos serviços utilizados no site.</p><h2>Consulta dos dados públicos</h2><p>Você pode consultar os dados sem criar conta. Os documentos dos vereadores e os registros financeiros vêm das fontes oficiais indicadas nas páginas. A identificação de bairros e ruas é automática e pode exigir correção.</p><h2>Google Analytics</h2><p>Quando você permite os serviços opcionais, usamos Google Analytics para medir visitas, páginas consultadas e origem dos acessos. O Google processa informações técnicas da conexão e do dispositivo. O site configura a medição sem recursos de personalização de anúncios e sem enviar os termos digitados na nossa busca.</p><h2>Google AdSense</h2><p>Quando permitido nas preferências, o código de publicidade do Google AdSense é carregado. O Google e seus parceiros podem usar cookies para publicidade e medição, inclusive considerando visitas anteriores a este e a outros sites, conforme as configurações e políticas desses serviços. A exibição depende da aprovação e disponibilidade do AdSense.</p><p>Consulte <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa informações dos sites parceiros</a>, a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidade do Google</a> e os <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">controles de personalização de anúncios</a>.</p><h2>Consentimento na Europa, Reino Unido e Suíça</h2><p>Nessas regiões, a plataforma certificada de consentimento do Google apresenta opções para consentir, não consentir ou gerir as escolhas, com a lista de parceiros e finalidades. O Analytics aguarda os sinais de consentimento dessa plataforma antes de carregar. Se o Google não confirmar uma escolha válida ou que a regra não se aplica, a medição permanece bloqueada.</p><p>Quando disponível para sua região, use “Privacidade dos anúncios”, no rodapé, para rever ou retirar o consentimento junto ao Google. A escolha local de continuar sem serviços opcionais mantém publicidade e Analytics bloqueados no site.</p><p>Você também pode consultar as <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">opções de publicidade de fornecedores participantes</a>.</p><h2>Suas escolhas</h2><p>A preferência fica guardada no armazenamento local do navegador. Os serviços opcionais não são carregados pelo site antes da sua permissão. Você pode revisar sua escolha em “Preferências de privacidade”, no rodapé. Ao retirar a permissão, a página é recarregada; cookies anteriores também podem ser apagados nas configurações do navegador.</p><h2>Hospedagem e links externos</h2><p>A Hostinger entrega os arquivos do site e pode processar registros técnicos de acesso para operar e proteger a hospedagem. As fontes de texto são carregadas da própria hospedagem. Retratos externos e links para outros sites podem estabelecer conexões com seus respectivos provedores. Ao abrir WhatsApp e redes sociais, aplicam-se também as políticas desses serviços.</p><h2>Contato</h2><p>Para dúvidas de privacidade ou correções, <a href="/contato/">entre em contato com o responsável pelo projeto</a>.</p></article>`,{editorial:true});
 adicionar('/404.html','Página não encontrada | Radar Araras','O endereço solicitado não corresponde a uma página do Radar Araras.',`<header class="page-intro"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="/">Voltar ao início</a> ou <a href="/bairros-e-ruas/">buscar um bairro ou rua</a>.</p></header>`,{noindex:true});
+if (falaHabilitado) {
+  const privacidade = paginas.find(p => p.url === '/privacidade/');
+  privacidade.corpo = privacidade.corpo.replace('<h2>Contato</h2>',`${lerTemplate('privacidade-fala.html')}<h2>Contato</h2>`);
+}
 
 // Reaproveita o mesmo conteúdo HTML para moradores e buscadores, sem renderização por user-agent.
 const template = fs.readFileSync(path.join(raiz,'templates/base.html'),'utf8');
@@ -341,6 +357,12 @@ for (const pagina of paginas) {
     const dadosAbertura = {inicio:pagamentos.inicio,fim:contexto.ARARAS_LEGISLATIVO.fim,consultadoEm:pagamentos.consultadoEm,salariosParciais:pagamentos.salariosParciais,totais:{vereadores:pagamentos.totais.vereadores}};
     const scriptsInterativos = ['legislativo','auditoria-presencas','financas','pagamentos','propostas','historico-documentos','territorio-resumo','radar','app'].map(nome=>'/'+nome+'.js?v='+revisao);
     html=html.replace('</head>',`<script id="dados-abertura" type="application/json">${jsonSeguro(dadosAbertura)}</script><script id="scripts-interativos" type="application/json">${jsonSeguro(scriptsInterativos)}</script><script src="/abertura.js?v=${revisao}" defer></script><script src="/movimento.js?v=${revisao}" defer></script><script src="/iniciar-interativos.js?v=${revisao}" defer></script></head>`);
+  }
+  if ((mostrarMuralFala && pagina.url === '/') || pagina.url === '/fala-araras/') {
+    const nome = pagina.url === '/' ? 'fala-mural' : 'fala-araras';
+    const css = hash(ler(nome+'.css')).slice(0,12);
+    const js = hash(ler(nome+'.js')).slice(0,12);
+    html = html.replace('</head>',`<link rel="stylesheet" href="/${nome}.css?v=${css}"><script src="/${nome}.js?v=${js}" defer></script></head>`);
   }
   html=converter(html).replace(/(src="\/(?:app|radar|legislativo|auditoria-presencas|financas|pagamentos|propostas|historico-documentos|territorio-resumo)\.js)(?:\?[^"\s]*)?"/g,`$1?v=${revisao}"`).replace(/(href="\/(?:estilos|radar)\.css)(?:\?[^"\s]*)?"/g,`$1?v=${revisao}"`);
   html=html.replace('<div class="footer-privacidade">','<div class="footer-privacidade"><a href="/sobre/">Sobre o projeto</a>');

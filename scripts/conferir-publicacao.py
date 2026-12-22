@@ -54,6 +54,10 @@ def conferir(pasta, ler=baixar):
                             for v in item['variantes'])
         arquivos.extend(next(p['arquivo'] for p in paginas if p['url'].startswith(prefixo))
                         for prefixo in ('/vereadores/', '/bairros/', '/sessoes/'))
+        if any(p['url'] == '/fala-araras/' for p in paginas):
+            arquivos.extend(('fala-araras/index.html', 'fala-araras.css', 'fala-araras.js', 'google-g.png', 'privacidade/index.html'))
+        if 'id="titulo-mural-fala"' in html:
+            arquivos.extend(('fala-mural.css', 'fala-mural.js'))
     for nome in arquivos:
         caminho = '' if nome == 'index.html' else f'{nome}?v={revisao[1]}'
         conteudo = ler(urljoin(DOMINIO, caminho))

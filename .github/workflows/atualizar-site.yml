@@ -85,6 +85,8 @@ jobs:
           python scripts/testar-historico.py
           node --test scripts/testar-financas.mjs
           node --test scripts/testar-status.mjs
+          php -l dist/fala-api.php
+          node scripts/testar-fala-api.mjs
           python scripts/testar-conferencia-financeira.py
           python scripts/testar-publicacao.py
       - name: Coletar novamente e validar contra a última versão boa
@@ -102,10 +104,12 @@ jobs:
           retention-days: 30
       - name: Configurar a publicação
         uses: actions/configure-pages@v5
+      - name: Preparar os arquivos estáticos para o GitHub Pages
+        run: python scripts/preparar-pages.py .build/atualizacao/dist
       - name: Preparar somente a versão validada
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .build/atualizacao/dist
+          path: .build/pages
       - name: Publicar a versão validada
         id: publicacao
         uses: actions/deploy-pages@v4
