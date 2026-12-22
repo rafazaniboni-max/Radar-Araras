@@ -1,15 +1,15 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "73b66666eb25d9ece91b",
+  "revisao": "2626923f3c3d8a8b1802",
   "fim": "2026-12-21",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "b199bd142ccf66dbfc0e89dc82c057146b06580d7016cc512c028d176ca08798",
-      "modificadoEm": "2026-12-21",
+      "assinatura": "669032f38cd842ca876de6b1ee822981b1dd2e8c17837fdab1f57d345164ead7",
+      "modificadoEm": "2026-12-22",
       "noindex": false,
       "publicidade": false
     },
@@ -17,9 +17,9 @@
       "url": "/fala-araras/",
       "titulo": "Fala, Araras! | Radar Araras",
       "arquivo": "fala-araras/index.html",
-      "assinatura": "48d5f12d84dcd68c82bde0357c28b6dfffbdb25d71bc64d3553fed770746e27d",
+      "assinatura": "8fd2149ba871e7f52f39f68af80dc53809db78bea5b8e1f13cab8d333cca4df3",
       "modificadoEm": "2026-12-22",
-      "noindex": true,
+      "noindex": false,
       "publicidade": false
     },
     {
