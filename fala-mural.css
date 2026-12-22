@@ -1,0 +1,77 @@
+.radar-mural {
+  margin-block: clamp(32px, 5vw, 68px);
+  padding: clamp(18px, 3.5vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--wash);
+}
+
+.radar-mural-cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin-bottom: 24px;
+}
+
+.radar-mural-cabecalho .radar-intro { margin-bottom: 0; }
+
+.radar-mural-acao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  color: var(--white);
+  background: var(--green);
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.radar-mural-acao:hover { color: var(--white); background: var(--green-dark); }
+
+.radar-mural-lista {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.radar-mural-lista:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 10px;
+}
+
+.radar-mural-lista li {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+
+.radar-mural-lista p { margin-top: 7px; white-space: pre-wrap; }
+
+.radar-mural-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  font-size: .87rem;
+  line-height: 1.4;
+}
+
+.radar-mural-autor {
+  display: grid;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.radar-mural-meta span { color: var(--green); }
+.radar-mural-autor small, .radar-mural-meta time, .radar-mural-estado { color: var(--muted); }
+.radar-mural-estado:not(:empty) { margin-top: 10px; }
