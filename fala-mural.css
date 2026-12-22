@@ -60,10 +60,24 @@
 .radar-mural-meta {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 4px 10px;
   font-size: .87rem;
   line-height: 1.4;
+}
+
+.radar-mural-perfil {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.radar-mural-foto {
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .radar-mural-autor {
