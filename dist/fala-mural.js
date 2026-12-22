@@ -1,6 +1,30 @@
 'use strict';
 
 (async () => {
+  function fotoDoAutor(caminho) {
+    if (typeof caminho !== 'string' || !caminho) return null;
+    let url;
+    try {
+      url = new URL(caminho);
+    } catch {
+      return null;
+    }
+    if (url.protocol !== 'https:' || url.username || url.password || url.port ||
+        !/(^|\.)googleusercontent\.com$/i.test(url.hostname) || url.searchParams.has('access_token')) return null;
+
+    const foto = document.createElement('img');
+    foto.className = 'radar-mural-foto';
+    foto.alt = '';
+    foto.width = 34;
+    foto.height = 34;
+    foto.loading = 'lazy';
+    foto.decoding = 'async';
+    foto.referrerPolicy = 'no-referrer';
+    foto.addEventListener('error', () => foto.remove(), { once: true });
+    foto.src = url.href;
+    return foto;
+  }
+
   const lista = document.querySelector('[data-mural-comentarios]');
   const estado = document.querySelector('[data-mural-estado]');
   if (!lista || !estado) return;
@@ -28,12 +52,14 @@
 
       const item = document.createElement('li');
       const meta = document.createElement('div');
+      const perfil = document.createElement('div');
       const autoria = document.createElement('div');
       const nome = document.createElement('strong');
       const assunto = document.createElement('span');
       const dia = document.createElement('time');
       const mensagem = document.createElement('p');
       meta.className = 'radar-mural-meta';
+      perfil.className = 'radar-mural-perfil';
       autoria.className = 'radar-mural-autor';
       nome.textContent = autor.nome;
       autoria.append(nome);
@@ -46,7 +72,10 @@
       dia.dateTime = data;
       dia.textContent = dataLocal.format(instante);
       mensagem.textContent = texto;
-      meta.append(autoria, assunto, dia);
+      const foto = fotoDoAutor(autor.foto);
+      if (foto) perfil.append(foto);
+      perfil.append(autoria);
+      meta.append(perfil, assunto, dia);
       item.append(meta, mensagem);
       lote.append(item);
     }
