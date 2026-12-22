@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime, timezone
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
 import re
@@ -24,6 +25,16 @@ def baixar(url):
         if endereco.scheme != 'https' or endereco.hostname not in ('radarararas.com.br', 'www.radarararas.com.br'):
             raise ValueError('O domínio redirecionou a consulta para outro endereço.')
         return resposta.read()
+
+
+def logo_google_equivalente(origem, publicado):
+    from PIL import Image
+
+    try:
+        with Image.open(origem, formats=['PNG']) as esperado, Image.open(BytesIO(publicado), formats=['PNG']) as servido:
+            return esperado.size == servido.size and esperado.convert('RGBA').tobytes() == servido.convert('RGBA').tobytes()
+    except OSError:
+        return False
 
 
 def conferir(pasta, ler=baixar):
@@ -63,6 +74,9 @@ def conferir(pasta, ler=baixar):
         conteudo = ler(urljoin(DOMINIO, caminho))
         assinatura = hashlib.sha256(conteudo).hexdigest()
         if assinatura != esperado['verificacoes']['sha256'][nome]:
+            # A hospedagem recompõe este PNG sem alterar seus pixels.
+            if nome == 'google-g.png' and logo_google_equivalente(pasta / nome, conteudo):
+                continue
             raise ValueError(f'O domínio ainda não entrega a versão aprovada de {nome}.')
     return {'aprovado': True, 'dominio': DOMINIO, 'fim': esperado['fim'],
             'coletaConcluidaEm': esperado['concluidoEm'], 'revisao': revisao[1],
