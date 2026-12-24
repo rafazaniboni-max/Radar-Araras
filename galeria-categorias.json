@@ -1,0 +1,828 @@
+{
+  "2017-01": {
+    "demais": 25354005,
+    "registros": 49,
+    "ultimoPagamento": "2017-01-31",
+    "vereadores": 6077188,
+    "viagens": 8110
+  },
+  "2017-02": {
+    "demais": 25722830,
+    "registros": 60,
+    "ultimoPagamento": "2017-02-24",
+    "vereadores": 6077188,
+    "viagens": 312230
+  },
+  "2017-03": {
+    "demais": 27926296,
+    "registros": 65,
+    "ultimoPagamento": "2017-03-31",
+    "vereadores": 6077188,
+    "viagens": 14510
+  },
+  "2017-04": {
+    "demais": 32429357,
+    "registros": 60,
+    "ultimoPagamento": "2017-04-28",
+    "vereadores": 6077188,
+    "viagens": 1133211
+  },
+  "2017-05": {
+    "demais": 29738922,
+    "registros": 58,
+    "ultimoPagamento": "2017-05-31",
+    "vereadores": 6077188,
+    "viagens": -115811
+  },
+  "2017-06": {
+    "demais": 29706559,
+    "registros": 56,
+    "ultimoPagamento": "2017-06-30",
+    "vereadores": 6077188,
+    "viagens": 188065
+  },
+  "2017-07": {
+    "demais": 28047321,
+    "registros": 62,
+    "ultimoPagamento": "2017-07-31",
+    "vereadores": 6077188,
+    "viagens": 1113816
+  },
+  "2017-08": {
+    "demais": 28815348,
+    "registros": 51,
+    "ultimoPagamento": "2017-08-31",
+    "vereadores": 6077188,
+    "viagens": 17227
+  },
+  "2017-09": {
+    "demais": 27385708,
+    "registros": 48,
+    "ultimoPagamento": "2017-09-29",
+    "vereadores": 6077188,
+    "viagens": 81071
+  },
+  "2017-10": {
+    "demais": 30815597,
+    "registros": 64,
+    "ultimoPagamento": "2017-10-31",
+    "vereadores": 6077188,
+    "viagens": 506326
+  },
+  "2017-11": {
+    "demais": 32169010,
+    "registros": 53,
+    "ultimoPagamento": "2017-11-30",
+    "vereadores": 6077187,
+    "viagens": 154721
+  },
+  "2017-12": {
+    "demais": 41793603,
+    "registros": 68,
+    "ultimoPagamento": "2017-12-26",
+    "vereadores": 6077188,
+    "viagens": -76080
+  },
+  "2018-01": {
+    "demais": 27346631,
+    "registros": 43,
+    "ultimoPagamento": "2018-01-31",
+    "vereadores": 6077188,
+    "viagens": 104706
+  },
+  "2018-02": {
+    "demais": 26500955,
+    "registros": 58,
+    "ultimoPagamento": "2018-02-28",
+    "vereadores": 6077188,
+    "viagens": 281424
+  },
+  "2018-03": {
+    "demais": 29279019,
+    "registros": 69,
+    "ultimoPagamento": "2018-03-29",
+    "vereadores": 5942567,
+    "viagens": 61259
+  },
+  "2018-04": {
+    "demais": 30774653,
+    "registros": 58,
+    "ultimoPagamento": "2018-04-27",
+    "vereadores": 5942567,
+    "viagens": 61745
+  },
+  "2018-05": {
+    "demais": 32992853,
+    "registros": 59,
+    "ultimoPagamento": "2018-05-30",
+    "vereadores": 6615672,
+    "viagens": 77874
+  },
+  "2018-06": {
+    "demais": 32118016,
+    "registros": 64,
+    "ultimoPagamento": "2018-06-29",
+    "vereadores": 6772703,
+    "viagens": 46095
+  },
+  "2018-07": {
+    "demais": 30403345,
+    "registros": 52,
+    "ultimoPagamento": "2018-07-31",
+    "vereadores": 6615673,
+    "viagens": 94391
+  },
+  "2018-08": {
+    "demais": 30611257,
+    "registros": 49,
+    "ultimoPagamento": "2018-08-31",
+    "vereadores": 6615673,
+    "viagens": 22156
+  },
+  "2018-09": {
+    "demais": 31648179,
+    "registros": 61,
+    "ultimoPagamento": "2018-09-28",
+    "vereadores": 6615673,
+    "viagens": -270831
+  },
+  "2018-10": {
+    "demais": 30128114,
+    "registros": 48,
+    "ultimoPagamento": "2018-10-31",
+    "vereadores": 6615673,
+    "viagens": 315472
+  },
+  "2018-11": {
+    "demais": 33629821,
+    "registros": 53,
+    "ultimoPagamento": "2018-11-30",
+    "vereadores": 6884915,
+    "viagens": 332819
+  },
+  "2018-12": {
+    "demais": 47293042,
+    "registros": 79,
+    "ultimoPagamento": "2018-12-27",
+    "vereadores": 6884915,
+    "viagens": -244397
+  },
+  "2019-01": {
+    "demais": 28396037,
+    "registros": 42,
+    "ultimoPagamento": "2019-01-31",
+    "vereadores": 6346431,
+    "viagens": 104881
+  },
+  "2019-02": {
+    "demais": 29339912,
+    "registros": 51,
+    "ultimoPagamento": "2019-02-28",
+    "vereadores": 6615672,
+    "viagens": 204881
+  },
+  "2019-03": {
+    "demais": 33923240,
+    "registros": 62,
+    "ultimoPagamento": "2019-03-29",
+    "vereadores": 6615672,
+    "viagens": 117188
+  },
+  "2019-04": {
+    "demais": 38289599,
+    "registros": 64,
+    "ultimoPagamento": "2019-04-30",
+    "vereadores": 6400279,
+    "viagens": 5701
+  },
+  "2019-05": {
+    "demais": 33036832,
+    "registros": 53,
+    "ultimoPagamento": "2019-05-31",
+    "vereadores": 6211809,
+    "viagens": 22203
+  },
+  "2019-06": {
+    "demais": 35127008,
+    "registros": 58,
+    "ultimoPagamento": "2019-06-28",
+    "vereadores": 6077188,
+    "viagens": 36915
+  },
+  "2019-07": {
+    "demais": 33639412,
+    "registros": 61,
+    "ultimoPagamento": "2019-07-31",
+    "vereadores": 5969491,
+    "viagens": 94712
+  },
+  "2019-08": {
+    "demais": 32794874,
+    "registros": 52,
+    "ultimoPagamento": "2019-08-30",
+    "vereadores": 5942567,
+    "viagens": 124381
+  },
+  "2019-09": {
+    "demais": 33360747,
+    "registros": 53,
+    "ultimoPagamento": "2019-09-30",
+    "vereadores": 6247708,
+    "viagens": 52289
+  },
+  "2019-10": {
+    "demais": 32581817,
+    "registros": 51,
+    "ultimoPagamento": "2019-10-31",
+    "vereadores": 5904104,
+    "viagens": 19901
+  },
+  "2019-11": {
+    "demais": 35518916,
+    "registros": 50,
+    "ultimoPagamento": "2019-11-29",
+    "vereadores": 6077188,
+    "viagens": 10098
+  },
+  "2019-12": {
+    "demais": 48410304,
+    "registros": 68,
+    "ultimoPagamento": "2019-12-26",
+    "vereadores": 5904104,
+    "viagens": -252289
+  },
+  "2020-01": {
+    "demais": 32443170,
+    "registros": 66,
+    "ultimoPagamento": "2020-01-31",
+    "vereadores": 6077188,
+    "viagens": 104524
+  },
+  "2020-02": {
+    "demais": 31852521,
+    "registros": 49,
+    "ultimoPagamento": "2020-02-28",
+    "vereadores": 6077188,
+    "viagens": 232763
+  },
+  "2020-03": {
+    "demais": 32722299,
+    "registros": 56,
+    "ultimoPagamento": "2020-03-31",
+    "vereadores": 6211809,
+    "viagens": 21213
+  },
+  "2020-04": {
+    "demais": 39345969,
+    "registros": 48,
+    "ultimoPagamento": "2020-04-29",
+    "vereadores": 6077188,
+    "viagens": 7406
+  },
+  "2020-05": {
+    "demais": 34468554,
+    "registros": 45,
+    "ultimoPagamento": "2020-05-29",
+    "vereadores": 6077188,
+    "viagens": 35606
+  },
+  "2020-06": {
+    "demais": 33636780,
+    "registros": 53,
+    "ultimoPagamento": "2020-06-30",
+    "vereadores": 6077188,
+    "viagens": 7406
+  },
+  "2020-07": {
+    "demais": 33155238,
+    "registros": 47,
+    "ultimoPagamento": "2020-07-31",
+    "vereadores": 6077188,
+    "viagens": 15186
+  },
+  "2020-08": {
+    "demais": 33477268,
+    "registros": 53,
+    "ultimoPagamento": "2020-08-31",
+    "vereadores": 5938720,
+    "viagens": 9906
+  },
+  "2020-09": {
+    "demais": 36532845,
+    "registros": 62,
+    "ultimoPagamento": "2020-09-29",
+    "vereadores": 6077188,
+    "viagens": 8120
+  },
+  "2020-10": {
+    "demais": 33557613,
+    "registros": 53,
+    "ultimoPagamento": "2020-10-28",
+    "vereadores": 5904103,
+    "viagens": 8120
+  },
+  "2020-11": {
+    "demais": 36589769,
+    "registros": 49,
+    "ultimoPagamento": "2020-11-30",
+    "vereadores": 6077188,
+    "viagens": 8120
+  },
+  "2020-12": {
+    "demais": 69689155,
+    "registros": 67,
+    "ultimoPagamento": "2020-12-28",
+    "vereadores": 6077188,
+    "viagens": -291880
+  },
+  "2021-01": {
+    "demais": 27595101,
+    "registros": 39,
+    "ultimoPagamento": "2021-01-29",
+    "vereadores": 6077188,
+    "viagens": 308430
+  },
+  "2021-02": {
+    "demais": 31840943,
+    "registros": 56,
+    "ultimoPagamento": "2021-02-26",
+    "vereadores": 6077188,
+    "viagens": 44938
+  },
+  "2021-03": {
+    "demais": 37273617,
+    "registros": 57,
+    "ultimoPagamento": "2021-03-31",
+    "vereadores": 6077188,
+    "viagens": 63679
+  },
+  "2021-04": {
+    "demais": 34942831,
+    "registros": 54,
+    "ultimoPagamento": "2021-04-30",
+    "vereadores": 6077188,
+    "viagens": 10430
+  },
+  "2021-05": {
+    "demais": 37321708,
+    "registros": 69,
+    "ultimoPagamento": "2021-05-31",
+    "vereadores": 6077188,
+    "viagens": 31640
+  },
+  "2021-06": {
+    "demais": 35744143,
+    "registros": 84,
+    "ultimoPagamento": "2021-06-30",
+    "vereadores": 6077188,
+    "viagens": 99466
+  },
+  "2021-07": {
+    "demais": 36128956,
+    "registros": 73,
+    "ultimoPagamento": "2021-07-30",
+    "vereadores": 6077188,
+    "viagens": 91386
+  },
+  "2021-08": {
+    "demais": 32493449,
+    "registros": 59,
+    "ultimoPagamento": "2021-08-31",
+    "vereadores": 6077188,
+    "viagens": 95398
+  },
+  "2021-09": {
+    "demais": 36686849,
+    "registros": 71,
+    "ultimoPagamento": "2021-09-30",
+    "vereadores": 6077188,
+    "viagens": 174526
+  },
+  "2021-10": {
+    "demais": 33665074,
+    "registros": 58,
+    "ultimoPagamento": "2021-10-29",
+    "vereadores": 6077188,
+    "viagens": 140461
+  },
+  "2021-11": {
+    "demais": 39953033,
+    "registros": 77,
+    "ultimoPagamento": "2021-11-30",
+    "vereadores": 6077188,
+    "viagens": 489885
+  },
+  "2021-12": {
+    "demais": 49009427,
+    "registros": 88,
+    "ultimoPagamento": "2021-12-27",
+    "vereadores": 6077188,
+    "viagens": -214113
+  },
+  "2022-01": {
+    "demais": 29901410,
+    "registros": 50,
+    "ultimoPagamento": "2022-01-31",
+    "vereadores": 6077188,
+    "viagens": 314046
+  },
+  "2022-02": {
+    "demais": 35195529,
+    "registros": 55,
+    "ultimoPagamento": "2022-02-25",
+    "vereadores": 6077188,
+    "viagens": 110770
+  },
+  "2022-03": {
+    "demais": 38644194,
+    "registros": 80,
+    "ultimoPagamento": "2022-03-31",
+    "vereadores": 6077188,
+    "viagens": 212469
+  },
+  "2022-04": {
+    "demais": 70582040,
+    "registros": 61,
+    "ultimoPagamento": "2022-04-29",
+    "vereadores": 5942567,
+    "viagens": 697841
+  },
+  "2022-05": {
+    "demais": 54960937,
+    "registros": 69,
+    "ultimoPagamento": "2022-05-31",
+    "vereadores": 7962886,
+    "viagens": 229644
+  },
+  "2022-06": {
+    "demais": 57508661,
+    "registros": 65,
+    "ultimoPagamento": "2022-06-30",
+    "vereadores": 6710430,
+    "viagens": 604840
+  },
+  "2022-07": {
+    "demais": 53736106,
+    "registros": 55,
+    "ultimoPagamento": "2022-07-29",
+    "vereadores": 6710430,
+    "viagens": 83024
+  },
+  "2022-08": {
+    "demais": 69883715,
+    "registros": 62,
+    "ultimoPagamento": "2022-08-31",
+    "vereadores": 6710430,
+    "viagens": 212950
+  },
+  "2022-09": {
+    "demais": 67265527,
+    "registros": 62,
+    "ultimoPagamento": "2022-09-30",
+    "vereadores": 6710430,
+    "viagens": 213337
+  },
+  "2022-10": {
+    "demais": 46936235,
+    "registros": 54,
+    "ultimoPagamento": "2022-10-28",
+    "vereadores": 6710430,
+    "viagens": 57222
+  },
+  "2022-11": {
+    "demais": 60705326,
+    "registros": 59,
+    "ultimoPagamento": "2022-11-30",
+    "vereadores": 6710430,
+    "viagens": 116903
+  },
+  "2022-12": {
+    "demais": 78553975,
+    "registros": 74,
+    "ultimoPagamento": "2022-12-28",
+    "vereadores": 13371310,
+    "viagens": -208064
+  },
+  "2023-01": {
+    "demais": 33964658,
+    "registros": 103,
+    "ultimoPagamento": "2023-01-31",
+    "vereadores": 6413132,
+    "viagens": 412443
+  },
+  "2023-02": {
+    "demais": 27882816,
+    "registros": 47,
+    "ultimoPagamento": "2023-02-28",
+    "vereadores": 6710430,
+    "viagens": 55473
+  },
+  "2023-03": {
+    "demais": 45115170,
+    "registros": 71,
+    "ultimoPagamento": "2023-03-31",
+    "vereadores": 6710430,
+    "viagens": 146701
+  },
+  "2023-04": {
+    "demais": 38952329,
+    "registros": 64,
+    "ultimoPagamento": "2023-04-28",
+    "vereadores": 6710430,
+    "viagens": 581821
+  },
+  "2023-05": {
+    "demais": 48122304,
+    "registros": 78,
+    "ultimoPagamento": "2023-05-31",
+    "vereadores": 7898172,
+    "viagens": 1747317
+  },
+  "2023-06": {
+    "demais": 51224256,
+    "registros": 81,
+    "ultimoPagamento": "2023-06-30",
+    "vereadores": 7106344,
+    "viagens": 366039
+  },
+  "2023-07": {
+    "demais": 52041158,
+    "registros": 98,
+    "ultimoPagamento": "2023-07-31",
+    "vereadores": 6948925,
+    "viagens": 703990
+  },
+  "2023-08": {
+    "demais": 55446982,
+    "registros": 101,
+    "ultimoPagamento": "2023-08-31",
+    "vereadores": 5616555,
+    "viagens": 895470
+  },
+  "2023-09": {
+    "demais": 62218309,
+    "registros": 98,
+    "ultimoPagamento": "2023-09-29",
+    "vereadores": 5738377,
+    "viagens": 628954
+  },
+  "2023-10": {
+    "demais": 67621242,
+    "registros": 103,
+    "ultimoPagamento": "2023-10-31",
+    "vereadores": 5731514,
+    "viagens": 423170
+  },
+  "2023-11": {
+    "demais": 76084121,
+    "registros": 103,
+    "ultimoPagamento": "2023-11-30",
+    "vereadores": 5919455,
+    "viagens": 390364
+  },
+  "2023-12": {
+    "demais": 98078907,
+    "registros": 160,
+    "ultimoPagamento": "2023-12-28",
+    "vereadores": 7311814,
+    "viagens": 14968
+  },
+  "2024-01": {
+    "demais": 47779216,
+    "registros": 35,
+    "ultimoPagamento": "2024-01-30",
+    "vereadores": 6996109,
+    "viagens": 19145
+  },
+  "2024-02": {
+    "demais": 154172580,
+    "registros": 74,
+    "ultimoPagamento": "2024-02-28",
+    "vereadores": 6995395,
+    "viagens": 461443
+  },
+  "2024-03": {
+    "demais": 93315383,
+    "registros": 73,
+    "ultimoPagamento": "2024-03-26",
+    "vereadores": 6993841,
+    "viagens": 222882
+  },
+  "2024-04": {
+    "demais": 87969371,
+    "registros": 97,
+    "ultimoPagamento": "2024-04-30",
+    "vereadores": 6993505,
+    "viagens": 1334747
+  },
+  "2024-05": {
+    "demais": 97110392,
+    "registros": 97,
+    "ultimoPagamento": "2024-05-28",
+    "vereadores": 6992605,
+    "viagens": 3292898
+  },
+  "2024-06": {
+    "demais": 89082762,
+    "registros": 83,
+    "ultimoPagamento": "2024-06-28",
+    "vereadores": 6833938,
+    "viagens": -405272
+  },
+  "2024-07": {
+    "demais": 90601868,
+    "registros": 90,
+    "ultimoPagamento": "2024-07-30",
+    "vereadores": 6990691,
+    "viagens": 875215
+  },
+  "2024-08": {
+    "demais": 76188047,
+    "registros": 79,
+    "ultimoPagamento": "2024-08-30",
+    "vereadores": 6989236,
+    "viagens": 184910
+  },
+  "2024-09": {
+    "demais": 101734593,
+    "registros": 78,
+    "ultimoPagamento": "2024-09-27",
+    "vereadores": 6989236,
+    "viagens": -33562
+  },
+  "2024-10": {
+    "demais": 140590977,
+    "registros": 102,
+    "ultimoPagamento": "2024-10-30",
+    "vereadores": 6986548,
+    "viagens": 7717462
+  },
+  "2024-11": {
+    "demais": 174384409,
+    "registros": 107,
+    "ultimoPagamento": "2024-11-29",
+    "vereadores": 6981151,
+    "viagens": -1199107
+  },
+  "2024-12": {
+    "demais": 244744184,
+    "registros": 166,
+    "ultimoPagamento": "2024-12-27",
+    "vereadores": 8376454,
+    "viagens": 265783
+  },
+  "2025-01": {
+    "demais": 45172592,
+    "registros": 41,
+    "ultimoPagamento": "2025-01-30",
+    "vereadores": 7085355,
+    "viagens": 328296
+  },
+  "2025-02": {
+    "demais": 66969902,
+    "registros": 73,
+    "ultimoPagamento": "2025-02-28",
+    "vereadores": 7106344,
+    "viagens": 3237390
+  },
+  "2025-03": {
+    "demais": 81895426,
+    "registros": 78,
+    "ultimoPagamento": "2025-03-31",
+    "vereadores": 7106344,
+    "viagens": 2725356
+  },
+  "2025-04": {
+    "demais": 85604029,
+    "registros": 87,
+    "ultimoPagamento": "2025-04-30",
+    "vereadores": 6980408,
+    "viagens": 993506
+  },
+  "2025-05": {
+    "demais": 80802500,
+    "registros": 153,
+    "ultimoPagamento": "2025-05-30",
+    "vereadores": 7106344,
+    "viagens": 4693374
+  },
+  "2025-06": {
+    "demais": 71589461,
+    "registros": 111,
+    "ultimoPagamento": "2025-06-27",
+    "vereadores": 7106344,
+    "viagens": -89671
+  },
+  "2025-07": {
+    "demais": 81657606,
+    "registros": 76,
+    "ultimoPagamento": "2025-07-31",
+    "vereadores": 7106344,
+    "viagens": 459501
+  },
+  "2025-08": {
+    "demais": 71587004,
+    "registros": 80,
+    "ultimoPagamento": "2025-08-29",
+    "vereadores": 7106344,
+    "viagens": 3096499
+  },
+  "2025-09": {
+    "demais": 74457359,
+    "registros": 89,
+    "ultimoPagamento": "2025-09-30",
+    "vereadores": 7106344,
+    "viagens": 3518527
+  },
+  "2025-10": {
+    "demais": 89058795,
+    "registros": 86,
+    "ultimoPagamento": "2025-10-30",
+    "vereadores": 7106344,
+    "viagens": 7177755
+  },
+  "2025-11": {
+    "demais": 89468953,
+    "registros": 95,
+    "ultimoPagamento": "2025-11-28",
+    "vereadores": 7106344,
+    "viagens": 168791
+  },
+  "2025-12": {
+    "demais": 140155863,
+    "registros": 123,
+    "ultimoPagamento": "2025-12-26",
+    "vereadores": 14212688,
+    "viagens": -861309
+  },
+  "2026-01": {
+    "demais": 50727523,
+    "registros": 49,
+    "ultimoPagamento": "2026-01-28",
+    "vereadores": 9412154,
+    "viagens": 2493977
+  },
+  "2026-02": {
+    "demais": 89189791,
+    "registros": 79,
+    "ultimoPagamento": "2026-02-27",
+    "vereadores": 7228781,
+    "viagens": 283372
+  },
+  "2026-03": {
+    "demais": 93111705,
+    "registros": 94,
+    "ultimoPagamento": "2026-03-31",
+    "vereadores": 6948925,
+    "viagens": 2799998
+  },
+  "2026-04": {
+    "demais": 98570197,
+    "registros": 87,
+    "ultimoPagamento": "2026-04-30",
+    "vereadores": 7106344,
+    "viagens": -53696
+  },
+  "2026-05": {
+    "demais": 86384776,
+    "registros": 82,
+    "ultimoPagamento": "2026-05-27",
+    "vereadores": 7106344,
+    "viagens": 973865
+  },
+  "2026-06": {
+    "demais": 81519859,
+    "registros": 98,
+    "ultimoPagamento": "2026-06-30",
+    "vereadores": 7106344,
+    "viagens": 1988944
+  },
+  "2026-07": {
+    "demais": 94474807,
+    "registros": 75,
+    "ultimoPagamento": "2026-07-31",
+    "vereadores": 7106344,
+    "viagens": 793054
+  },
+  "2026-08": {
+    "demais": 95899776,
+    "registros": 75,
+    "ultimoPagamento": "2026-08-31",
+    "vereadores": 7106344,
+    "viagens": 494716
+  },
+  "2026-09": {
+    "demais": 86857678,
+    "registros": 82,
+    "ultimoPagamento": "2026-09-28",
+    "vereadores": 8085840,
+    "viagens": 1101789
+  },
+  "2026-10": {
+    "demais": 89558614,
+    "registros": 91,
+    "ultimoPagamento": "2026-10-29",
+    "vereadores": 8453151,
+    "viagens": 609716
+  }
+}
