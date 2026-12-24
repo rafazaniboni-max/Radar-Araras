@@ -93,11 +93,12 @@ const conteudo = conteudoCidadao({territorio,pessoas,sessoes,pagamentos,galeriaD
 contexto.pedidosSEO = territorio.pedidos;
 contexto.repetidosSEO = territorio.repetidos;
 contexto.cartoesRepetidosSEO = executar('listaDeRepeticoes(repetidosSEO, new Map(pedidosSEO.map(p => [p.id,p])))');
-contexto.galeriaSEO = galeriaDados
+const galeria = galeriaDados
   ? galeriaPresidentes(galeriaDados, {
       oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100),
       existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
-    }) : '';
+    }) : {html:'', detalhes:[]};
+contexto.galeriaSEO = galeria.html;
 const pendenciasPagamentos = executar('avisoPendenciasPagamentos()');
 contexto.muralSEO = mostrarMuralFala ? lerTemplate('fala-mural.html') : '';
 adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO, {mural: muralSEO, renderizarPendencias: false})')+conteudo.inicio+pendenciasPagamentos,{interativo:true,rotas:['inicio']});
@@ -139,6 +140,7 @@ function listagemContas(tipo, recorte = '') {
     aviso || `<p class="section-note account-period">${periodoEspecifico}</p>`);
 }
 adicionar('/contas-da-camara/','Gastos da Câmara de Araras: salários, contratos e viagens | Radar Araras','Consulte os pagamentos registrados pela Câmara de Araras desde 2025, separados em vereadores, demais despesas e viagens.',`<header class="page-intro"><h1>Contas da Câmara Municipal de Araras</h1><p>Valores pagos registrados nas fontes oficiais.</p></header>${quadro}${conteudo.contas}<nav class="seo-atalhos"><a href="/contas-da-camara/despesas/">Despesas por mês</a><a href="/contas-da-camara/contratos/">Contratos publicados</a></nav>${pendenciasPagamentos}`,{ativo:'contas',rotas:['contas']});
+for (const {url, titulo, descricao, corpo} of galeria.detalhes) adicionar(url,titulo,descricao,corpo,{ativo:'contas'});
 adicionar('/contas-da-camara/despesas/','Despesas mensais da Câmara de Araras | Radar Araras','Pagamentos, valores liquidados e empenhados da Câmara Municipal de Araras, por mês e com fonte oficial.',listagemContas('despesas'),{ativo:'contas',rotas:['contas/despesas']});
 for (const mes of meses) adicionar(`/contas-da-camara/despesas/${mes.periodo}/`,`Despesas da Câmara de Araras em ${mes.periodo} | Radar Araras`,`Consulte pagamentos registrados no período ${mes.periodo}, com valores, fornecedores e fonte oficial.`,listagemContas('despesas',mes.periodo),{ativo:'contas',rotas:[`contas/despesas/${mes.periodo}`]});
 for (const ano of ['',...(contexto.ARARAS_FINANCAS.contratos.anos || [])]) adicionar(`/contas-da-camara/contratos/${ano?ano+'/':''}`,`Contratos da Câmara de Araras${ano?' em '+ano:''} | Radar Araras`,'Contratos publicados pela Câmara de Araras: fornecedores, objetos, valores e vigência, com links oficiais.',listagemContas('contratos',String(ano)),{ativo:'contas',rotas:[`contas/contratos${ano?'/'+ano:''}`]});

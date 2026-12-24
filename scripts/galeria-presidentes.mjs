@@ -5,7 +5,12 @@ const mandatos = [
   [2023, 18, 'Mirian Vanessa Pires Franzini', 'https://araras.sp.leg.br/noticias/camara-celebra-inauguracoes-da-casa-em-evento-historico'],
   [2025, 19, 'Rodrigo Soares dos Santos', 'https://www.araras.sp.leg.br/noticias/rodrigo-soares-e-o-novo-presidente-da-camara-municipal-de-araras']
 ];
-const fonteAno = ano => `https://transparencia.tce.sp.gov.br/municipio/araras/${ano}/despesas`;
+export function fontePagamentosCamara(ano, mes = 'All') {
+  return `https://transparencia.tce.sp.gov.br/municipio/araras/${ano}/despesas?orgao=CAMARA%20MUNICIPAL%20DE%20ARARAS&mes=${mes}&evento=5`;
+}
+
+const fonteMes = periodo => fontePagamentosCamara(Number(periodo.slice(0, 4)), Number(periodo.slice(5, 7)));
+const nomeMes = new Intl.DateTimeFormat('pt-BR', {month:'long', timeZone:'UTC'});
 // Retratos da galeria oficial de ex-presidentes da Câmara.
 const retratos = {
   'Pedro Eliseu Sobrinho': 'pedro-eliseu',
@@ -22,46 +27,76 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
       Array.from({length: 12}, (_, mes) => `${ano}-${String(mes + 1).padStart(2, '0')}`))
       .filter(periodo => periodo <= ate.slice(0, 7));
     const encontrados = periodos.filter(periodo => meses[periodo]?.ultimoPagamento <= ate);
-    const total = encontrados.reduce((soma, periodo) => soma + meses[periodo].centavos, 0);
+    const anos = [inicio, inicio + 1].filter(ano => String(ano) <= ate.slice(0, 4)).map(ano => {
+      const disponiveis = encontrados.filter(periodo => periodo.startsWith(String(ano)));
+      const soma = disponiveis.reduce((valor, periodo) => valor + meses[periodo].centavos, 0);
+      return {ano, disponiveis, soma};
+    });
+    const total = anos.reduce((soma, {soma: valor}) => soma + valor, 0);
     const ultimo = encontrados.map(periodo => meses[periodo].ultimoPagamento).sort().at(-1);
+    const faltantes = periodos.filter(periodo => !encontrados.includes(periodo));
+    const fechado = ate === fimBienio && faltantes.length === 0;
     const classificavel = encontrados.length > 0 && (ate < fimBienio || encontrados.length === periodos.length);
-    return {inicio, legislatura, nome, fonte, fimBienio, ate, periodos, encontrados, total, ultimo, classificavel};
+    const status = !ultimo ? 'Dados a confirmar' : fechado ? 'Biênio encerrado' :
+      ate < fimBienio ? 'Biênio em andamento · parcial' : 'Cobertura parcial · fora da classificação';
+    const periodo = `${inicio}–${inicio + 1}`;
+    const url = `/contas-da-camara/presidencias/${inicio}-${inicio + 1}/`;
+    return {inicio, legislatura, nome, fonte, periodo, url, anos, faltantes, fechado, total, ultimo, classificavel, status};
+  });
+  const detalhes = linhas.map(({inicio, legislatura, nome, fonte, periodo, url, anos, faltantes, total, ultimo, status}) => {
+    const titulo = `Pagamentos da Câmara de Araras em ${periodo} | Radar Araras`;
+    const descricao = `Confira os pagamentos da Câmara Municipal de Araras em ${periodo}, biênio de ${nome}, com totais por ano e mês e links para os registros oficiais do TCE-SP.`;
+    const porAno = anos.map(({ano, disponiveis, soma}) => {
+      const pagamentos = disponiveis.map(mes => {
+        const rotulo = nomeMes.format(new Date(`${mes}-01T12:00:00Z`));
+        return `<li>${oficial(`${rotulo} · ${moeda(meses[mes].centavos)}`, fonteMes(mes))}</li>`;
+      }).join('');
+      return `<section class="seo-texto"><h2>${ano}</h2>
+        <p>${disponiveis.length ? `<strong>${oficial(moeda(soma), fontePagamentosCamara(ano))}</strong> em pagamentos nos meses conferidos.` : 'Sem pagamentos confirmados no recorte.'}</p>
+        <p>${oficial(`Ver lançamentos de ${ano} no TCE-SP`, fontePagamentosCamara(ano))}</p>
+        ${pagamentos ? `<h3>Pagamentos por mês</h3><ul>${pagamentos}</ul>` : ''}
+      </section>`;
+    }).join('');
+    const corpo = `<a class="back" href="/#galeria-dos-presidentes">Voltar à Galeria dos Presidentes</a>
+      <header class="page-intro"><h1>Pagamentos da Câmara de Araras em ${periodo}</h1>
+        <p>${oficial(nome, fonte)} · ${legislatura}ª Legislatura · ${status}</p>
+      </header>
+      <section class="resumo-consulta" aria-label="Total e cobertura do biênio">
+        <h2>${ultimo ? moeda(total) : 'Dados a confirmar'}</h2>
+        <p>Pagamentos da Câmara Municipal no biênio da Mesa eleita em ${inicio}, incluindo períodos de substituição na Presidência. A soma usa os registros “Valor Pago” do TCE-SP, em valores nominais.</p>
+        ${ultimo ? `<p>Último pagamento nos dados do Radar em ${oficial(data(ultimo), fonteMes(ultimo.slice(0, 7)))}.</p>` : ''}
+        ${faltantes.length ? `<p>Meses sem pagamentos confirmados nesta consulta · ${faltantes.join(', ')}.</p>` : ''}
+        <p>Os links abaixo abrem a tabela do TCE-SP com o órgão Câmara Municipal de Araras e o evento Pagamento já selecionados. O cabeçalho “Despesa Total” do TCE-SP continua mostrando o consolidado do município. A fonte oficial pode incluir lançamentos posteriores à coleta do Radar.</p>
+      </section>${porAno}`;
+    return {url, titulo, descricao, corpo};
   });
   const ordenadas = linhas.sort((a, b) => Number(b.classificavel) - Number(a.classificavel) || b.total - a.total);
   const maximo = Math.max(1, ...ordenadas.filter(linha => linha.classificavel).map(linha => linha.total));
   let posicao = 0;
-  const itens = ordenadas.map(linha => {
-    const {inicio, legislatura, nome, fonte, fimBienio, ate, periodos, encontrados, total, ultimo, classificavel} = linha;
-    const faltantes = periodos.filter(periodo => !encontrados.includes(periodo));
-    const fechado = ate === fimBienio && faltantes.length === 0;
+  const itens = ordenadas.map(({legislatura, nome, fonte, periodo, url, anos, faltantes, fechado, total, ultimo, classificavel, status}) => {
     const ordem = classificavel ? `${++posicao}º` : '—';
-    const status = !ultimo ? 'Dados a confirmar' : fechado ? 'Biênio encerrado' :
-      ate < fimBienio ? 'Biênio em andamento · parcial' : 'Cobertura parcial · fora da classificação';
     const largura = classificavel ? Math.max(0, Math.round((total / maximo) * 100)) : 0;
     const retrato = retratos[nome] && `retratos-presidencias/${retratos[nome]}.webp`;
     const imagem = retrato && existeArquivo(retrato)
       ? `<img src="/${retrato}" alt="" width="52" height="52" loading="lazy" decoding="async">` : '';
-    const links = [inicio, inicio + 1].filter(ano => String(ano) <= ate.slice(0, 4)).map(ano => {
-      const disponiveis = encontrados.filter(periodo => periodo.startsWith(String(ano)));
-      const soma = disponiveis.reduce((valor, periodo) => valor + meses[periodo].centavos, 0);
-      return `<li>${oficial(String(ano), fonteAno(ano))} · ${disponiveis.length ? oficial(moeda(soma), fonteAno(ano)) : 'Sem pagamentos confirmados no recorte'}</li>`;
-    }).join('');
+    const links = anos.map(({ano, disponiveis, soma}) =>
+      `<li>${ano} · ${disponiveis.length ? oficial(moeda(soma), fontePagamentosCamara(ano)) : 'Sem pagamentos confirmados no recorte'}</li>`).join('');
     return `<li class="presidencia-item">
       <span class="presidencia-posicao" aria-label="${classificavel ? ordem + ' lugar' : 'Fora da classificação'}">${ordem}</span>
       <div class="presidencia-identidade"><span class="presidencia-retrato" aria-hidden="true">${imagem}</span>
       <div><h3>${oficial(nome, fonte)}</h3>
-        <p>${inicio}–${inicio + 1} · ${legislatura}ª Legislatura</p><span class="presidencia-status">${status}</span>
-        ${!fechado && ultimo ? `<p>Último pagamento disponível em ${oficial(data(ultimo), fonteAno(Number(ultimo.slice(0,4))))}.</p>` : ''}</div></div>
-      <p class="presidencia-valor">${ultimo ? oficial(moeda(total), fonteAno(Number(ultimo.slice(0,4)))) : '—'}<small>Pagamentos da Câmara no período</small></p>
+        <p>${periodo} · ${legislatura}ª Legislatura</p><span class="presidencia-status">${status}</span>
+        ${!fechado && ultimo ? `<p>Último pagamento disponível em ${oficial(data(ultimo), fonteMes(ultimo.slice(0, 7)))}.</p>` : ''}</div></div>
+      <p class="presidencia-valor">${ultimo ? `<a href="${url}" aria-label="${moeda(total)} · ver pagamentos da Câmara em ${periodo}">${moeda(total)}</a>` : '—'}<small>Pagamentos da Câmara no período</small></p>
       <div class="presidencia-barra" aria-hidden="true"><span style="width:${largura}%"></span></div>
       <details class="presidencia-detalhes"><summary>Ver valores por ano e cobertura</summary>
         <ul>${links}</ul>
-        ${ultimo ? `<p>Último pagamento na fonte em ${oficial(data(ultimo), fonteAno(Number(ultimo.slice(0,4))))}.</p>` : ''}
+        ${ultimo ? `<p><a href="${url}">Ver pagamentos por mês e fontes oficiais</a></p>` : ''}
         ${faltantes.length ? `<p>Meses sem pagamentos confirmados nesta consulta · ${faltantes.join(', ')}.</p>` : ''}
       </details>
     </li>`;
   }).join('');
-  return `<section id="galeria-dos-presidentes" class="radar-section presidencias" aria-labelledby="titulo-presidencias">
+  const html = `<section id="galeria-dos-presidentes" class="radar-section presidencias" aria-labelledby="titulo-presidencias">
     <header class="radar-bloco-titulo"><p class="radar-chamada">Galeria dos Presidentes</p><h2 id="titulo-presidencias">O Custo de Cada Presidência</h2>
     <p>Confira o ranking de despesas da Câmara Municipal de Araras, compare os valores por gestão e descubra quanto custou cada presidência aos cofres públicos.</p></header>
     <ol class="presidencias-lista">${itens}</ol>
@@ -89,4 +124,5 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
       </details>
     </div>
   </section>`;
+  return {html, detalhes};
 }

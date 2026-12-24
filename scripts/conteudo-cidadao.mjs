@@ -1,4 +1,6 @@
 /** Explicações próprias e cálculos reproduzíveis sobre a coleta aprovada. */
+import {fontePagamentosCamara} from './galeria-presidentes.mjs';
+
 export function conteudoCidadao({territorio, pessoas, sessoes, pagamentos, galeriaDados, auditoria, grupos, fim,
   escapar, oficial, data, n, perfilUrl, fontePropostas, fonteBetha, fonteSessoes}) {
   const documento = p => 'https://araras.siscam.com.br/Documentos/Documento/' + p.id;
@@ -70,16 +72,15 @@ export function conteudoCidadao({territorio, pessoas, sessoes, pagamentos, galer
   }
   const [total2023,total2024] = totaisAno;
   if (total2023 > 0 && total2024 !== null) {
-    const fonteAno = ano => `https://transparencia.tce.sp.gov.br/municipio/araras/${ano}/despesas`;
     const diferenca = total2024 - total2023;
     const variacao = new Intl.NumberFormat('pt-BR',{style:'percent',maximumFractionDigits:1}).format(diferenca/total2023);
     analises.push(['gastos-camara-2023-2024','Quanto a Câmara de Araras pagou em 2023 e 2024?',
       `<p>O biênio 2023–2024 teve dois anos completos sob a mesma Mesa Diretora. Separamos os pagamentos ano a ano para mostrar como se compõe o total exibido na <a href="/#galeria-dos-presidentes">Galeria dos Presidentes</a>.</p>
       <section class="guia-exemplo"><h2>Os dois anos na mesma base</h2><ul>
-      <li>2023 · ${oficial(moeda(total2023),fonteAno(2023))} em pagamentos.</li>
-      <li>2024 · ${oficial(moeda(total2024),fonteAno(2024))} em pagamentos.</li></ul>
+      <li>2023 · ${oficial(moeda(total2023),fontePagamentosCamara(2023))} em pagamentos.</li>
+      <li>2024 · ${oficial(moeda(total2024),fontePagamentosCamara(2024))} em pagamentos.</li></ul>
       <p>A diferença de 2024 em relação a 2023 foi de ${moeda(diferenca)} (${variacao}), em valores nominais. O biênio soma ${moeda(total2023 + total2024)}. <a href="/galeria-pagamentos.json">Confira os 24 totais mensais usados no cálculo</a>.</p></section>
-      <h2>Como investigar a diferença</h2><p>Use os painéis do Tribunal para filtrar o órgão Câmara Municipal de Araras e o evento “Valor Pago”. Compare os mesmos meses e abra os empenhos para identificar se a diferença se concentrou em pessoal, custeio ou investimentos. Para um pagamento de contrato, confira também o objeto e o exercício do empenho. Um desembolso pode corresponder a um compromisso assumido em outro ano.</p>
+      <h2>Como investigar a diferença</h2><p>Os links do Tribunal abrem a tabela filtrada para a Câmara Municipal de Araras e o evento Pagamento. O cabeçalho “Despesa Total” mostra o consolidado do município. Compare os mesmos meses e abra os empenhos para identificar se a diferença se concentrou em pessoal, custeio ou investimentos. Para um pagamento de contrato, confira também o objeto e o exercício do empenho. Um desembolso pode corresponder a um compromisso assumido em outro ano.</p>
       <h2>O que estes totais medem</h2><p>O cálculo considera todos os meses de referência divulgados para os dois anos e soma os registros de pagamento com o sinal publicado na fonte. O total é do órgão inteiro. A comparação mede a variação nominal do desembolso. Avaliar os motivos exige conferir o objeto e a data dos lançamentos individuais.</p>`]);
   }
 
