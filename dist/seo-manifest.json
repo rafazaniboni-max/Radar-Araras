@@ -1,15 +1,15 @@
 {
   "versao": 1,
   "origem": "https://radarararas.com.br",
-  "revisao": "1110b83b9dd10f2bbec7",
+  "revisao": "87267cea41d644a27975",
   "fim": "2026-12-23",
   "paginas": [
     {
       "url": "/",
       "titulo": "Radar Araras | Vereadores e gastos da Câmara Municipal de Araras",
       "arquivo": "index.html",
-      "assinatura": "9a71a6041546f969b80a27a566c1b370db3975c0e3387452b07e06c03f099f1d",
-      "modificadoEm": "2026-12-23",
+      "assinatura": "4039aafa2adfed946e0652182c92f44eddd6d59c087348ee6b5a92be3c5e6a54",
+      "modificadoEm": "2026-12-24",
       "noindex": false,
       "publicidade": false
     },
@@ -4487,6 +4487,51 @@
       "publicidade": false
     },
     {
+      "url": "/contas-da-camara/presidencias/2017-2018/",
+      "titulo": "Pagamentos da Câmara de Araras em 2017–2018 | Radar Araras",
+      "arquivo": "contas-da-camara/presidencias/2017-2018/index.html",
+      "assinatura": "786ca54939ab317f6b1c9afb8e7a89172c8a0fd06916de8f0054c3ea49b0307c",
+      "modificadoEm": "2026-12-24",
+      "noindex": false,
+      "publicidade": false
+    },
+    {
+      "url": "/contas-da-camara/presidencias/2019-2020/",
+      "titulo": "Pagamentos da Câmara de Araras em 2019–2020 | Radar Araras",
+      "arquivo": "contas-da-camara/presidencias/2019-2020/index.html",
+      "assinatura": "3029f15faf649c32abd04163d47bb40560c492578e00ff2bda92206eb3ff438f",
+      "modificadoEm": "2026-12-24",
+      "noindex": false,
+      "publicidade": false
+    },
+    {
+      "url": "/contas-da-camara/presidencias/2021-2022/",
+      "titulo": "Pagamentos da Câmara de Araras em 2021–2022 | Radar Araras",
+      "arquivo": "contas-da-camara/presidencias/2021-2022/index.html",
+      "assinatura": "66910a181cc0a77eae774902f88b4b8647a2f2d910e591ca6c87bb1cbebdfe61",
+      "modificadoEm": "2026-12-24",
+      "noindex": false,
+      "publicidade": false
+    },
+    {
+      "url": "/contas-da-camara/presidencias/2023-2024/",
+      "titulo": "Pagamentos da Câmara de Araras em 2023–2024 | Radar Araras",
+      "arquivo": "contas-da-camara/presidencias/2023-2024/index.html",
+      "assinatura": "ec8b5958b0d09673a9a5b475784d4b25df4aca4319501efb9f361a3e76a2c510",
+      "modificadoEm": "2026-12-24",
+      "noindex": false,
+      "publicidade": false
+    },
+    {
+      "url": "/contas-da-camara/presidencias/2025-2026/",
+      "titulo": "Pagamentos da Câmara de Araras em 2025–2026 | Radar Araras",
+      "arquivo": "contas-da-camara/presidencias/2025-2026/index.html",
+      "assinatura": "e766efc380de230a4b3fc20d3567cf85409218322cbc94163d569dfe9e9716af",
+      "modificadoEm": "2026-12-24",
+      "noindex": false,
+      "publicidade": false
+    },
+    {
       "url": "/contas-da-camara/despesas/",
       "titulo": "Despesas mensais da Câmara de Araras | Radar Araras",
       "arquivo": "contas-da-camara/despesas/index.html",
@@ -8864,8 +8909,8 @@
       "url": "/entenda/gastos-camara-2023-2024/",
       "titulo": "Quanto a Câmara de Araras pagou em 2023 e 2024? | Radar Araras",
       "arquivo": "entenda/gastos-camara-2023-2024/index.html",
-      "assinatura": "9dd3b18d7da99211ca00d34836a1437906b402819bc099e49f9185411d6679f0",
-      "modificadoEm": "2026-12-14",
+      "assinatura": "cac2b1586d3f8741b53c7f68aea0edf2bdc0936c3778196bf33debc375203226",
+      "modificadoEm": "2026-12-24",
       "noindex": false,
       "publicidade": true
     },
