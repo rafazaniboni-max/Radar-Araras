@@ -24,6 +24,7 @@ on:
       - 'dist/radar.js'
       - 'dist/radar.css'
       - 'dist/galeria-pagamentos.json'
+      - 'dist/galeria-categorias.json'
       - 'dist/retratos-presidencias/**'
       - 'dist/estilos.css'
       - 'dist/tipografia/**'

@@ -39,6 +39,7 @@ classificacao = modulo('classificar-propostas')
 validacao = modulo('validar-atualizacao')
 historico = modulo('historico-documentos')
 galeria = modulo('galeria-presidentes')
+categorias_galeria = modulo('galeria-categorias')
 preparacao_financeira = modulo('preparar-financas')
 ETAPA_ATUAL = 'preparação'
 
@@ -307,6 +308,8 @@ def atualizar_financas(base, destino, raw, fim):
             atualizar_grupo('despesas', despesas)
             if 'galeria' in status:
                 atualizar_grupo('galeria', historico_galeria)
+        if (destino / 'galeria-pagamentos.json').is_file():
+            tentar('Detalhamento da Galeria', lambda: categorias_galeria.atualizar(destino))
 
     contas['fim'] = min(status[grupo]['ultimoRecorte'] for grupo in ('despesas', 'contratos'))
     (destino / 'financas.js').write_text(
@@ -324,7 +327,7 @@ def versionar_dados(destino):
     assinatura.update((destino / 'territorio.json').read_bytes())
     for nome in ('estilos', 'radar'):
         assinatura.update((destino/f'{nome}.css').read_bytes())
-    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json', 'status-financeiro.json'):
+    for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json', 'galeria-categorias.json', 'status-financeiro.json'):
         if (destino / caminho).exists():
             assinatura.update((destino / caminho).read_bytes())
     for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs', 'scripts/galeria-presidentes.mjs'):

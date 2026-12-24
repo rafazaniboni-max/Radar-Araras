@@ -10,6 +10,7 @@ export function fontePagamentosCamara(ano, mes = 'All') {
 }
 
 const fonteMes = periodo => fontePagamentosCamara(Number(periodo.slice(0, 4)), Number(periodo.slice(5, 7)));
+const arquivoAno = ano => `https://transparencia.tce.sp.gov.br/sites/default/files/csv/despesas-araras-${ano}.zip`;
 const nomeMes = new Intl.DateTimeFormat('pt-BR', {month:'long', timeZone:'UTC'});
 // Retratos da galeria oficial de ex-presidentes da Câmara.
 const retratos = {
@@ -19,7 +20,58 @@ const retratos = {
   'Mirian Vanessa Pires Franzini': 'mirian-franzini'
 };
 
-export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda, data, existeArquivo}) {
+const gruposPagamentos = [
+  ['vereadores', 'salarios', 'Salários dos vereadores e suplentes', 'Subsídios e outros pagamentos de mandato identificados na folha.'],
+  ['demais', 'contratos', 'Contratos e demais despesas', 'Inclui pessoal, encargos, custeio e outros pagamentos da Câmara.'],
+  ['viagens', 'viagens', 'Viagens, hospedagem e alimentação', 'Deslocamentos, diárias e outros gastos identificados como despesas de viagem.']
+];
+
+function quadroDoBienio(anos, categorias, meses, {oficial, moeda, data}) {
+  const pendentes = [];
+  const detalhados = anos.map(({ano, disponiveis}) => ({ano, disponiveis: disponiveis.filter(periodo => {
+    const resumo = meses[periodo];
+    const detalhe = categorias[periodo];
+    const valores = gruposPagamentos.map(([grupo]) => detalhe?.[grupo]);
+    const confere = valores.every(Number.isSafeInteger) &&
+      valores.reduce((soma, valor) => soma + valor, 0) === resumo.centavos &&
+      detalhe.registros === resumo.registros && detalhe.ultimoPagamento === resumo.ultimoPagamento;
+    if (!confere) pendentes.push(periodo);
+    return confere;
+  })})).filter(({disponiveis}) => disponiveis.length);
+  const ultimo = detalhados.flatMap(({disponiveis}) => disponiveis.map(periodo => meses[periodo].ultimoPagamento)).sort().at(-1);
+  const arquivos = anos.filter(({disponiveis}) => disponiveis.length).map(({ano}) =>
+    oficial(`Arquivo de ${ano} (ZIP)`, arquivoAno(ano))).join(' · ');
+  const cobertura = pendentes.length
+    ? `<p>Aguardando detalhamento confirmado de ${pendentes.join(', ')}. Esses meses já entram no total da Galeria. Os quadros abaixo incluem apenas os meses conferidos.</p>`
+    : '';
+  const quadros = gruposPagamentos.map(([grupo, classe, titulo, descricao]) => {
+    const valoresPorAno = detalhados.map(({ano, disponiveis}) => ({
+      ano, valor: disponiveis.reduce((soma, periodo) => soma + categorias[periodo][grupo], 0)
+    }));
+    const total = valoresPorAno.reduce((soma, {valor}) => soma + valor, 0);
+    const valores = valoresPorAno.map(({ano, valor}) =>
+      `<li>${ano} · ${oficial(moeda(valor), fontePagamentosCamara(ano))}</li>`).join('');
+    return `<article class="radar-finance-quadro radar-finance-${classe}">
+      <h3>${titulo}</h3>
+      <span class="radar-contador-rotulo">Pagamentos identificados no TCE-SP</span>
+      <div class="radar-finance-valor">${ultimo ? moeda(total) : 'A confirmar'}</div>
+      <p>${descricao}</p>
+      ${valores ? `<details class="presidencia-fontes"><summary>Valores por ano e fontes oficiais</summary><ul>${valores}</ul></details>` : ''}
+    </article>`;
+  }).join('');
+  return `<section class="radar-finance presidencia-categorias" aria-labelledby="titulo-grupos-presidencia">
+    <header class="radar-bloco-titulo"><h2 id="titulo-grupos-presidencia">Pagamentos por categoria</h2>
+      ${ultimo ? `<p>Último pagamento detalhado pelo TCE-SP em ${oficial(data(ultimo), fonteMes(ultimo.slice(0, 7)))}.</p>` : ''}
+      ${cobertura}
+    </header>
+    ${quadros}
+    <div class="radar-finance-rodape"><p>${pendentes.length ? '' : 'Os três quadros somam o total do biênio na Galeria. '}O Radar aplica os critérios dos Contadores às rubricas e descrições do TCE-SP. Os links dos valores anuais mostram os lançamentos da Câmara.</p>
+    <p>Os Contadores da página inicial usam o portal da Câmara. Os totais podem diferir pela cobertura e pelas datas das duas fontes. A Câmara também divulga um ${oficial('relatório mensal de viagens','https://www.araras.sp.leg.br/Pagina/Listar/605')} com valores próprios.</p>
+    <p>Dados detalhados do TCE-SP · ${arquivos}</p></div>
+  </section>`;
+}
+
+export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda, data, existeArquivo, categoriasPresidencias}) {
   const linhas = mandatos.filter(([inicio]) => inicio <= Number(fim.slice(0, 4))).map(([inicio, legislatura, nome, fonte]) => {
     const fimBienio = `${inicio + 1}-12-31`;
     const ate = fim < fimBienio ? fim : fimBienio;
@@ -57,10 +109,11 @@ export function galeriaPresidentes({meses, consultadoAte: fim}, {oficial, moeda,
         ${pagamentos ? `<h3>Pagamentos por mês</h3><ul>${pagamentos}</ul>` : ''}
       </section>`;
     }).join('');
+    const categorias = categoriasPresidencias && ultimo ? quadroDoBienio(anos, categoriasPresidencias, meses, {oficial, moeda, data}) : '';
     const corpo = `<a class="back" href="/#galeria-dos-presidentes">Voltar à Galeria dos Presidentes</a>
       <header class="page-intro"><h1>Pagamentos da Câmara de Araras em ${periodo}</h1>
         <p>${oficial(nome, fonte)} · ${legislatura}ª Legislatura · ${status}</p>
-      </header>
+      </header>${categorias}
       <section class="resumo-consulta" aria-label="Total e cobertura do biênio">
         <h2>${ultimo ? moeda(total) : 'Dados a confirmar'}</h2>
         <p>Pagamentos da Câmara Municipal no biênio da Mesa eleita em ${inicio}, incluindo períodos de substituição na Presidência. A soma usa os registros “Valor Pago” do TCE-SP, em valores nominais.</p>

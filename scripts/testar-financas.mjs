@@ -1,12 +1,27 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calcular, lerRespostaOficial } from './pagamentos.mjs';
+import { calcular, categoriaPagamento, lerRespostaOficial } from './pagamentos.mjs';
 
 const esperaNula = async () => {};
 const registro = alteracoes => ({ numeroEmpenho:1, anoExercicio:2026, anoCadastro:2026,
   nomeEntidade:'CAMARA MUNICIPAL DE ARARAS', mascaraElemento:'31901175000000',
   dataEmpenho:'2026-11-13', pagamentos:[], valorPagoEmpenho:100, ...alteracoes });
 const calcularUm = dados => calcular(new Map([[2026,dados]]),'2026-11-19','2026-11-19T12:00:00Z');
+
+test('hospedagem e manutenção de site é contrato e hospedagem em hotel é viagem', () => {
+  const base = {mascaraElemento:'33903999000000', descricaoElemento:'Outros serviços de terceiros'};
+  const site = {...base, historicoEmpenho:'Hospedagem e manutenção do site da Câmara conforme contrato nº 01/2013'};
+  const hotel = {...base, historicoEmpenho:'Pacote de passagens e hospedagem em hotel'};
+  assert.equal(categoriaPagamento(site), 'contratos');
+  assert.equal(categoriaPagamento(hotel), 'viagens');
+});
+
+test('adiantamento de alimentação para evento fora de Araras é viagem', () => {
+  const base = {mascaraElemento:'33903999000000', descricaoElemento:'Outros serviços de terceiros'};
+  const evento = cidade => ({...base, historicoEmpenho:`Adiantamento para despesas com alimentação e transporte em evento de capacitação legislativa que será realizado nos dias úteis na cidade de ${cidade}`});
+  assert.equal(categoriaPagamento(evento('Ribeirão Preto')), 'viagens');
+  assert.equal(categoriaPagamento(evento('Araras')), 'demais');
+});
 
 test('repete falha de rede e lê a resposta completa', async () => {
   let chamadas=0;

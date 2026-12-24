@@ -50,12 +50,12 @@ function despesaDeViagem(codigo, historico, rubrica) {
   const texto = `${rubrica} ${historico}`;
   if (/\b(?:viage(?:m|ns)|pedagios?|taxi|uber|passage(?:m|ns) (?:aereas?|rodoviarias?|ferroviarias?)|transp(?:\.|orte) aereo)\b/.test(texto)) return true;
   if (/\b(?:hospedage(?:m|ns)|hotel|hoteis|pousada|pernoite)\b/.test(texto)
-      && !/\bhospedage(?:m|ns) (?:d[eoas] )?(?:sites?|portais?|sistemas?|servidor(?:es)?|dominios?|nuvem)\b/.test(texto)) return true;
+      && !/\bhospedage(?:m|ns) (?:e manutencao )?(?:d[eoas] )?(?:sites?|portais?|sistemas?|servidor(?:es)?|dominios?|nuvem)\b/.test(texto)) return true;
   if (/\b(?:tarifas?|taxas?|reembolso|servico|despesas|despesa|ticket) (?:d[eoa] |com )?estacionamento\b/.test(texto)) return true;
 
   const adiantamento = /\b(?:adiantamento|reembolso)\b/.test(historico);
   const regimeDeViagem = /\bresolu(?:cao|o)\s*(?:n[.oº]?\s*)?0?2\s*\/\s*2024\b/.test(historico);
-  const refeicaoNoDestino = /\b(?:alimentacao|refeicoes?|transporte)\b.{0,70}\b(?:em brasilia\/?df|fora do municipio)\b/.test(historico);
+  const refeicaoNoDestino = /\b(?:alimentacao|refeicoes?|transporte)\b.{0,130}\b(?:brasilia\b|fora do municipio\b|evento\b.{0,75}\bcidade de (?!araras\b))/.test(historico);
   return adiantamento && (regimeDeViagem || refeicaoNoDestino) && !/\b(?:despesas miudas|pronto pagamento)\b/.test(historico);
 }
 
@@ -232,4 +232,4 @@ async function consultarPagamentos(agora = new Date()) {
   return calcular(arquivos, fim, agora.toISOString());
 }
 
-export { calcular, consultarPagamentos, diaEmAraras, sessaoPublicaBetha, baixarExercicio, lerRespostaOficial };
+export { calcular, categoria as categoriaPagamento, consultarPagamentos, diaEmAraras, sessaoPublicaBetha, baixarExercicio, lerRespostaOficial };

@@ -88,6 +88,8 @@ function listarPropostas(lista,base,titulo,descricao,cabecalho,opcoes={}) {
   }
 }
 const galeriaDados = fs.existsSync(path.join(dist, 'galeria-pagamentos.json')) ? JSON.parse(ler('galeria-pagamentos.json')) : null;
+const categoriasPresidencias = fs.existsSync(path.join(dist, 'galeria-categorias.json'))
+  ? JSON.parse(ler('galeria-categorias.json')) : null;
 const conteudo = conteudoCidadao({territorio,pessoas,sessoes,pagamentos,galeriaDados,auditoria:contexto.ARARAS_AUDITORIA_PRESENCAS,
   grupos,fim,escapar,oficial,data,n,perfilUrl,fontePropostas,fonteBetha,fonteSessoes});
 contexto.pedidosSEO = territorio.pedidos;
@@ -96,7 +98,7 @@ contexto.cartoesRepetidosSEO = executar('listaDeRepeticoes(repetidosSEO, new Map
 const galeria = galeriaDados
   ? galeriaPresidentes(galeriaDados, {
       oficial, data, moeda: valor => new Intl.NumberFormat('pt-BR', {style:'currency',currency:'BRL'}).format(valor / 100),
-      existeArquivo: caminho => fs.existsSync(path.join(dist, caminho))
+      existeArquivo: caminho => fs.existsSync(path.join(dist, caminho)), categoriasPresidencias
     }) : {html:'', detalhes:[]};
 contexto.galeriaSEO = galeria.html;
 const pendenciasPagamentos = executar('avisoPendenciasPagamentos()');
