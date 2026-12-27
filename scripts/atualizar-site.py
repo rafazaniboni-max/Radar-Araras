@@ -330,7 +330,9 @@ def versionar_dados(destino):
     for caminho in ('navegacao.js', 'privacidade.js', 'iniciar-interativos.js', 'movimento.js', 'praca-de-araras.webp', 'seo.css', 'imagens.json', 'favicon.json', 'galeria-pagamentos.json', 'galeria-categorias.json', 'status-financeiro.json'):
         if (destino / caminho).exists():
             assinatura.update((destino / caminho).read_bytes())
-    for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs', 'scripts/galeria-presidentes.mjs'):
+    for caminho in ('templates/base.html', 'config/seo.json', 'scripts/gerar-seo.mjs', 'scripts/conteudo-cidadao.mjs',
+                    'scripts/galeria-presidentes.mjs', 'scripts/leituras.mjs', 'scripts/analise-despesas.mjs',
+                    'scripts/analises-locais.mjs'):
         if (RAIZ / caminho).exists():
             assinatura.update((RAIZ / caminho).read_bytes())
     versao = assinatura.hexdigest()[:20]

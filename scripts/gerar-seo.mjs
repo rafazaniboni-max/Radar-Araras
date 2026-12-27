@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {conteudoCidadao} from './conteudo-cidadao.mjs';
 import {galeriaPresidentes} from './galeria-presidentes.mjs';
+import {analises, publicacao, destaques, materia, criterios, cruzarSessoes, temasDoLocal} from './leituras.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argumento = process.argv.indexOf('--dist');
@@ -83,8 +84,15 @@ function listarPropostas(lista,base,titulo,descricao,cabecalho,opcoes={}) {
     const lote = lista.slice((i-1)*40,i*40);
     contexto.loteSEO = lote;
     const linhas = executar('loteSEO.map(pedidoNoRadar).join("")');
-    const corpo = `${cabecalho}${i===1 ? conteudo.resumoPropostas(lista) : ''}${paginacao(base,i,total)}<ul class="radar-pedidos">${linhas}</ul>${paginacao(base,i,total)}`;
-    adicionar(url,`${titulo}${i>1?` — página ${i}`:''} | Radar Araras`,`${descricao}${i>1?` Página ${i}.`:''}`,corpo,{...opcoes,rotas:i===1?opcoes.rotas:[]});
+    const datas = lote.map(p => p.data).sort();
+    const faixa = i > 1 ? (datas[0] === datas.at(-1) ? 'em ' + data(datas[0]) :
+      'de ' + data(datas[0]) + ' a ' + data(datas.at(-1))) : '';
+    const abertura = i === 1 ? cabecalho + conteudo.resumoPropostas(lista) :
+      `<a class="back" href="${base}">Resumo e documentos mais recentes</a><header class="page-intro">
+        <h1>${escapar(titulo)} — página ${i}</h1>
+        <p>Registros ${faixa}. <a href="/fontes/">Critérios de classificação</a>.</p></header>`;
+    const corpo = `${abertura}${paginacao(base,i,total)}<ul class="radar-pedidos">${linhas}</ul>${paginacao(base,i,total)}`;
+    adicionar(url,`${titulo}${i>1?` — página ${i}`:''} | Radar Araras`,`${descricao}${i>1?` Página ${i}, com registros ${faixa}.`:''}`,corpo,{...opcoes,noindex:!lista.length || opcoes.noindex,rotas:i===1?opcoes.rotas:[]});
   }
 }
 const galeriaDados = fs.existsSync(path.join(dist, 'galeria-pagamentos.json')) ? JSON.parse(ler('galeria-pagamentos.json')) : null;
@@ -103,7 +111,8 @@ const galeria = galeriaDados
 contexto.galeriaSEO = galeria.html;
 const pendenciasPagamentos = executar('avisoPendenciasPagamentos()');
 contexto.muralSEO = mostrarMuralFala ? lerTemplate('fala-mural.html') : '';
-adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO, {mural: muralSEO, renderizarPendencias: false})')+conteudo.inicio+pendenciasPagamentos,{interativo:true,rotas:['inicio']});
+contexto.analisesSEO = destaques(escapar,true);
+adicionar('/','Radar Araras | Vereadores e gastos da Câmara Municipal de Araras','Consulte as despesas da Câmara por presidência desde 2017 e acompanhe salários, contratos, viagens, propostas, presenças e votos dos vereadores de Araras/SP.',executar('dashboard(pedidosSEO, cartoesRepetidosSEO, galeriaSEO, statusFinanceiroSEO, {mural: muralSEO, analises: analisesSEO, renderizarPendencias: false})')+conteudo.inicio+pendenciasPagamentos,{interativo:true,rotas:['inicio']});
 if (falaHabilitado) {
   const avisoValidacao = validarFala ? '<p class="notice">O login está em validação. O mural abre para comentários após a conferência.</p>' : '';
   adicionar('/fala-araras/','Fala, Araras! | Radar Araras','Espaço dos moradores de Araras para sugestões, pedidos de melhoria e críticas à atuação dos vereadores. Leia o mural e participe com sua conta Google.',avisoValidacao+lerTemplate('fala-araras.html'),{noindex:!falaPublico || previaFala});
@@ -118,7 +127,7 @@ for (const p of pessoas) {
   const identificacao = p.nomePublico === p.nome ? p.nomePublico : `${p.nomePublico} (${p.nome})`;
   adicionar(base,`${p.nomePublico}: presença, propostas e votos em Araras | Radar Araras`,`Acompanhe ${identificacao} na Câmara Municipal de Araras/SP. Consulte presenças, propostas e votos desde 2025 nos registros oficiais.`,executar(`personPage(${expr},'presenca')`),{...comum,rotas:[rota,rota+'/presenca']});
   adicionar(base+'votos/',`Como votou ${p.nomePublico} na Câmara de Araras | Radar Araras`,`Votos individuais publicados pela Câmara de Araras para ${p.nomePublico}, com sessão e documento oficial.`,executar(`personPage(${expr},'votos')`),{...comum,rotas:[rota+'/votos']});
-  adicionar(base+'votos/contrarios-e-abstencoes/',`Votos contrários e abstenções de ${p.nomePublico} | Radar Araras`,`Consulte os votos contrários e as abstenções publicados para ${p.nomePublico}, com links para as sessões da Câmara de Araras.`,executar(`personPage(${expr},'votos','nao-sim')`),{...comum,rotas:[rota+'/votos/nao-sim']});
+  adicionar(base+'votos/contrarios-e-abstencoes/',`Votos contrários e abstenções de ${p.nomePublico} | Radar Araras`,`Consulte os votos contrários e as abstenções publicados para ${p.nomePublico}, com links para as sessões da Câmara de Araras.`,executar(`personPage(${expr},'votos','nao-sim')`),{...comum,noindex:!executar(`activityByPerson.get(personKey(${expr})).votes.some(row => ['nao','abstencao'].includes(tipoDeVoto(row)))`),rotas:[rota+'/votos/nao-sim']});
   adicionar(base+'propostas/',`Propostas de ${p.nomePublico} em Araras | Radar Araras`,`Leia as propostas de ${p.nomePublico}, separadas por assunto e com links oficiais da Câmara de Araras.`,executar(`personPage(${expr},'propostas')`),{...comum,noindex:!contexto.ARARAS_PROPOSTAS.perfis[p.id],rotas:[rota+'/propostas']});
   if (!contexto.ARARAS_PROPOSTAS.perfis[p.id]) continue;
   for (const [grupo,[rotulo]] of Object.entries(grupos)) {
@@ -128,7 +137,12 @@ for (const p of pessoas) {
   }
 }
 adicionar('/sessoes/','Sessões da Câmara Municipal de Araras: presenças e votos | Radar Araras','Consulte as sessões ordinárias e extraordinárias de Araras desde 2025, com chamadas, atas e votos publicados.',executar('sessionIndex()'),{ativo:'sessoes',rotas:['sessoes']});
-for (const s of sessoes) adicionar(`/sessoes/${s.id}/`,`${s.titulo} de Araras | Radar Araras`,`Registros de ${data(s.data)}: chamada, ata e votações da ${s.titulo}, na Câmara de Araras.`,executar(`sessionPage(${JSON.stringify(String(s.id))})`),{ativo:'sessoes',rotas:[`sessao/${s.id}`]});
+const comparar = cruzarSessoes(sessoes,{escapar,oficial,data,secreta:executar('secret')});
+for (const s of sessoes) {
+  const detalhes = executar(`sessionPage(${JSON.stringify(String(s.id))})`);
+  const corpo = detalhes.replace('<h2 class="data-heading">Votações</h2>', trecho => comparar(s) + trecho);
+  adicionar(`/sessoes/${s.id}/`,`${s.titulo} de Araras | Radar Araras`,`Registros de ${data(s.data)}: chamada, ata e votações da ${s.titulo}, na Câmara de Araras.`,corpo,{ativo:'sessoes',rotas:[`sessao/${s.id}`]});
+}
 const meses = [...contexto.ARARAS_FINANCAS.despesas,...(contexto.ARARAS_FINANCAS.lacunasDespesas||[])];
 const quadro = executar('quadroPagamentos(radarPagamentos,false,undefined,statusFinanceiroSEO)');
 function listagemContas(tipo, recorte = '') {
@@ -174,7 +188,8 @@ for (const l of locais) {
   const repetidos = territorio.repetidos.filter(r=>(r.ruaKey===l.key||r.bairroKey===l.key));
   const repeticoes = repetidos.length ? `<h2>Pedidos que voltaram a aparecer</h2>${repetidos.map(r=>`<details class="details-row"><summary>${escapar(r.rua)} · ${escapar(r.tema)} · ${oficial(n(r.pedidos.length),executar(`fonteLocal(${JSON.stringify(r.rua)})`))} pedidos</summary><ul>${r.pedidos.map(id=>{const p=territorio.pedidos.find(p=>p.id===id);return `<li>${oficial(data(p.data),`https://araras.siscam.com.br/Documentos/Documento/${p.id}`)} — ${p.autores.map(id=>escapar(mapaPessoas.get(id)?.nomePublico||id)).join(', ')}</li>`;}).join('')}</ul></details>`).join('')}` : '';
   const cabecalho = `<a class="back" href="/bairros-e-ruas/locais/">Todos os locais</a><header class="page-intro"><h1>O que pediram para ${escapar(l.nome)}, em Araras?</h1><p>Leia os documentos, quem apresentou cada proposta e as datas.</p></header>${periodo}<p>${oficial(n(lista.length),executar(`fonteLocal(${JSON.stringify(l.nome)})`))} propostas citam este local. A identificação é automática a partir dos textos oficiais e pode exigir correção.</p><p class="notice">${escapar(executar('avisoRepeticao'))}</p>${repeticoes}<h2>Propostas que citam este local</h2>`;
-  listarPropostas(lista,base,`Pedidos e propostas para ${l.nome}, em Araras`,`Propostas que citam ${l.nome}, em Araras: autores, datas, fontes oficiais e pedidos recorrentes.`,cabecalho,{ativo:'bairros'});
+  const temas = temasDoLocal(lista,l,{escapar,oficial,data});
+  listarPropostas(lista,base,`Pedidos e propostas para ${l.nome}, em Araras`,`Propostas que citam ${l.nome}, em Araras: autores, datas, fontes oficiais e pedidos recorrentes.`,cabecalho.replace('</header>',() => '</header>' + temas),{ativo:'bairros'});
 }
 const categorias = Object.entries(grupos).map(([id,[titulo,descricao]])=>`<li><a href="${grupoUrl(id)}">${escapar(titulo)}</a><p>${escapar(descricao)}</p></li>`).join('');
 adicionar('/propostas/','Propostas dos vereadores de Araras, por assunto | Radar Araras','Leia pedidos de melhoria, perguntas e cobranças, homenagens e propostas de lei dos vereadores de Araras.',`<header class="page-intro"><h1>Homenagem ou trabalho?</h1><p>Abra um grupo e leia proposta por proposta.</p></header>${periodo}<ul class="seo-links">${categorias}</ul><p><a href="/fontes/">Entenda a regra aplicada a todos os vereadores</a>.</p>`,{rotas:['propostas']});
@@ -183,11 +198,17 @@ for (const [id,[titulo,descricao]] of Object.entries(grupos)) {
   listarPropostas(lista,grupoUrl(id),`${titulo} na Câmara de Araras`,`${titulo} apresentados pelos vereadores de Araras, com autoria, data e fonte oficial.`,`<a class="back" href="/propostas/">Todos os grupos</a><header class="page-intro"><h1>${escapar(titulo)}</h1><p>${escapar(descricao)}</p></header>${periodo}<p>${oficial(n(lista.length),fontePropostas)} propostas. Cada documento conta uma vez, mesmo com mais de um autor.</p>`);
 }
 const guias = conteudo.guias;
-adicionar('/entenda/','Entenda a Câmara Municipal de Araras | Radar Araras','Guias simples para entender propostas, presença, votos, salários, contratos e viagens da Câmara de Araras.',`<header class="page-intro"><h1>Entenda a Câmara</h1><p>Informação pública em linguagem simples.</p></header><ul class="seo-links">${guias.map(([url,titulo])=>`<li><a href="/entenda/${url}/">${titulo}</a></li>`).join('')}</ul>`);
+adicionar('/entenda/','Análises e guias da Câmara de Araras | Radar Araras','Acompanhe decisões da Câmara, pagamentos e demandas dos bairros de Araras com documentos oficiais, comparações e guias de consulta.',`
+  <header class="page-intro"><h1>Análises e guias</h1><p>O que mudou em Araras, como os vereadores votaram e onde conferir cada gasto.</p></header>
+  ${destaques(escapar)}
+  <h2>Guias e comparações</h2><ul class="seo-links">${guias.map(([url,titulo])=>`<li><a href="/entenda/${url}/">${escapar(titulo)}</a></li>`).join('')}</ul>${conteudo.apresentacaoGuias}`,{ativo:'entenda'});
+for (const item of analises) {
+  adicionar(`/entenda/${item.slug}/`,item.titulo+' | Radar Araras',item.resumo,materia(item,escapar,data),
+    {editorial:true, publicadoEm:publicacao,ativo:'entenda'});
+}
 for (const [url,titulo,texto] of guias) adicionar(`/entenda/${url}/`,`${titulo} | Radar Araras`,titulo+' Veja como consultar os registros oficiais no Radar Araras.',`<article class="seo-texto"><a class="back" href="/entenda/">Todos os guias</a><header class="page-intro"><h1>${titulo}</h1><p>Explicação editorial do Radar Araras.</p></header>${texto}<h2>Confira nas fontes oficiais</h2><p>${oficial('Regimento Interno da Câmara de Araras','https://legislacaodigital.com.br/Araras-SP/Resolucoes/1-2015')} · ${oficial('Lei Orgânica de Araras','https://legislacaodigital.com.br/Araras-SP/LeisOrganicas/0')} · ${oficial('Consulta de documentos no Siscam',fontePropostas)}.</p><p><a href="/fontes/">Critérios e limites dos dados</a>.</p></article>`,{editorial:true});
 const recentes = territorio.pedidos.slice(0,12);
-paginas.find(p=>p.url==='/entenda/').corpo += conteudo.apresentacaoGuias;
-adicionar('/sobre/','Sobre o Radar Araras e seus critérios de transparência','Conheça a origem dos dados, a organização das informações, a manutenção e o procedimento de correções do Radar Araras.',conteudo.sobre,{editorial:true});
+adicionar('/sobre/','Sobre o Radar Araras e seus critérios de transparência','Conheça a origem dos dados, a organização das informações, a manutenção e o procedimento de correções do Radar Araras.',conteudo.sobre.replace('</article>',criterios+'</article>'),{editorial:true});
 contexto.recentesSEO = recentes;
 adicionar('/boletim/','Registros recentes da Câmara de Araras | Radar Araras','Veja as propostas mais recentes e a última sessão nos dados oficiais coletados pelo Radar Araras.',`<header class="page-intro"><h1>Registros recentes da Câmara de Araras</h1><p>Resumo automático dos documentos da última base aprovada, sem avaliação política.</p></header>${periodo}<h2>Última sessão nos dados</h2><p><a href="/sessoes/${sessoes[0].id}/">${escapar(sessoes[0].titulo)}</a> · ${oficial(data(sessoes[0].data),sessoes[0].url)}</p><h2>Propostas mais recentes</h2><ul class="radar-pedidos">${executar('recentesSEO.map(pedidoNoRadar).join("")')}</ul><p><a href="/propostas/">Ler todos os grupos</a>.</p><p>Atualizar a coleta não significa que a Câmara publicou novos documentos. Os registros podem ser divulgados com atraso.</p>`);
 adicionar('/contato/','Contato e correções de dados | Radar Araras','Entre em contato com Rafael Zaniboni, idealizador do Radar Araras, para informar erros e sugerir melhorias.',`<article class="seo-texto"><header class="page-intro"><h1>Contato e correções</h1></header><p>O Radar Araras é uma iniciativa independente idealizada por Rafael Zaniboni.</p><p>Encontrou uma divergência? Envie o endereço da página e o link do registro oficial para que possamos conferir.</p><p><a href="https://wa.me/5519997538385" target="_blank" rel="noopener">Falar com Rafael Zaniboni pelo WhatsApp</a></p><p>O contato abre um serviço externo. Informações enviadas nessa conversa são recebidas pelo responsável pelo projeto.</p><p><a href="/o-idealizador/">Conheça o idealizador</a> · <a href="/fontes/">Fontes e critérios</a>.</p></article>`);
@@ -200,7 +221,7 @@ if (falaHabilitado) {
 
 // Reaproveita o mesmo conteúdo HTML para moradores e buscadores, sem renderização por user-agent.
 const template = fs.readFileSync(path.join(raiz,'templates/base.html'),'utf8');
-const paginasComPublicidade = new Set(guias.map(([url]) => `/entenda/${url}/`));
+const urlsGuias = new Set([...guias.map(([url]) => `/entenda/${url}/`),...analises.map(a => `/entenda/${a.slug}/`)]);
 // Reutiliza as funções puras já testadas; a abertura não precisa carregar a base legislativa inteira.
 const funcoesAbertura = executar('[tempoDesdeConferencia,estimarSalarios].map(fn=>fn.toString()).join("\\n")');
 gravar('abertura.js',`'use strict';\n(() => {\n${funcoesAbertura}\n
@@ -245,9 +266,8 @@ const fundador = {'@type':'Person','@id':perfilIdealizador+'#pessoa',name:config
 const marca = { '@type':'Organization','@id':origem+'/#organizacao',name:config.nome,url:origem+'/',description:'Iniciativa independente de transparência e fiscalização cidadã em Araras/SP.',logo:origem+'/logo-radar-araras.png',founder:fundador};
 const secoes = [
   ['/vereadores/', 'Vereadores'], ['/sessoes/', 'Sessões'], ['/contas-da-camara/', 'Contas da Câmara'],
-  ['/entenda/', 'Entenda a Câmara'], ['/propostas/', 'Propostas'], ['/bairros-e-ruas/', 'Bairros e ruas']
+  ['/entenda/', 'Análises e guias'], ['/propostas/', 'Propostas'], ['/bairros-e-ruas/', 'Bairros e ruas']
 ];
-const urlsGuias = new Set(guias.map(([slugGuia]) => '/entenda/' + slugGuia + '/'));
 
 function montarTrilha(pagina, titulo) {
   if (pagina.url === '/') return [];
@@ -296,7 +316,13 @@ function converter(html) {
 }
 const conteudoAnterior = new Map((anterior?.paginas||[]).map(p=>[p.url,p]));
 for (const pagina of paginas) {
-  pagina.publicidade = paginasComPublicidade.has(pagina.url) && !pagina.noindex;
+  pagina.publicidade = urlsGuias.has(pagina.url) && !pagina.noindex;
+  if (urlsGuias.has(pagina.url)) pagina.ativo = 'entenda';
+  const relacionada = analises.find(item => item.relacionadas.includes(pagina.url));
+  if (relacionada) {
+    const link = `<aside class="resumo-consulta"><strong>Análise do Radar</strong><p><a href="/entenda/${relacionada.slug}/">${escapar(relacionada.titulo)}</a></p><p>${escapar(relacionada.resumo)}</p></aside>`;
+    pagina.corpo = pagina.corpo.includes('</header>') ? pagina.corpo.replace('</header>', () => '</header>'+link) : pagina.corpo+link;
+  }
   let corpo = converter(pagina.corpo);
   const caminho = pagina.url==='/'?'index.html':pagina.url==='/404.html'?'404.html':pagina.url.slice(1)+'index.html';
   const conteudoSignificativo = corpo.replace(/<(p|span)\b[^>]*data-periodo-coleta[^>]*>[\s\S]*?<\/\1>/g,'')
@@ -324,6 +350,7 @@ for (const pagina of paginas) {
   if (guia) {
     registroPagina.mainEntity = {'@id':urlPagina+'#guia'};
     dados.push({'@type':'Article','@id':registroPagina.mainEntity['@id'],headline:tituloSemMarca,description:pagina.descricao,
+      datePublished:pagina.publicadoEm,dateModified:pagina.modificadoEm,image:origem+'/capa-social-radar-araras.jpg',
       inLanguage:'pt-BR',mainEntityOfPage:{'@id':registroPagina['@id']},author:{'@id':marca['@id']},publisher:{'@id':marca['@id']}});
   }
   if (pagina.pessoa) {
@@ -386,5 +413,6 @@ gravar('rotas.js',`globalThis.ARARAS_ROTAS = ${jsonSeguro(rotas)};\n`);
 gravar('seo-manifest.json',JSON.stringify(manifest,null,2)+'\n');
 gravar('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+manifest.paginas.filter(p=>!p.noindex).map(p=>`<url><loc>${escapar(origem+p.url)}</loc><lastmod>${p.modificadoEm}</lastmod></url>`).join('')+'</urlset>\n');
 gravar('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${origem}/sitemap.xml\n`);
-gravar('ads.txt','google.com, pub-2804798076254345, DIRECT, f08c47fec0942fa0\n');
+if (!/^ca-pub-\d{16}$/.test(config.adsense)) throw Error('Identificador do AdSense inválido');
+gravar('ads.txt',`google.com, ${config.adsense.slice(3)}, DIRECT, f08c47fec0942fa0\n`);
 console.log(`SEO gerado: ${paginas.filter(p=>!p.noindex).length} páginas indexáveis, ${pessoas.length} perfis, ${locais.length} locais; base ${fim}; revisão ${revisao}.`);

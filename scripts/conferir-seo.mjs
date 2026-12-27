@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {analises, publicacao} from './leituras.mjs';
 const raiz=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const i=process.argv.indexOf('--dist');
 const dist=path.resolve(i>=0?process.argv[i+1]:path.join(raiz,'dist'));
@@ -18,6 +19,7 @@ let fontes=0;
 for (const p of manifesto.paginas) {
   assert(!nomes.has(p.titulo),'Título duplicado: '+p.titulo); nomes.add(p.titulo);
   const html=ler(p.arquivo);
+  assert.equal((html.match(/name="google-adsense-account" content="ca-pub-2804798076254345"/g)||[]).length,1,'Verificação do editor ausente em '+p.url);
   assert.equal((html.match(/<h1\b/g)||[]).length,1,'Uma página precisa ter um título principal: '+p.url);
   assert(html.includes(`rel="canonical" href="${manifesto.origem+p.url}"`),'Canonical incorreto: '+p.url);
   assert(html.includes(`property="og:url" content="${manifesto.origem+p.url}"`),'URL social divergente em '+p.url);
@@ -104,6 +106,20 @@ const legislativo=ler('legislativo.js');
 const base=JSON.parse(legislativo.slice(legislativo.indexOf('=')+1).trim().replace(/;$/,''));
 assert.equal(perfis.length,base.vereadores.length,'Há perfil da base oficial sem página');
 assert(urls.has('/sobre/'),'Página sobre o projeto ausente');
+assert(ler('sobre/index.html').includes('id="criterios-editoriais"'),'Critérios editoriais ausentes');
+for (const item of analises) {
+  const url = '/entenda/'+item.slug+'/';
+  const pagina = manifesto.paginas.find(p=>p.url===url);
+  assert(pagina && !pagina.noindex, 'Análise sem página pública '+url);
+  const html = ler(pagina.arquivo);
+  assert(html.includes('<time datetime="'+publicacao+'">') && html.includes('"datePublished":"'+publicacao+'"'),'Data editorial ausente');
+  assert(html.includes('href="/contato/"') && /href="https:\/\/(?:araras\.siscam\.com\.br|transparencia\.tce\.sp\.gov\.br)\//.test(item.corpo),'Análise sem fonte ou contato');
+  for (const indice of ['index.html','entenda/index.html']) assert(ler(indice).includes('href="'+url+'"'),'Análise inacessível em '+indice);
+  for (const referencia of item.relacionadas) {
+    assert(ler(referencia.slice(1)+'index.html').includes('href="'+url+'"'),'Análise ausente em '+referencia);
+  }
+}
+assert(ler('sessoes/1842/index.html').includes('href="/sessoes/1843/"'),'Ligação entre os turnos de novembro de 2025 ausente');
 for (const slug of ['indicacao-requerimento-projeto-de-lei','como-conferir-presenca-e-votos','como-entender-gastos-da-camara','como-acompanhar-pedidos-da-sua-rua']) {
   const html=ler('entenda/'+slug+'/index.html');
   assert(html.includes('guia-exemplo'),'Guia sem exemplo verificável de Araras');
