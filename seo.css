@@ -14,6 +14,36 @@
 .seo-texto :is(ol,ul) { padding-inline-start:1.4rem; }
 .seo-texto li + li { margin-top:.65rem; }
 .seo-texto > header p { margin-top:.8rem; }
+.leituras { margin-block:clamp(2rem,4vw,4rem); }
+.leituras header { display:flex; align-items:baseline; justify-content:space-between; gap:.6rem 1rem; flex-wrap:wrap; margin-bottom:1rem; }
+.leituras header h2 { font-size:clamp(1.65rem,3.8vw,2.4rem); line-height:1.12; }
+.leituras header a { font-weight:600; padding-block:.55rem; }
+.leituras-colunas { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.25rem,3vw,3rem); }
+.leituras-colunas article { padding-top:1.1rem; border-top:2px solid var(--radar-blue); }
+.leituras-colunas h3 { margin:.5rem 0 .8rem; font-size:clamp(1.29rem,2vw,1.66rem); letter-spacing:-.03em; line-height:1.18; text-wrap:pretty; }
+.leituras-colunas h3 a { color:var(--ink); text-decoration:none; }
+.leituras-colunas h3 a:is(:hover,:focus-visible) { color:var(--green); text-decoration:underline; }
+.leituras-colunas p:last-child { color:var(--muted); font-size:.97rem; }
+.leituras .leituras-tema, .leitura .leituras-tema { color:var(--green); font-size:.85rem; font-weight:650; letter-spacing:.02em; }
+.leitura { max-width:74ch; margin-inline:auto; overflow-wrap:anywhere; }
+.leitura .page-intro { padding-top:1.2rem; }
+.leitura h1 { line-height:1.05; font-size:clamp(2.1rem,4.5vw,3.5rem); margin-block:.75rem; text-wrap:pretty; }
+.leitura .leitura-credito { font-size:.9rem; }
+.leitura h2 { margin-block:1.75rem .65rem; font-size:clamp(1.4rem,3vw,1.8rem); line-height:1.15; }
+.leitura > p, .leitura li { font-size:1.0625rem; line-height:1.75; }
+.leitura footer { margin-top:2rem; padding-top:1rem; border-top:1px solid var(--line); }
+.comparacao-votos details { border-top:1px solid var(--line); }
+.comparacao-votos li, .temas-local li { margin-top:.55rem; }
+.comparacao-votos ul, .temas-local ul { padding-left:1.25rem; }
+@media(max-width:800px) { .leituras-colunas { grid-template-columns:1fr; } }
+@media(max-width:1050px) {
+  .header-inner { grid-template-columns:minmax(0,1fr) auto; }
+  .main-nav { grid-column:1 / -1; grid-row:2; }
+}
+@media(max-width:800px) {
+  .main-nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 3px; }
+  .main-nav a { font-size:.82rem; }
+}
 .presidencia-categorias { margin-block:clamp(1.5rem,4vw,3rem); }
 .presidencia-fontes { margin-top:auto; padding-top:.65rem; font-size:.85rem; }
 .presidencia-fontes summary { cursor:pointer; }

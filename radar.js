@@ -212,7 +212,7 @@ async function carregarQuadroPagamentos(raiz) {
 }
 
 function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFinanceiro = null,
-    { mural = '', renderizarPendencias = true } = {}) {
+    { mural = '', analises = '', renderizarPendencias = true } = {}) {
   const totals = radarResumo?.porGrupo || {};
   const summary = [
     ['Propostas no período', radarResumo?.total, 'neutro'], ['Pedidos de melhoria', totals.melhorias, 'azul'],
@@ -252,6 +252,7 @@ function dashboard(pedidos = null, cartoesRepetidos = '', galeria = '', statusFi
         <div class="radar-faixa"><p>Vamos juntos fiscalizar a nossa Câmara Municipal.</p><a href="/contas-da-camara/">Ver contas da Câmara <span aria-hidden="true">↗</span></a></div>
       </div>
       ${quadroPagamentos(radarPagamentos, true, Date.parse(radarPagamentos?.consultadoEm), statusFinanceiro)}
+      ${analises}
       ${mural}
       ${galeria}
       <section class="radar-resumo" aria-labelledby="radar-titulo-numeros">
