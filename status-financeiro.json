@@ -1,19 +1,19 @@
 {
-  "tentativa": "2026-12-28",
+  "tentativa": "2026-12-29",
   "despesas": {
-    "situacao": "atualizado",
+    "situacao": "desatualizado",
     "ultimoRecorte": "2026-12-28"
   },
   "contratos": {
     "situacao": "atualizado",
-    "ultimoRecorte": "2026-12-28"
+    "ultimoRecorte": "2026-12-29"
   },
   "pagamentos": {
     "situacao": "atualizado",
-    "ultimoRecorte": "2026-12-28"
+    "ultimoRecorte": "2026-12-29"
   },
   "galeria": {
-    "situacao": "atualizado",
+    "situacao": "desatualizado",
     "ultimoRecorte": "2026-12-28"
   }
 }
